@@ -1,0 +1,80 @@
+{
+ "code": "ID",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2026",
+ "years": {
+  "2026": {
+   "status": "provisional",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 4811,
+      "base": 0,
+      "rate": 0.053
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 9622,
+      "base": 0,
+      "rate": 0.053
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 9622,
+      "base": 0,
+      "rate": 0.053
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": true,
+   "personalExemption": {
+    "type": "none",
+    "single": 0,
+    "married": 0,
+    "hoh": 0,
+    "perDependent": 0
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Idaho State Tax Commission – Individual Income Tax Rate Schedule",
+     "url": "https://tax.idaho.gov/taxes/income-tax/individual-income/individual-income-tax-rate-schedule/"
+    },
+    {
+     "title": "Idaho Code §63-3024 (rate of 5.3%)",
+     "url": "https://legislature.idaho.gov/statutesrules/idstat/Title63/T63CH30/SECT63-3024/"
+    }
+   ]
+  }
+ },
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "No local income or wage taxes in Idaho.",
+ "notes": [
+  "Idaho had not published the inflation-adjusted 0% band for 2026 when this page was updated. The calculator uses the 5.3% rate with the 2025 band ($4,811 single, $9,622 joint and head of household), so the result may be a few dollars a year too high."
+ ]
+}

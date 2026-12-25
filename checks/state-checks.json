@@ -1,0 +1,1215 @@
+{
+ "AL": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1460,
+    "source": "Computed from schedule: 110 + 5% x 27,000. (2025 ADOR table, identical statute: $29,900-$30,000 row = $1,458; $30,000-$30,100 row = $1,463)"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 3960,
+    "source": "Computed from schedule: 110 + 5% x 77,000 (2025 table $80,000-$80,100 row = $3,963)"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 5920,
+    "source": "Computed from schedule: 220 + 5% x 114,000. ADOR over-$100k worksheet gives 4,918 + 5% x 20,000 = $5,918."
+   }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1460,
+    "source": "Computed from schedule: 110 + 5% x 27,000. (2025 ADOR table, identical statute: $29,900-$30,000 row = $1,458; $30,000-$30,100 row = $1,463)"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 3960,
+    "source": "Computed from schedule: 110 + 5% x 77,000 (2025 table $80,000-$80,100 row = $3,963)"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 5920,
+    "source": "Computed from schedule: 220 + 5% x 114,000. ADOR over-$100k worksheet gives 4,918 + 5% x 20,000 = $5,918."
+   }
+  ]
+ },
+ "AZ": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 750,
+    "source": "Computed: 2.5% x 30,000 (flat rate)"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 2000,
+    "source": "Computed: 2.5% x 80,000"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 3000,
+    "source": "Computed: 2.5% x 120,000"
+   }
+  ]
+ },
+ "AR": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 741,
+    "source": "AR1000ES 2026 schedule row $30,000.00-$39,999.99: $741 + 3.7% of excess over $29,999.99. Before $29 credit."
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 2591,
+    "source": "AR1000ES 2026 schedule row $70,000-$80,000.99: $2,221 + 3.7% x (80,000-69,999.99) = 2,591.00. Before credit."
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 4358,
+    "source": "AR1000ES 2026 schedule: $3,618 + 3.7% x (120,000-99,999.99) = 4,358.00. Before $58 credit."
+   }
+  ]
+ },
+ "CA": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 542,
+    "source": "2026 FTB tax table row $29,951-$30,050, filing status 1 = $542 (schedule exact at $30,000: 428.58+4%*2,843 = 542.30). Tax before exemption credits."
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 3758,
+    "source": "2026 FTB tax table row $79,951-$80,050 = $3,758 (schedule exact: 3,310.88+9.3%*4,803 = 3,757.56). Tax before exemption credits."
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 4190.24,
+    "source": "Computed from 2026 Schedule Y: 4,109.92 + 8%*(120,000-118,996). Tax table stops at $100,000. Tax before exemption credits ($316 joint credit would reduce it to 3,874.24)."
+   }
+  ]
+ },
+ "CO": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1320,
+    "source": "Computed: 4.4% x 30,000 federal taxable income (no CO modifications)"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 3520,
+    "source": "Computed: 4.4% x 80,000"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 5280,
+    "source": "Computed: 4.4% x 120,000"
+   }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1135,
+    "source": "Computed from Amendment 87 schedule: 925 + 4.2% x 5,000"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 3235,
+    "source": "Computed: 925 + 4.2% x 55,000"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 4955,
+    "source": "Computed: 4,075 + 4.4% x 20,000 (same schedule for joint filers)"
+   }
+  ]
+ },
+ "CT": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 15000,
+    "ctAgi": 30000,
+    "tax": 361,
+    "source": "Computed per CT-1040 TCS: AGI 30,000 -> exemption 15,000 -> taxable 15,000; Table B 200+4.5%x5,000=425; C=0; D=0; Table E .15 -> credit 64 (rounded) -> tax $361"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "ctAgi": 80000,
+    "tax": 3775,
+    "source": "Computed per TCS: exemption 0; Table B 2,000+5.5%x30,000=3,650; Table C (AGI 76,500-81,500) $125; D 0; E .00 -> $3,775"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "ctAgi": 120000,
+    "tax": 5300,
+    "source": "Computed per TCS: exemption 0; Table B 4,000+5.5%x20,000=5,100; Table C (AGI 115,500-120,500) $200; D 0 (<= 210,000); E .00 -> $5,300"
+   }
+  ]
+ },
+ "DE": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1278.5,
+    "source": "Computed from 30 Del. C. §1102(a)(14) schedule, before $110 personal credit (net 1168.50)"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 4263.5,
+    "source": "Computed from schedule ($2,943.50 + 6.6% over $60,000), before $110 credit"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 6903.5,
+    "source": "Computed from schedule (joint return uses same schedule), before $220 credits"
+   }
+  ]
+ },
+ "DC": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1600,
+    "source": "Computed from OTR rate schedule ($400 + 6% over $10,000)"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 5200,
+    "source": "Computed from OTR rate schedule ($3,500 + 8.5% over $60,000)"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 8600,
+    "source": "Computed from OTR rate schedule"
+   }
+  ]
+ },
+ "GA": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1497,
+    "source": "Computed: 4.99% flat"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 3992,
+    "source": "Computed: 4.99% flat"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 5988,
+    "source": "Computed: 4.99% flat"
+   }
+  ]
+ },
+ "HI": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1267,
+    "source": "Computed from schedule ($859 + 6.8% over $24,000); official TY2025 tax table (same brackets) shows $1,269 for the $30,000-30,050 band"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 4971,
+    "source": "Computed from schedule ($2,539 + 7.6% over $48,000); TY2025 table $80,000-80,050 = $4,973"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 6902,
+    "source": "Computed from schedule II ($5,078 + 7.6% over $96,000)"
+   }
+  ]
+ },
+ "IL": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1485,
+    "source": "Computed: 4.95% flat on base income net of exemptions"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 3960,
+    "source": "Computed: 4.95% flat"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 5940,
+    "source": "Computed: 4.95% flat"
+   }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1485,
+    "source": "Computed: 4.95% flat on base income net of exemptions"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 3960,
+    "source": "Computed: 4.95% flat"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 5940,
+    "source": "Computed: 4.95% flat"
+   }
+  ]
+ },
+ "IN": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 885,
+    "source": "Computed: 30,000 x 2.95% (flat rate from DN#1 2026). State only, excludes county tax."
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 2360,
+    "source": "Computed: 80,000 x 2.95%. State only."
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 3540,
+    "source": "Computed: 120,000 x 2.95%. State only."
+   }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 870,
+    "source": "Computed: 30,000 x 2.90%."
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 2320,
+    "source": "Computed: 80,000 x 2.90%."
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 3480,
+    "source": "Computed: 120,000 x 2.90%."
+   }
+  ]
+ },
+ "IA": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1140,
+    "source": "Computed: 30,000 x 3.8% (before $40 exemption credit and school surtax)."
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 3040,
+    "source": "Computed: 80,000 x 3.8% (before credits/surtax)."
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 4560,
+    "source": "Computed: 120,000 x 3.8% (before $80 exemption credits/surtax)."
+   }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1140,
+    "source": "Computed at 3.8%."
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 3040,
+    "source": "Computed at 3.8%."
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 4560,
+    "source": "Computed at 3.8%."
+   }
+  ]
+ },
+ "KS": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1586.6,
+    "source": "Computed from K.S.A. 79-32,110 schedule: 1,196 + 5.58% x 7,000."
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 4376.6,
+    "source": "Computed: 1,196 + 5.58% x 57,000."
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 6521.2,
+    "source": "Computed: 2,392 + 5.58% x 74,000."
+   }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1586.6,
+    "source": "Computed from statute schedule."
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 4376.6,
+    "source": "Computed from statute schedule."
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 6521.2,
+    "source": "Computed from statute schedule."
+   }
+  ]
+ },
+ "KY": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1050,
+    "source": "Computed: 30,000 x 3.5%. (DOR formula example: taxable 35,880 -> 1,255.80 confirms method.)"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 2800,
+    "source": "Computed: 80,000 x 3.5%."
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 4200,
+    "source": "Computed: 120,000 x 3.5% (flat, identical joint or combined)."
+   }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1050,
+    "source": "Computed at 3.5%."
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 2800,
+    "source": "Computed at 3.5%."
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 4200,
+    "source": "Computed at 3.5%."
+   }
+  ]
+ },
+ "LA": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 900,
+    "source": "Computed: 30,000 x 3%."
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 2400,
+    "source": "Computed: 80,000 x 3%."
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 3600,
+    "source": "Computed: 120,000 x 3%."
+   }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 900,
+    "source": "Computed at 3%."
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 2400,
+    "source": "Computed at 3%."
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 3600,
+    "source": "Computed at 3%."
+   }
+  ]
+ },
+ "ME": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1764.5,
+    "source": "Computed from MRS 2026 schedule: 1,589 + 6.75% x 2,600 (MRS tax tables may round to whole dollars)."
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 5200.23,
+    "source": "Computed: 4,117 + 7.15% x 15,150."
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 7578.63,
+    "source": "Computed: 3,181 + 6.75% x 65,150."
+   }
+  ]
+ },
+ "MD": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1372.5,
+    "source": "computed from 2026 Schedule I: 90 + 4.75% x (30,000 - 3,000). State tax only; county tax extra."
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 3747.5,
+    "source": "computed from 2026 Schedule I: 90 + 4.75% x (80,000 - 3,000)"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 5647.5,
+    "source": "computed from 2026 Schedule II: 90 + 4.75% x (120,000 - 3,000)"
+   }
+  ]
+ },
+ "MA": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1500,
+    "source": "computed: 5% x taxable 5% income (Form 1 instructions: above $24,000 multiply by .05)"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 4000,
+    "source": "computed: 5% x 80,000"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 6000,
+    "source": "computed: 5% x 120,000"
+   }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1500,
+    "source": "computed: 5% x 30,000"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 4000,
+    "source": "computed: 5% x 80,000"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 6000,
+    "source": "computed: 5% x 120,000"
+   }
+  ]
+ },
+ "MI": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1275,
+    "source": "computed: 4.25% x 30,000 (flat rate)"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 3400,
+    "source": "computed: 4.25% x 80,000"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 5100,
+    "source": "computed: 4.25% x 120,000"
+   }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1275,
+    "source": "computed: 4.25% x 30,000"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 3400,
+    "source": "computed: 4.25% x 80,000"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 5100,
+    "source": "computed: 4.25% x 120,000"
+   }
+  ]
+ },
+ "MN": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1605,
+    "source": "computed from the official rate schedule (DOR publishes a tax table for return filing; schedule-derived values may differ from table by a few dollars due to table midpoints)"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 4957.01,
+    "source": "computed from the official rate schedule"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 7453.85,
+    "source": "computed from the official rate schedule"
+   }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1605,
+    "source": "computed from the official rate schedule (DOR publishes a tax table for return filing; schedule-derived values may differ from table by a few dollars due to table midpoints)"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 4941.35,
+    "source": "computed from the official rate schedule"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 7430.94,
+    "source": "computed from the official rate schedule"
+   }
+  ]
+ },
+ "MS": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 800,
+    "source": "computed per DOR method: (30,000 - 10,000) x 4%"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 2800,
+    "source": "computed: (80,000 - 10,000) x 4%"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 4400,
+    "source": "computed, ONE-earner couple: (120,000 - 10,000) x 4%. Two-earner couple with each spouse >= $10,000 taxable: (120,000 - 20,000) x 4% = $4,000 (DOR combined-return example method)."
+   }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 750,
+    "source": "computed: (30,000 - 10,000) x 3.75%"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 2625,
+    "source": "computed: (80,000 - 10,000) x 3.75%"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 4125,
+    "source": "computed, one-earner couple: (120,000 - 10,000) x 3.75%; two-earner couple: (120,000 - 20,000) x 3.75% = $3,750"
+   }
+  ]
+ },
+ "MO": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1229.51,
+    "source": "computed from DOR 2026 chart: 263 + 4.7% x (30,000 - 9,436); DOR tax table would round to whole dollars (~$1,230)"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 3579.51,
+    "source": "computed: 263 + 4.7% x (80,000 - 9,436)"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 5459.51,
+    "source": "computed: 263 + 4.7% x (120,000 - 9,436)"
+   }
+  ]
+ },
+ "MT": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1410,
+    "source": "Computed from 2026 rate schedule in Publication 1 (30,000 × 4.7%)."
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 4068.75,
+    "source": "Computed: 47,500 × 4.7% = 2,232.50 + 32,500 × 5.65% = 1,836.25."
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 5877.5,
+    "source": "Computed: 95,000 × 4.7% = 4,465 + 25,000 × 5.65% = 1,412.50."
+   }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1410,
+    "source": "Computed from 2027 schedule."
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 3865,
+    "source": "Computed: 65,000 × 4.7% = 3,055 + 15,000 × 5.4% = 810."
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 5640,
+    "source": "Computed: 120,000 × 4.7%."
+   }
+  ]
+ },
+ "NE": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1064.13,
+    "source": "Computed from 2026 Tax Calculation Schedule: 825.71 + 4.55% × 5,240 (before $176 exemption credit)."
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 3339.13,
+    "source": "Computed: 1,514.58 + 4.55% × 40,100 (before exemption credit)."
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 4858.26,
+    "source": "Computed: 3,029.16 + 4.55% × 40,200 (before exemption credits)."
+   }
+  ]
+ },
+ "NJ": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 455,
+    "source": "2026 NJ-1040 Tax Table row 30,000–30,050 single = $455; schedule: 30,000×.0175−70 = 455.00"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 2969.75,
+    "source": "Computed from Table A: 80,000×.0637−2,126.25. (Tax Table rows 79,950–80,000 = $2,968; 80,000–80,050 = $2,971, midpoint method.)"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 3855,
+    "source": "Computed from Table B (required ≥ $100,000): 120,000×.05525−2,775"
+   }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 455,
+    "source": "Computed from 2027 Table A"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 2969.75,
+    "source": "Computed from 2027 Table A"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 3855,
+    "source": "Computed from 2027 Table B"
+   }
+  ]
+ },
+ "NM": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1015,
+    "source": "Computed from brackets (82.5+352+13,500×4.3%); matches 2025 official table method."
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 3378,
+    "source": "Computed: 2,716.5 + 13,500×4.9%."
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 5067,
+    "source": "Official over-$100k schedule: $4,087 + 4.9% × 20,000."
+   }
+  ]
+ },
+ "NY": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1455.4,
+    "source": "Computed from IT-2105-I (2026) schedule: 586 + 5.40% × 16,100 (NYAGI ≤ 107,650, no recapture)."
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 4155.4,
+    "source": "Computed: 586 + 5.40% × 66,100 (assumes NYAGI = 88,000 ≤ 107,650)."
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 6336.32,
+    "source": "Computed with recapture worksheet, assuming NYAGI = 136,050 (TI + 16,050 std ded): sched = 1,174 + 5.40% × 92,100 = 6,147.40; flat 5.40% × 120,000 = 6,480; (6,480 − 6,147.40) × 0.5680 = 188.92 → 6,336.32. Without recapture (NYAGI ≤ 107,650) it would be 6,147.40."
+   }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1425.3,
+    "source": "Computed from statute: 572 + 5.30% × 16,100."
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 4075.3,
+    "source": "Computed: 572 + 5.30% × 66,100 (no recapture)."
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 6027.3,
+    "source": "Computed from schedule only: 1,146 + 5.30% × 92,100 (before any recapture; recapture applies if NYAGI > 107,650)."
+   }
+  ]
+ },
+ "NC": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1197,
+    "source": "Computed: 30,000 × 3.99%."
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 3192,
+    "source": "Computed: 80,000 × 3.99%."
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 4788,
+    "source": "Computed: 120,000 × 3.99%."
+   }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1047,
+    "source": "Computed: 30,000 × 3.49%."
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 2792,
+    "source": "Computed: 80,000 × 3.49%."
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 4188,
+    "source": "Computed: 120,000 × 3.49%."
+   }
+  ]
+ },
+ "OH": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 440.63,
+    "source": "Computed from the 2026 bracket table: $332 + 2.75% × $3,950 (line 8a liability, before credits)"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 1815.63,
+    "source": "Computed from the 2026 bracket table: $332 + 2.75% × $53,950 (before credits)"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 2915.63,
+    "source": "Computed: $332 + 2.75% × $93,950 = $2,915.63 before credits. If both spouses have $500+ wages and MAGI less exemptions is $75,001–$499,999, the joint filing credit is 5% = $145.78, giving $2,769.85."
+   },
+   {
+    "status": "single",
+    "taxableIncome": 68050,
+    "tax": 1487,
+    "source": "Worked example in the 2026 IT 1040 draft instructions"
+   }
+  ]
+ },
+ "OK": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1136,
+    "source": "2026 OTC tax table row $30,000–$30,050, single column (schedule at exactly $30,000 gives $1,135.25; table uses bracket midpoint)"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 3386,
+    "source": "2026 OTC tax table row $80,000–$80,050, single column"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 4970,
+    "source": "2026 OTC worksheet for $95,000+: $3,845 + 0.045 × $25,000 = $4,970"
+   }
+  ]
+ },
+ "OR": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 2305.5,
+    "source": "Computed from 2026 Chart S: $678 + 8.75% × ($30,000 − $11,400). Tax before exemption credit."
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 6680.5,
+    "source": "Computed from 2026 Chart S: $678 + 8.75% × $68,600. Before credit."
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 9862,
+    "source": "Computed from 2026 Chart J: $1,357 + 8.75% × $97,200. Before credit."
+   },
+   {
+    "status": "married",
+    "taxableIncome": 68000,
+    "tax": 5312,
+    "source": "Worked example in 2026 Publication OR-ESTIMATE (Chart J)"
+   }
+  ]
+ },
+ "PA": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 921,
+    "source": "Computed: 3.07% × $30,000 (flat rate; before any Tax Forgiveness, which does not apply at this income)"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 2456,
+    "source": "Computed: 3.07% × $80,000"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 3684,
+    "source": "Computed: 3.07% × $120,000"
+   }
+  ]
+ },
+ "SC": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 597,
+    "source": "Computed from IL #26-20 schedule: 5.21% x 30,000 - 966 = 597.00 (also = 1.99% x 30,000). SC1040TT table value may differ slightly."
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 3202,
+    "source": "Computed from IL #26-20 schedule: 5.21% x 80,000 - 966"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 5286,
+    "source": "Computed from IL #26-20 schedule (single schedule for all statuses): 5.21% x 120,000 - 966"
+   }
+  ]
+ },
+ "UT": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 515.95,
+    "source": "Computed from 2026 TC-40 lines 8-20: 1,335.00 - (966.00 - 0.013 x 11,304) ; assumes federal SD $16,100, no dependents"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 3390.95,
+    "source": "Computed from 2026 TC-40: 3,560.00 - (966.00 - 0.013 x 61,304); fed SD $16,100, no dependents"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 4481.9,
+    "source": "Computed from 2026 TC-40: 5,340.00 - (1,932.00 - 0.013 x 82,608); fed SD $32,200, no dependents"
+   }
+  ]
+ },
+ "VT": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1005,
+    "source": "Computed from 2026 Schedule X (IN-114 instructions)"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 3630.5,
+    "source": "Computed from 2026 Schedule X: 1,700 + 6.60% x 29,250"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 5166.8,
+    "source": "Computed from 2026 Schedule Y-1: 2,837 + 6.60% x 35,300 (AGI assumed <= $150,000 so 3% minimum tax not triggered)"
+   }
+  ]
+ },
+ "VA": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1467.5,
+    "source": "Computed from VA rate schedule: 720 + 5.75% x 13,000"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 4342.5,
+    "source": "Computed: 720 + 5.75% x 63,000"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 6642.5,
+    "source": "Computed: 720 + 5.75% x 103,000 (same schedule for all statuses)"
+   }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1467.5,
+    "source": "Computed (rates unchanged)"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 4342.5,
+    "source": "Computed (rates unchanged)"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 6642.5,
+    "source": "Computed (rates unchanged)"
+   }
+  ]
+ },
+ "WV": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 790.5,
+    "source": "Computed from § 11-21-4j: 632.50 + 3.16% x 5,000"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 2866.5,
+    "source": "Computed: 1,950.50 + 4.58% x 20,000"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 4698.5,
+    "source": "Computed: 1,950.50 + 4.58% x 60,000 (same schedule as single)"
+   }
+  ]
+ },
+ "WI": {
+  "2026": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 1184.01,
+    "source": "Computed from 2026 Schedule A: 528.85 + 4.4% x 14,890"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 3636.46,
+    "source": "Computed from 2026 Schedule A: 2,149.81 + 5.3% x 28,050"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 5555.31,
+    "source": "Computed from 2026 Schedule B: 2,866.09 + 5.3% x 50,740"
+   }
+  ]
+ }
+}

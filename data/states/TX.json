@@ -1,0 +1,11 @@
+{
+ "code": "TX",
+ "hasWageIncomeTax": false,
+ "fallbackYear": null,
+ "years": {},
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "",
+ "notes": [],
+ "noTaxSource": "https://comptroller.texas.gov/economy/in-depth/special-reports/small-business/small-business-report.pdf"
+}

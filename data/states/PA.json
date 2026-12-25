@@ -1,0 +1,139 @@
+{
+ "code": "PA",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2027",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0307
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0307
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0307
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "none",
+    "single": 0,
+    "married": 0,
+    "hoh": 0,
+    "perDependent": 0
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Pennsylvania General Assembly, Tax Reform Code of 1971 (Act 2 of 1971), Article III, Section 302 (72 P.S. 7302)",
+     "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1971&SessInd=0&ActNum=0002.&chpt=003.&subchpt=000."
+    },
+    {
+     "title": "Same statute, Section 304 Special Tax Provisions for Poverty (72 P.S. 7304)",
+     "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1971&SessInd=0&ActNum=0002.&chpt=003.&subchpt=000."
+    },
+    {
+     "title": "City of Philadelphia, Wage Tax (employers)",
+     "url": "https://www.phila.gov/services/payments-assistance-taxes/business-taxes/wage-tax-employers/"
+    }
+   ]
+  },
+  "2027": {
+   "status": "enacted",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0307
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0307
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0307
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "none",
+    "single": 0,
+    "married": 0,
+    "hoh": 0,
+    "perDependent": 0
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "72 P.S. 7302 / 7304",
+     "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1971&SessInd=0&ActNum=0002.&chpt=003.&subchpt=000."
+    }
+   ]
+  }
+ },
+ "payroll": {
+  "2026": [
+   {
+    "name": "Unemployment Compensation",
+    "employeeRate": 0.0007,
+    "wageBase": null,
+    "annualMax": null,
+    "kind": "fixed",
+    "source": "https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/uc-tax/employee-withholding.html"
+   }
+  ],
+  "2027": [
+   {
+    "name": "Unemployment Compensation",
+    "employeeRate": 0.0007,
+    "wageBase": null,
+    "annualMax": null,
+    "kind": "fixed",
+    "source": "https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/uc-tax/employee-withholding.html"
+   }
+  ]
+ },
+ "payrollFallbackYear": "2027",
+ "localNote": "Nearly every Pennsylvania municipality and school district levies a local Earned Income Tax on wages, typically 0.5% to 2% combined, plus a Local Services Tax of up to $52 a year. The Philadelphia wage tax is 3.735% for residents.",
+ "notes": [
+  "401(k) contributions do not reduce Pennsylvania taxable wages.",
+  "Local earned income tax applies in most of Pennsylvania and is not included unless you enter the rate."
+ ]
+}

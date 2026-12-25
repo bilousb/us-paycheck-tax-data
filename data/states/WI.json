@@ -1,0 +1,110 @@
+{
+ "code": "WI",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2026",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.035
+     },
+     {
+      "over": 15110,
+      "base": 528.85,
+      "rate": 0.044
+     },
+     {
+      "over": 51950,
+      "base": 2149.81,
+      "rate": 0.053
+     },
+     {
+      "over": 332720,
+      "base": 17030.62,
+      "rate": 0.0765
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.035
+     },
+     {
+      "over": 20150,
+      "base": 705.25,
+      "rate": 0.044
+     },
+     {
+      "over": 69260,
+      "base": 2866.09,
+      "rate": 0.053
+     },
+     {
+      "over": 443630,
+      "base": 22707.7,
+      "rate": 0.0765
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.035
+     },
+     {
+      "over": 15110,
+      "base": 528.85,
+      "rate": 0.044
+     },
+     {
+      "over": 51950,
+      "base": 2149.81,
+      "rate": 0.053
+     },
+     {
+      "over": 332720,
+      "base": 17030.62,
+      "rate": 0.0765
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 13960,
+    "married": 25840,
+    "hoh": 18030
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 700,
+    "married": 1400,
+    "hoh": 700,
+    "perDependent": 700
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Wisconsin DOR — DOR Tax Rates",
+     "url": "https://www.revenue.wi.gov/Pages/FAQS/pcs-taxrates.aspx"
+    },
+    {
+     "title": "Wisconsin DOR — 2026 Form 1-ES Instructions (D-101A, R. 1-26)",
+     "url": "https://www.revenue.wi.gov/TaxForms2026/2026-Form1-ES-Inst.pdf"
+    }
+   ]
+  }
+ },
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "No local income or wage taxes in Wisconsin.",
+ "notes": [
+  "Includes the sliding-scale standard deduction, which shrinks as income rises."
+ ]
+}

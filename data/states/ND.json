@@ -1,0 +1,95 @@
+{
+ "code": "ND",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2026",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 49575,
+      "base": 0,
+      "rate": 0.0195
+     },
+     {
+      "over": 250400,
+      "base": 3916.09,
+      "rate": 0.025
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 82800,
+      "base": 0,
+      "rate": 0.0195
+     },
+     {
+      "over": 304850,
+      "base": 4329.98,
+      "rate": 0.025
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 66400,
+      "base": 0,
+      "rate": 0.0195
+     },
+     {
+      "over": 277600,
+      "base": 4118.4,
+      "rate": 0.025
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": true,
+   "personalExemption": {
+    "type": "none",
+    "single": 0,
+    "married": 0,
+    "hoh": 0,
+    "perDependent": 0
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "North Dakota Office of State Tax Commissioner – Form ND-1ES 2026, Tax Rate Schedules",
+     "url": "https://www.tax.nd.gov/sites/www/files/documents/forms/individual/2025-iit/28709-form-nd-1es-2026.pdf"
+    },
+    {
+     "title": "N.D.C.C. §57-38-30.3",
+     "url": "https://ndlegis.gov/cencode/t57c38.pdf"
+    }
+   ]
+  }
+ },
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "No local income or wage taxes in North Dakota.",
+ "notes": [
+  "North Dakota taxes federal taxable income, so the federal standard deduction applies."
+ ]
+}

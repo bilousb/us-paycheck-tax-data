@@ -1,0 +1,159 @@
+{
+ "code": "KS",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2027",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.052
+     },
+     {
+      "over": 23000,
+      "base": 1196,
+      "rate": 0.0558
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.052
+     },
+     {
+      "over": 46000,
+      "base": 2392,
+      "rate": 0.0558
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.052
+     },
+     {
+      "over": 23000,
+      "base": 1196,
+      "rate": 0.0558
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 3605,
+    "married": 8240,
+    "hoh": 6180
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 9160,
+    "married": 18320,
+    "hoh": 11480,
+    "perDependent": 2320
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "K.S.A. 79-32,110 (Kansas Revisor of Statutes)",
+     "url": "https://ksrevisor.gov/statutes/chapters/ch79/079_032_0110.html"
+    },
+    {
+     "title": "K.S.A. 79-32,119",
+     "url": "https://ksrevisor.gov/statutes/chapters/ch79/079_032_0119.html"
+    },
+    {
+     "title": "K.S.A. 79-32,121",
+     "url": "https://ksrevisor.gov/statutes/chapters/ch79/079_032_0121.html"
+    },
+    {
+     "title": "K.S.A. 79-32,110c",
+     "url": "https://ksrevisor.gov/statutes/chapters/ch79/079_032_0110c.html"
+    },
+    {
+     "title": "KDOR Notice 25-06",
+     "url": "https://ksrevenue.gov/taxnotices/notice25-06.pdf"
+    }
+   ]
+  },
+  "2027": {
+   "status": "enacted",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.052
+     },
+     {
+      "over": 23000,
+      "base": 1196,
+      "rate": 0.0558
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.052
+     },
+     {
+      "over": 46000,
+      "base": 2392,
+      "rate": 0.0558
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.052
+     },
+     {
+      "over": 23000,
+      "base": 1196,
+      "rate": 0.0558
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 3605,
+    "married": 8240,
+    "hoh": 6180
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 9160,
+    "married": 18320,
+    "hoh": 11480,
+    "perDependent": 2320
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "K.S.A. 79-32,110 / 79-32,119 / 79-32,121",
+     "url": "https://ksrevisor.gov/statutes/chapters/ch79/079_032_0110.html"
+    },
+    {
+     "title": "KDOR Notice 26-11",
+     "url": "https://www.ksrevenue.gov/taxnotices/notice26-11.pdf"
+    }
+   ]
+  }
+ },
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "No local income tax on wages (some localities historically levied intangibles taxes on investment income only).",
+ "notes": [
+  "Head of household uses the single rate schedule with a larger exemption."
+ ]
+}

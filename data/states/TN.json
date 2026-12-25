@@ -1,0 +1,11 @@
+{
+ "code": "TN",
+ "hasWageIncomeTax": false,
+ "fallbackYear": null,
+ "years": {},
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "",
+ "notes": [],
+ "noTaxSource": "https://www.tn.gov/revenue/taxes/hall-income-tax.html"
+}

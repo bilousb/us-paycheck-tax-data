@@ -1,0 +1,316 @@
+{
+ "code": "CT",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2027",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 10000,
+      "base": 200,
+      "rate": 0.045
+     },
+     {
+      "over": 50000,
+      "base": 2000,
+      "rate": 0.055
+     },
+     {
+      "over": 100000,
+      "base": 4750,
+      "rate": 0.06
+     },
+     {
+      "over": 200000,
+      "base": 10750,
+      "rate": 0.065
+     },
+     {
+      "over": 250000,
+      "base": 14000,
+      "rate": 0.069
+     },
+     {
+      "over": 500000,
+      "base": 31250,
+      "rate": 0.0699
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 20000,
+      "base": 400,
+      "rate": 0.045
+     },
+     {
+      "over": 100000,
+      "base": 4000,
+      "rate": 0.055
+     },
+     {
+      "over": 200000,
+      "base": 9500,
+      "rate": 0.06
+     },
+     {
+      "over": 400000,
+      "base": 21500,
+      "rate": 0.065
+     },
+     {
+      "over": 500000,
+      "base": 28000,
+      "rate": 0.069
+     },
+     {
+      "over": 1000000,
+      "base": 62500,
+      "rate": 0.0699
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 16000,
+      "base": 320,
+      "rate": 0.045
+     },
+     {
+      "over": 80000,
+      "base": 3200,
+      "rate": 0.055
+     },
+     {
+      "over": 160000,
+      "base": 7600,
+      "rate": 0.06
+     },
+     {
+      "over": 320000,
+      "base": 17200,
+      "rate": 0.065
+     },
+     {
+      "over": 400000,
+      "base": 22400,
+      "rate": 0.069
+     },
+     {
+      "over": 800000,
+      "base": 50000,
+      "rate": 0.0699
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 15000,
+    "married": 24000,
+    "hoh": 19000,
+    "perDependent": 0
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "CT DRS Form CT-1040 TCS (Rev. 12/25), 2025 Tax Calculation Schedule, Tables A-E (retrieved via Wayback copy of the official portal.ct.gov PDF, snapshot 2026-12-08; portal.ct.gov unreachable from this network)",
+     "url": "https://portal.ct.gov/-/media/drs/forms/2025/income/ct-1040-tcs_1225.pdf"
+    },
+    {
+     "title": "OLR Report 2026-R-0076, 2026 Acts Affecting Taxes (Wayback copy)",
+     "url": "https://prdext3.cga.ct.gov/olr/Documents/year/AA/2026AA-0076_2026%20Acts%20Affecting%20Taxes.pdf"
+    },
+    {
+     "title": "CT DRS 2025 Legislative Overview - Income Tax; 2025 November Special Session overview (Wayback copies)",
+     "url": "https://portal.ct.gov/drs/miscellaneous-taxes/other-tax-page/state-tax-developments/2025-developments/income-tax"
+    }
+   ]
+  },
+  "2027": {
+   "status": "enacted",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 10000,
+      "base": 200,
+      "rate": 0.045
+     },
+     {
+      "over": 50000,
+      "base": 2000,
+      "rate": 0.055
+     },
+     {
+      "over": 100000,
+      "base": 4750,
+      "rate": 0.06
+     },
+     {
+      "over": 200000,
+      "base": 10750,
+      "rate": 0.065
+     },
+     {
+      "over": 250000,
+      "base": 14000,
+      "rate": 0.069
+     },
+     {
+      "over": 500000,
+      "base": 31250,
+      "rate": 0.0699
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 20000,
+      "base": 400,
+      "rate": 0.045
+     },
+     {
+      "over": 100000,
+      "base": 4000,
+      "rate": 0.055
+     },
+     {
+      "over": 200000,
+      "base": 9500,
+      "rate": 0.06
+     },
+     {
+      "over": 400000,
+      "base": 21500,
+      "rate": 0.065
+     },
+     {
+      "over": 500000,
+      "base": 28000,
+      "rate": 0.069
+     },
+     {
+      "over": 1000000,
+      "base": 62500,
+      "rate": 0.0699
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 16000,
+      "base": 320,
+      "rate": 0.045
+     },
+     {
+      "over": 80000,
+      "base": 3200,
+      "rate": 0.055
+     },
+     {
+      "over": 160000,
+      "base": 7600,
+      "rate": 0.06
+     },
+     {
+      "over": 320000,
+      "base": 17200,
+      "rate": 0.065
+     },
+     {
+      "over": 400000,
+      "base": 22400,
+      "rate": 0.069
+     },
+     {
+      "over": 800000,
+      "base": 50000,
+      "rate": 0.0699
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 15000,
+    "married": 24000,
+    "hoh": 19000,
+    "perDependent": 0
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "CT DRS Form CT-1040 TCS (Rev. 12/25), 2025 Tax Calculation Schedule, Tables A-E (retrieved via Wayback copy of the official portal.ct.gov PDF, snapshot 2026-12-08; portal.ct.gov unreachable from this network)",
+     "url": "https://portal.ct.gov/-/media/drs/forms/2025/income/ct-1040-tcs_1225.pdf"
+    },
+    {
+     "title": "OLR Report 2026-R-0076, 2026 Acts Affecting Taxes (Wayback copy)",
+     "url": "https://prdext3.cga.ct.gov/olr/Documents/year/AA/2026AA-0076_2026%20Acts%20Affecting%20Taxes.pdf"
+    },
+    {
+     "title": "CT DRS 2025 Legislative Overview - Income Tax; 2025 November Special Session overview (Wayback copies)",
+     "url": "https://portal.ct.gov/drs/miscellaneous-taxes/other-tax-page/state-tax-developments/2025-developments/income-tax"
+    }
+   ]
+  }
+ },
+ "payroll": {
+  "2026": [
+   {
+    "name": "CT Paid Leave",
+    "employeeRate": 0.005,
+    "wageBase": 184500,
+    "annualMax": null,
+    "kind": "fixed",
+    "source": "https://www.ctpaidleave.org/how-ct-paid-leave-works/contributions?language=en_US"
+   }
+  ]
+ },
+ "payrollFallbackYear": "2026",
+ "localNote": "No local income or wage taxes in Connecticut.",
+ "notes": [
+  "Includes the personal exemption phase-out, the 2% rate phase-out, the benefit recapture and the personal tax credit (Tables A–E)."
+ ]
+}

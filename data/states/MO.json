@@ -1,0 +1,182 @@
+{
+ "code": "MO",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2026",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 1348,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 2696,
+      "base": 27,
+      "rate": 0.025
+     },
+     {
+      "over": 4044,
+      "base": 61,
+      "rate": 0.03
+     },
+     {
+      "over": 5392,
+      "base": 101,
+      "rate": 0.035
+     },
+     {
+      "over": 6740,
+      "base": 148,
+      "rate": 0.04
+     },
+     {
+      "over": 8088,
+      "base": 202,
+      "rate": 0.045
+     },
+     {
+      "over": 9436,
+      "base": 263,
+      "rate": 0.047
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 1348,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 2696,
+      "base": 27,
+      "rate": 0.025
+     },
+     {
+      "over": 4044,
+      "base": 61,
+      "rate": 0.03
+     },
+     {
+      "over": 5392,
+      "base": 101,
+      "rate": 0.035
+     },
+     {
+      "over": 6740,
+      "base": 148,
+      "rate": 0.04
+     },
+     {
+      "over": 8088,
+      "base": 202,
+      "rate": 0.045
+     },
+     {
+      "over": 9436,
+      "base": 263,
+      "rate": 0.047
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 1348,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 2696,
+      "base": 27,
+      "rate": 0.025
+     },
+     {
+      "over": 4044,
+      "base": 61,
+      "rate": 0.03
+     },
+     {
+      "over": 5392,
+      "base": 101,
+      "rate": 0.035
+     },
+     {
+      "over": 6740,
+      "base": 148,
+      "rate": 0.04
+     },
+     {
+      "over": 8088,
+      "base": 202,
+      "rate": 0.045
+     },
+     {
+      "over": 9436,
+      "base": 263,
+      "rate": 0.047
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": true,
+   "personalExemption": {
+    "type": "none",
+    "single": 0,
+    "married": 0,
+    "hoh": 0,
+    "perDependent": 0
+   },
+   "federalTaxDeductible": {
+    "type": "limited"
+   },
+   "sources": [
+    {
+     "title": "Missouri DOR - MO-1040ES 2026 Declaration of Estimated Tax (rev. 12/23/2025) - tax rate chart (via search-engine extract of the official PDF; dor.mo.gov blocks direct fetch)",
+     "url": "https://dor.mo.gov/forms/MO-1040ES_2026.pdf"
+    },
+    {
+     "title": "Missouri DOR - Individual Income Tax Year Changes / 2026 Tax Legislative Changes",
+     "url": "https://dor.mo.gov/taxation/individual/tax-types/income/year-changes/documents/2026-Tax-Legislative-Changes.pdf"
+    },
+    {
+     "title": "Missouri DOR - Withholding Formula 2026",
+     "url": "https://dor.mo.gov/forms/Withholding%20Formula_2026.pdf"
+    },
+    {
+     "title": "RSMo 143.171 (federal income tax deduction)",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=143.171"
+    },
+    {
+     "title": "Missouri DOR - Form MO-1040 2025 (federal tax percentage table)",
+     "url": "https://dor.mo.gov/forms/MO-1040%20Print%20Only_2025.pdf"
+    }
+   ]
+  }
+ },
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "Kansas City and St. Louis City levy a 1% earnings tax on residents' wages and on nonresidents working in the city; no other local income taxes.",
+ "notes": [
+  "Missouri uses the federal standard deduction and allows a partial deduction for federal income tax, which is included."
+ ]
+}

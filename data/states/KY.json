@@ -1,0 +1,130 @@
+{
+ "code": "KY",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2027",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.035
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.035
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.035
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 3360,
+    "married": 3360,
+    "hoh": 3360
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "none",
+    "single": 0,
+    "married": 0,
+    "hoh": 0,
+    "perDependent": 0
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "2026 Kentucky Withholding Tax Formula (42A003(TCF)(10-2025))",
+     "url": "https://revenue.ky.gov/Forms/2026%20Withholding%20Formula.pdf"
+    },
+    {
+     "title": "Kentucky DOR Announces 2026 Standard Deduction",
+     "url": "https://revenue.ky.gov/News/Pages/Kentucky-DOR-Announces-2026-Standard-Deduction.aspx"
+    },
+    {
+     "title": "KRS 141.020 (Kentucky General Assembly), effective June 27, 2025",
+     "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=56339"
+    },
+    {
+     "title": "2025 Form 740 Packet Instructions",
+     "url": "https://revenue.ky.gov/Forms/740%20Packet%20Instructions.pdf"
+    }
+   ]
+  },
+  "2027": {
+   "status": "enacted",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.035
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.035
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.035
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 3470,
+    "married": 3470,
+    "hoh": 3470
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "none",
+    "single": 0,
+    "married": 0,
+    "hoh": 0,
+    "perDependent": 0
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Kentucky DOR Announces 2027 Standard Deduction (Sept 11, 2026)",
+     "url": "https://revenue.ky.gov/News/Pages/Kentucky-DOR-Announces-2027-Standard-Deduction.aspx"
+    },
+    {
+     "title": "KRS 141.020 as of Dec 2026",
+     "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=56339"
+    },
+    {
+     "title": "26RS HB 13 bill record",
+     "url": "https://apps.legislature.ky.gov/record/26RS/hb13.html"
+    }
+   ]
+  }
+ },
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "Most Kentucky cities and counties levy an occupational license tax on wages earned there, commonly 0.5% to 2.5%.",
+ "notes": [
+  "The Family Size Tax Credit for low incomes is not modelled.",
+  "Married couples are calculated with one standard deduction."
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "code": "MS",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2027",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 10000,
+      "base": 0,
+      "rate": 0.04
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 10000,
+      "base": 0,
+      "rate": 0.04
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 10000,
+      "base": 0,
+      "rate": 0.04
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 2300,
+    "married": 4600,
+    "hoh": 3400
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 6000,
+    "married": 12000,
+    "hoh": 8000,
+    "perDependent": 1500
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Mississippi DOR - Individual Income Tax General Information (Exemptions, Deductions, Tax Rates)",
+     "url": "https://www.dor.ms.gov/general-information"
+    }
+   ]
+  },
+  "2027": {
+   "status": "enacted",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 10000,
+      "base": 0,
+      "rate": 0.0375
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 10000,
+      "base": 0,
+      "rate": 0.0375
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 10000,
+      "base": 0,
+      "rate": 0.0375
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 2300,
+    "married": 4600,
+    "hoh": 3400
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 6000,
+    "married": 12000,
+    "hoh": 8000,
+    "perDependent": 1500
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Mississippi DOR - Individual Income Tax General Information",
+     "url": "https://www.dor.ms.gov/general-information"
+    }
+   ]
+  }
+ },
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "No local income or wage taxes in Mississippi.",
+ "notes": [
+  "Married couples are calculated as one earner; when both spouses work, each gets the 0% rate on the first $10,000."
+ ]
+}

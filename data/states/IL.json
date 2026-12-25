@@ -1,0 +1,117 @@
+{
+ "code": "IL",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2027",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0495
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0495
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0495
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 2925,
+    "married": 5850,
+    "hoh": 2925,
+    "perDependent": 2925
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Illinois Booklet IL-700-T, Illinois Withholding Tax Tables, effective January 1, 2026",
+     "url": "https://tax.illinois.gov/content/dam/soi/en/web/tax/forms/withholding/documents/2026/il-700-t.pdf"
+    },
+    {
+     "title": "Illinois 2025 Form IL-1040 Instructions",
+     "url": "https://tax.illinois.gov/content/dam/soi/en/web/tax/forms/incometax/documents/currentyear/individual/il-1040-instr.pdf"
+    }
+   ]
+  },
+  "2027": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0495
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0495
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0495
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 3025,
+    "married": 6050,
+    "hoh": 3025,
+    "perDependent": 3025
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Illinois Booklet IL-700-T, Illinois Withholding Tax Tables, effective January 1, 2027",
+     "url": "https://tax.illinois.gov/content/dam/soi/en/web/tax/forms/withholding/documents/2027/il-700-t.pdf"
+    },
+    {
+     "title": "Illinois 2025 Form IL-1040 Instructions",
+     "url": "https://tax.illinois.gov/content/dam/soi/en/web/tax/forms/incometax/documents/currentyear/individual/il-1040-instr.pdf"
+    }
+   ]
+  }
+ },
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "No local income or wage taxes in Illinois (Chicago has none on wages).",
+ "notes": [
+  "The exemption is not allowed when income is over $250,000 ($500,000 on a joint return)."
+ ]
+}

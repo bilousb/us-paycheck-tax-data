@@ -1,0 +1,69 @@
+{
+ "code": "UT",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2026",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0445
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0445
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0445
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "credit",
+    "single": 0,
+    "married": 0,
+    "hoh": 0,
+    "perDependent": 0
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Utah S.B. 60 (2026 General Session), Enrolled Copy — Income Tax Rate Amendments",
+     "url": "https://le.utah.gov/Session/2026/bills/enrolled/SB0060.pdf"
+    },
+    {
+     "title": "Utah State Tax Commission 2026 TC-40 (marked FINAL 11/30/26)",
+     "url": "https://files.tax.utah.gov/tax/forms/drafts/tc-40.pdf"
+    },
+    {
+     "title": "IRS — 2026 federal standard deduction (Rev. Proc. 2025-32 / OBBBA)",
+     "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill"
+    }
+   ]
+  }
+ },
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "No local income or wage taxes in Utah.",
+ "notes": [
+  "Includes the taxpayer tax credit, which replaces a standard deduction in Utah."
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "code": "NH",
+ "hasWageIncomeTax": false,
+ "fallbackYear": null,
+ "years": {},
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "",
+ "notes": [],
+ "noTaxSource": "https://www.revenue.nh.gov/news-and-media/repeal-nh-interest-and-dividends-tax-now-effect"
+}

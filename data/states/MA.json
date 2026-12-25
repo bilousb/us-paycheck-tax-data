@@ -1,0 +1,164 @@
+{
+ "code": "MA",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2027",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.05
+     },
+     {
+      "over": 1107750,
+      "base": 55387.5,
+      "rate": 0.09
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.05
+     },
+     {
+      "over": 1107750,
+      "base": 55387.5,
+      "rate": 0.09
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.05
+     },
+     {
+      "over": 1107750,
+      "base": 55387.5,
+      "rate": 0.09
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 4400,
+    "married": 8800,
+    "hoh": 6800,
+    "perDependent": 1000
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Massachusetts DOR - DRAFT 2026 Form 1 Instructions (draft as of Dec 3, 2026)",
+     "url": "https://www.mass.gov/doc/draft-2026-form-1-instructions/download"
+    },
+    {
+     "title": "mass.gov - Massachusetts tax rates page (via search result summary; page returned 403 to direct fetch)",
+     "url": "https://www.mass.gov/info-details/tax-rates"
+    }
+   ]
+  },
+  "2027": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.05
+     },
+     {
+      "over": 1143700,
+      "base": 57185,
+      "rate": 0.09
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.05
+     },
+     {
+      "over": 1143700,
+      "base": 57185,
+      "rate": 0.09
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.05
+     },
+     {
+      "over": 1143700,
+      "base": 57185,
+      "rate": 0.09
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 4400,
+    "married": 8800,
+    "hoh": 6800,
+    "perDependent": 1000
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Massachusetts DOR - DRAFT Circular M, Income Tax Withholding Tables at 5.0% effective January 1, 2027 (draft as of Dec 11, 2026)",
+     "url": "https://www.mass.gov/doc/draft-massachusetts-circular-m-income-tax-withholding-tables-at-50-effective-january-1-2027/download"
+    }
+   ]
+  }
+ },
+ "payroll": {
+  "2026": [
+   {
+    "name": "Paid Family and Medical Leave (PFML)",
+    "employeeRate": 0.0046,
+    "wageBase": 184500,
+    "annualMax": null,
+    "kind": "max",
+    "source": "https://www.mass.gov/info-details/paid-family-and-medical-leave-employer-contribution-rates-and-calculator"
+   }
+  ],
+  "2027": [
+   {
+    "name": "Paid Family and Medical Leave (PFML)",
+    "employeeRate": 0.0046,
+    "wageBase": 192300,
+    "annualMax": null,
+    "kind": "max",
+    "source": "https://www.mass.gov/info-details/paid-family-and-medical-leave-employer-contribution-rates-and-calculator"
+   }
+  ]
+ },
+ "payrollFallbackYear": "2027",
+ "localNote": "No local income or wage taxes in Massachusetts.",
+ "notes": [
+  "Includes the deduction for Social Security and Medicare tax (up to $2,000), the 4% surtax on income over the annual threshold, No Tax Status and the Limited Income Credit."
+ ]
+}

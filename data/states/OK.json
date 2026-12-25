@@ -1,0 +1,203 @@
+{
+ "code": "OK",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2027",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 3750,
+      "base": 0,
+      "rate": 0.025
+     },
+     {
+      "over": 4900,
+      "base": 28.75,
+      "rate": 0.035
+     },
+     {
+      "over": 7200,
+      "base": 109.25,
+      "rate": 0.045
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 7500,
+      "base": 0,
+      "rate": 0.025
+     },
+     {
+      "over": 9800,
+      "base": 57.5,
+      "rate": 0.035
+     },
+     {
+      "over": 14400,
+      "base": 218.5,
+      "rate": 0.045
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 7500,
+      "base": 0,
+      "rate": 0.025
+     },
+     {
+      "over": 9800,
+      "base": 57.5,
+      "rate": 0.035
+     },
+     {
+      "over": 14400,
+      "base": 218.5,
+      "rate": 0.045
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 6350,
+    "married": 12700,
+    "hoh": 9350
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 1000,
+    "married": 2000,
+    "hoh": 1000,
+    "perDependent": 1000
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Oklahoma Tax Commission, 2026 Oklahoma Resident Individual Income Tax Forms and Instructions (Form 511 packet, software-developer copy Dev511-Pkt-26)",
+     "url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/forms/software-developers/Dev511-Pkt-26.pdf"
+    },
+    {
+     "title": "Oklahoma Legislature, HB 2764 (2025) engrossed text, amending 68 O.S. 2355",
+     "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENGR/hB/HB2764%20ENGR.PDF"
+    }
+   ]
+  },
+  "2027": {
+   "status": "enacted",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 3750,
+      "base": 0,
+      "rate": 0.025
+     },
+     {
+      "over": 4900,
+      "base": 28.75,
+      "rate": 0.035
+     },
+     {
+      "over": 7200,
+      "base": 109.25,
+      "rate": 0.045
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 7500,
+      "base": 0,
+      "rate": 0.025
+     },
+     {
+      "over": 9800,
+      "base": 57.5,
+      "rate": 0.035
+     },
+     {
+      "over": 14400,
+      "base": 218.5,
+      "rate": 0.045
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 7500,
+      "base": 0,
+      "rate": 0.025
+     },
+     {
+      "over": 9800,
+      "base": 57.5,
+      "rate": 0.035
+     },
+     {
+      "over": 14400,
+      "base": 218.5,
+      "rate": 0.045
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 6350,
+    "married": 12700,
+    "hoh": 9350
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 1000,
+    "married": 2000,
+    "hoh": 1000,
+    "perDependent": 1000
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "HB 2764 (2025) engrossed text, 68 O.S. 2355(D)-(F) and 62 O.S. 34.103",
+     "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENGR/hB/HB2764%20ENGR.PDF"
+    }
+   ]
+  }
+ },
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "No local income or wage taxes in Oklahoma.",
+ "notes": [
+  "Head of household uses the joint rate schedule."
+ ]
+}

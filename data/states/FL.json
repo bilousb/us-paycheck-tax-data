@@ -1,0 +1,11 @@
+{
+ "code": "FL",
+ "hasWageIncomeTax": false,
+ "fallbackYear": null,
+ "years": {},
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "",
+ "notes": [],
+ "noTaxSource": "https://floridarevenue.com/Forms_library/current/brochure/gt800025.pdf"
+}

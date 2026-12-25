@@ -1,0 +1,11 @@
+{
+ "code": "NV",
+ "hasWageIncomeTax": false,
+ "fallbackYear": null,
+ "years": {},
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "",
+ "notes": [],
+ "noTaxSource": "https://tax.nv.gov/about-nevada-department-of-taxation/income-tax-in-nevada/"
+}

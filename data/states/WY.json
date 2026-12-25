@@ -1,0 +1,11 @@
+{
+ "code": "WY",
+ "hasWageIncomeTax": false,
+ "fallbackYear": null,
+ "years": {},
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "",
+ "notes": [],
+ "noTaxSource": "https://www.wyo.gov/about-wyoming"
+}

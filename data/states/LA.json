@@ -1,0 +1,73 @@
+{
+ "code": "LA",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2026",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.03
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.03
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.03
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 12838,
+    "married": 25676,
+    "hoh": 25676
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "none",
+    "single": 0,
+    "married": 0,
+    "hoh": 0,
+    "perDependent": 0
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "LDR Revenue Information Bulletin 26-019 (Sept 28, 2026): Inflation Adjustment to Standard Deduction and Retirement Income Exemption",
+     "url": "https://dam.ldr.la.gov/lawspolicies/RIB%2026-019.pdf"
+    },
+    {
+     "title": "La. R.S. 47:32 (legis.la.gov)",
+     "url": "https://www.legis.la.gov/legis/Law.aspx?d=101946"
+    },
+    {
+     "title": "LDR Individual Income Tax page",
+     "url": "https://www.revenue.la.gov/individuals/general-resources/individual-income-tax"
+    },
+    {
+     "title": "LDR Form R-1210 (1/26) Withholding Tax Formula Method",
+     "url": "https://dam.ldr.la.gov/taxforms/R-1210-1-26.pdf"
+    }
+   ]
+  }
+ },
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "No local income or wage taxes in Louisiana.",
+ "notes": [
+  "Louisiana had not published the 2027 standard deduction when this page was updated, so 2026 figures are shown."
+ ]
+}

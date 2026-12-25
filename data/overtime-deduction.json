@@ -1,0 +1,54 @@
+{
+ "years": "2025-2028 (tax years beginning after 12/31/2024 and before 1/1/2029; P.L. 119-21, IRC sec. 225)",
+ "maxDeduction": {
+  "perReturn": 12500,
+  "jointReturn": 25000
+ },
+ "phaseOut": {
+  "magiThresholdSingleHohQss": 150000,
+  "magiThresholdMfj": 300000,
+  "reduction": "$100 for each $1,000 by which MAGI exceeds the threshold (per IRM procedural update ts-21-0126-0070 and IRC 225(b)(2); example: single, $27,000 QOC, $165,000 MAGI -> $11,000 deduction)",
+  "marriedFilingSeparately": "not eligible (must file jointly if married)"
+ },
+ "whatQualifies": "Only overtime compensation required under FLSA section 7 (29 USC 207) for covered, non-exempt employees, and only the premium portion in excess of the regular rate (the 'half' of time-and-a-half). Overtime paid beyond FLSA requirements (e.g. double time premium beyond 0.5x, state-law/contract-only overtime) does not qualify. Reported on Form W-2 box 12 code TT from 2026. SSN required.",
+ "itemizerStatus": "Available whether the taxpayer itemizes or takes the standard deduction (below-AGI deduction on Schedule 1-A).",
+ "affectsFICA": false,
+ "ficaNote": "FS-2026-13 Q1: overtime compensation is not excluded from wages for employment taxes including income tax withholding, social security (and Medicare), and FUTA. So Social Security 6.2% and Medicare 1.45% apply to full overtime pay.",
+ "withholding": "Employers may NOT reduce withholding for the deduction automatically (FS-2026-13 Q8). It is reflected only if the employee files a new Form W-4: Step 4(b) Deductions Worksheet line 1b (2026 and 2027 W-4): 'If your total income is less than $150,000 ($300,000 if married filing jointly), enter an estimate of your qualified overtime compensation up to $12,500 ($25,000 if married filing jointly) of the \"and-a-half\" portion of time-and-a-half compensation'. MFS enters -0-. The line 15 total goes in W-4 Step 4(b), which Worksheet 1A line 1f subtracts from annualized wages.",
+ "relatedW4Step4bAmounts2027": {
+  "qualifiedTipsMax": 25000,
+  "carLoanInterestMax": 10000,
+  "seniorDeductionPerPerson65plus": 6000,
+  "seniorIncomeLimit": "75,000 (150,000 MFJ)"
+ },
+ "sources": [
+  {
+   "title": "IRS FS-2026-13 (Aug 2026) Updates to Q&A about the new deduction for qualified overtime compensation",
+   "url": "https://www.irs.gov/pub/taxpros/fs-2026-13.pdf"
+  },
+  {
+   "title": "IRS: One Big Beautiful Bill Act: Tax deductions for working Americans and seniors",
+   "url": "https://www.irs.gov/newsroom/one-big-beautiful-bill-act-tax-deductions-for-working-americans-and-seniors"
+  },
+  {
+   "title": "IRS: Questions and answers about the new deduction for qualified overtime compensation (FS-2026-01, superseded)",
+   "url": "https://www.irs.gov/newsroom/questions-and-answers-about-the-new-deduction-for-qualified-overtime-compensation"
+  },
+  {
+   "title": "IRM procedural update ts-21-0126-0070 (phase-out $100 per $1,000)",
+   "url": "https://www.irs.gov/pub/foia/ig/spder/ts-21-0126-0070.pdf"
+  },
+  {
+   "title": "Form W-4 (2027), Step 4(b) Deductions Worksheet",
+   "url": "https://www.irs.gov/pub/irs-pdf/fw4.pdf"
+  },
+  {
+   "title": "Form W-4 (2026)",
+   "url": "https://www.irs.gov/pub/irs-prior/fw4--2026.pdf"
+  },
+  {
+   "title": "Publication 15 (2027), qualified overtime section",
+   "url": "https://www.irs.gov/pub/irs-pdf/p15.pdf"
+  }
+ ]
+}

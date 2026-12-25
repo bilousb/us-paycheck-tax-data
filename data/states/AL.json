@@ -1,0 +1,194 @@
+{
+ "code": "AL",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2027",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 500,
+      "base": 10,
+      "rate": 0.04
+     },
+     {
+      "over": 3000,
+      "base": 110,
+      "rate": 0.05
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 1000,
+      "base": 20,
+      "rate": 0.04
+     },
+     {
+      "over": 6000,
+      "base": 220,
+      "rate": 0.05
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 500,
+      "base": 10,
+      "rate": 0.04
+     },
+     {
+      "over": 3000,
+      "base": 110,
+      "rate": 0.05
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 3000,
+    "married": 8500,
+    "hoh": 5200
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 1500,
+    "married": 3000,
+    "hoh": 3000,
+    "perDependent": 1000
+   },
+   "federalTaxDeductible": {
+    "type": "full"
+   },
+   "sources": [
+    {
+     "title": "ADOR 2025 Form 40 Booklet (instructions + tax table)",
+     "url": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/25f40bk.pdf"
+    },
+    {
+     "title": "ADOR 2025 Standard Deduction Chart / dependent exemption (Form 40NR instr. page 9)",
+     "url": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/25stddeduction40nr.pdf"
+    },
+    {
+     "title": "Act 2026 HB341 enrolled (amends Code of Ala. 40-18-19)",
+     "url": "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/HB341-enr.pdf"
+    },
+    {
+     "title": "ADOR Overtime Premium Deduction (Act 2026-604)",
+     "url": "https://www.revenue.alabama.gov/individual-corporate/overtime-premium-deduction-act-2026-604/"
+    }
+   ]
+  },
+  "2027": {
+   "status": "enacted",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 500,
+      "base": 10,
+      "rate": 0.04
+     },
+     {
+      "over": 3000,
+      "base": 110,
+      "rate": 0.05
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 1000,
+      "base": 20,
+      "rate": 0.04
+     },
+     {
+      "over": 6000,
+      "base": 220,
+      "rate": 0.05
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 500,
+      "base": 10,
+      "rate": 0.04
+     },
+     {
+      "over": 3000,
+      "base": 110,
+      "rate": 0.05
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 3000,
+    "married": 8500,
+    "hoh": 5200
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 1500,
+    "married": 3000,
+    "hoh": 3000,
+    "perDependent": 1000
+   },
+   "federalTaxDeductible": {
+    "type": "full"
+   },
+   "sources": [
+    {
+     "title": "ADOR 2025 Form 40 Booklet (instructions + tax table)",
+     "url": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/25f40bk.pdf"
+    },
+    {
+     "title": "ADOR 2025 Standard Deduction Chart / dependent exemption (Form 40NR instr. page 9)",
+     "url": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/25stddeduction40nr.pdf"
+    },
+    {
+     "title": "Act 2026 HB341 enrolled (amends Code of Ala. 40-18-19)",
+     "url": "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/HB341-enr.pdf"
+    },
+    {
+     "title": "ADOR Overtime Premium Deduction (Act 2026-604)",
+     "url": "https://www.revenue.alabama.gov/individual-corporate/overtime-premium-deduction-act-2026-604/"
+    }
+   ]
+  }
+ },
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "Some Alabama cities and counties levy an occupational tax on wages, typically 0.5% to 2% (for example Birmingham 1%). Most of the state has none.",
+ "notes": [
+  "Federal income tax is deducted before Alabama tax is figured.",
+  "The standard deduction and dependent exemption shrink as income rises."
+ ]
+}

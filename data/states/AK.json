@@ -1,0 +1,32 @@
+{
+ "code": "AK",
+ "hasWageIncomeTax": false,
+ "fallbackYear": null,
+ "years": {},
+ "payroll": {
+  "2026": [
+   {
+    "name": "Unemployment Insurance",
+    "employeeRate": 0.005,
+    "wageBase": 54200,
+    "annualMax": 271,
+    "kind": "fixed",
+    "source": "https://labor.alaska.gov/estax/faq/w1.htm"
+   }
+  ],
+  "2027": [
+   {
+    "name": "Unemployment Insurance",
+    "employeeRate": 0.005,
+    "wageBase": 56900,
+    "annualMax": 284.5,
+    "kind": "fixed",
+    "source": "https://labor.alaska.gov/estax/faq/w1.htm"
+   }
+  ]
+ },
+ "payrollFallbackYear": "2027",
+ "localNote": "",
+ "notes": [],
+ "noTaxSource": "https://www.commerce.alaska.gov/web/dcra/officeofthestateassessor/alaskataxfacts.aspx"
+}

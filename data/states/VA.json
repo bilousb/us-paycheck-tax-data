@@ -1,0 +1,211 @@
+{
+ "code": "VA",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2027",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 3000,
+      "base": 60,
+      "rate": 0.03
+     },
+     {
+      "over": 5000,
+      "base": 120,
+      "rate": 0.05
+     },
+     {
+      "over": 17000,
+      "base": 720,
+      "rate": 0.0575
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 3000,
+      "base": 60,
+      "rate": 0.03
+     },
+     {
+      "over": 5000,
+      "base": 120,
+      "rate": 0.05
+     },
+     {
+      "over": 17000,
+      "base": 720,
+      "rate": 0.0575
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 3000,
+      "base": 60,
+      "rate": 0.03
+     },
+     {
+      "over": 5000,
+      "base": 120,
+      "rate": 0.05
+     },
+     {
+      "over": 17000,
+      "base": 720,
+      "rate": 0.0575
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 8750,
+    "married": 17500,
+    "hoh": 8750
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 930,
+    "married": 1860,
+    "hoh": 930,
+    "perDependent": 930
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Virginia Tax, Income Tax Withholding Guide for Employers (Rev. 10/26)",
+     "url": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/employer-withholding-instructions.pdf"
+    },
+    {
+     "title": "Virginia Tax, New Virginia Tax Laws (July 7, 2026)",
+     "url": "https://tax.virginia.gov/news/new-virginia-tax-laws"
+    },
+    {
+     "title": "Virginia Tax, 2026 Legislative Summary",
+     "url": "https://www.tax.virginia.gov/sites/default/files/inline-files/2026-legislative-summary.pdf"
+    }
+   ]
+  },
+  "2027": {
+   "status": "enacted",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 3000,
+      "base": 60,
+      "rate": 0.03
+     },
+     {
+      "over": 5000,
+      "base": 120,
+      "rate": 0.05
+     },
+     {
+      "over": 17000,
+      "base": 720,
+      "rate": 0.0575
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 3000,
+      "base": 60,
+      "rate": 0.03
+     },
+     {
+      "over": 5000,
+      "base": 120,
+      "rate": 0.05
+     },
+     {
+      "over": 17000,
+      "base": 720,
+      "rate": 0.0575
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 3000,
+      "base": 60,
+      "rate": 0.03
+     },
+     {
+      "over": 5000,
+      "base": 120,
+      "rate": 0.05
+     },
+     {
+      "over": 17000,
+      "base": 720,
+      "rate": 0.0575
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 9200,
+    "married": 18400,
+    "hoh": 9200
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 930,
+    "married": 1860,
+    "hoh": 930,
+    "perDependent": 930
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Virginia Tax, 2026 Legislative Summary (Appropriation Act HB 30, Sp. Sess. I, Ch. 1, third enactment clause)",
+     "url": "https://www.tax.virginia.gov/sites/default/files/inline-files/2026-legislative-summary.pdf"
+    },
+    {
+     "title": "Code of Virginia § 58.1-320",
+     "url": "https://law.lis.virginia.gov/vacode/58.1-320/"
+    }
+   ]
+  }
+ },
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "No local income or wage taxes in Virginia.",
+ "notes": [
+  "Virginia has no head of household status; the single figures are used."
+ ]
+}

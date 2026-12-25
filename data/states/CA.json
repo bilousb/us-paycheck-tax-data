@@ -1,0 +1,211 @@
+{
+ "code": "CA",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2026",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.01
+     },
+     {
+      "over": 11456,
+      "base": 114.56,
+      "rate": 0.02
+     },
+     {
+      "over": 27157,
+      "base": 428.58,
+      "rate": 0.04
+     },
+     {
+      "over": 42861,
+      "base": 1056.74,
+      "rate": 0.06
+     },
+     {
+      "over": 59498,
+      "base": 2054.96,
+      "rate": 0.08
+     },
+     {
+      "over": 75197,
+      "base": 3310.88,
+      "rate": 0.093
+     },
+     {
+      "over": 384109,
+      "base": 32039.7,
+      "rate": 0.103
+     },
+     {
+      "over": 460927,
+      "base": 39951.95,
+      "rate": 0.113
+     },
+     {
+      "over": 768213,
+      "base": 74675.27,
+      "rate": 0.123
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.01
+     },
+     {
+      "over": 22912,
+      "base": 229.12,
+      "rate": 0.02
+     },
+     {
+      "over": 54314,
+      "base": 857.16,
+      "rate": 0.04
+     },
+     {
+      "over": 85722,
+      "base": 2113.48,
+      "rate": 0.06
+     },
+     {
+      "over": 118996,
+      "base": 4109.92,
+      "rate": 0.08
+     },
+     {
+      "over": 150394,
+      "base": 6621.76,
+      "rate": 0.093
+     },
+     {
+      "over": 768218,
+      "base": 64079.39,
+      "rate": 0.103
+     },
+     {
+      "over": 921854,
+      "base": 79903.9,
+      "rate": 0.113
+     },
+     {
+      "over": 1536426,
+      "base": 149350.54,
+      "rate": 0.123
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.01
+     },
+     {
+      "over": 22927,
+      "base": 229.27,
+      "rate": 0.02
+     },
+     {
+      "over": 54316,
+      "base": 857.05,
+      "rate": 0.04
+     },
+     {
+      "over": 70018,
+      "base": 1485.13,
+      "rate": 0.06
+     },
+     {
+      "over": 86654,
+      "base": 2483.29,
+      "rate": 0.08
+     },
+     {
+      "over": 102356,
+      "base": 3739.45,
+      "rate": 0.093
+     },
+     {
+      "over": 522385,
+      "base": 42802.15,
+      "rate": 0.103
+     },
+     {
+      "over": 626864,
+      "base": 53563.49,
+      "rate": 0.113
+     },
+     {
+      "over": 1044771,
+      "base": 100786.98,
+      "rate": 0.123
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 5900,
+    "married": 11800,
+    "hoh": 11800
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "credit",
+    "single": 158,
+    "married": 316,
+    "hoh": 158,
+    "perDependent": 491
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "FTB Tax News October 2026 - 2026 Indexing",
+     "url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html"
+    },
+    {
+     "title": "FTB 2026 California Tax Table (Form 540, line 19)",
+     "url": "https://www.ftb.ca.gov/forms/2026/2026-540-taxtable.pdf"
+    },
+    {
+     "title": "California Revenue and Taxation Code sec. 17043 (Mental Health Services Tax)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=17043"
+    }
+   ]
+  }
+ },
+ "payroll": {
+  "2026": [
+   {
+    "name": "State Disability Insurance (SDI)",
+    "employeeRate": 0.013,
+    "wageBase": null,
+    "annualMax": null,
+    "kind": "fixed",
+    "source": "https://edd.ca.gov/en/Payroll_taxes/Rates_and_withholding"
+   }
+  ],
+  "2027": [
+   {
+    "name": "State Disability Insurance (SDI)",
+    "employeeRate": 0.014,
+    "wageBase": null,
+    "annualMax": null,
+    "kind": "fixed",
+    "source": "https://edd.ca.gov/en/Payroll_taxes/Rates_and_withholding"
+   }
+  ]
+ },
+ "payrollFallbackYear": "2027",
+ "localNote": "No local income or wage taxes on employees in California (San Francisco's payroll/gross receipts taxes are imposed on employers, not withheld from wages).",
+ "notes": [
+  "Includes the 1% Mental Health Services Tax on income over $1,000,000.",
+  "The exemption credit phase-out for high incomes is not modelled because the 2026 thresholds were not yet published."
+ ]
+}

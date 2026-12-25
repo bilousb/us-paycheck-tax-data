@@ -1,0 +1,113 @@
+{
+ "code": "NC",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2027",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0399
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0399
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0399
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 12750,
+    "married": 25500,
+    "hoh": 19125
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "none",
+    "single": 0,
+    "married": 0,
+    "hoh": 0,
+    "perDependent": 0
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "NCDOR NC-30 — 2026 Income Tax Withholding Tables and Instructions for Employers",
+     "url": "https://www.ncdor.gov/income-tax-withholding-tables-and-instructions-employers/open"
+    },
+    {
+     "title": "NCDOR — North Carolina Standard Deduction or North Carolina Itemized Deductions",
+     "url": "https://www.ncdor.gov/taxes-forms/individual-income-tax/north-carolina-standard-deduction-or-north-carolina-itemized-deductions"
+    }
+   ]
+  },
+  "2027": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0349
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0349
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0349
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 12750,
+    "married": 25500,
+    "hoh": 19125
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "none",
+    "single": 0,
+    "married": 0,
+    "hoh": 0,
+    "perDependent": 0
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "NCDOR NC-30 — 2027 Income Tax Withholding Tables and Instructions for Employers (Web 12-26)",
+     "url": "https://www.ncdor.gov/income-tax-withholding-tables-and-instructions-employers/open"
+    }
+   ]
+  }
+ },
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "No local income or wage taxes in North Carolina.",
+ "notes": [
+  "The North Carolina child deduction is not modelled."
+ ]
+}

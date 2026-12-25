@@ -1,0 +1,88 @@
+{
+ "code": "SC",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2026",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0199
+     },
+     {
+      "over": 30000,
+      "base": 597,
+      "rate": 0.0521
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0199
+     },
+     {
+      "over": 30000,
+      "base": 597,
+      "rate": 0.0521
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0199
+     },
+     {
+      "over": 30000,
+      "base": 597,
+      "rate": 0.0521
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 15000,
+    "married": 30000,
+    "hoh": 22500
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 0,
+    "married": 0,
+    "hoh": 0,
+    "perDependent": 5040
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "SCDOR Information Letter #26-20, Individual Income Tax Reform (Aug 31, 2026)",
+     "url": "https://dor.sc.gov/sites/dor/files/policies/IL26-20.pdf"
+    },
+    {
+     "title": "SCDOR Information Letter #26-23, Tax Legislative Update for 2026 (Oct 1, 2026)",
+     "url": "https://dor.sc.gov/sites/dor/files/policies/IL26-23.pdf"
+    },
+    {
+     "title": "SCDOR Individual Income Tax page",
+     "url": "https://dor.sc.gov/tax/individual-income"
+    },
+    {
+     "title": "SCDOR WH-1603F Formula for Computing SC 2027 Withholding Tax (Rev. 10/28/26)",
+     "url": "https://dor.sc.gov/sites/dor/files/forms/WH1603F_2027.pdf"
+    }
+   ]
+  }
+ },
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "No local income or wage taxes in South Carolina.",
+ "notes": [
+  "Uses the 2026 rates (1.99% and 5.21%) and the South Carolina Income Adjusted Deduction, which phases out as income rises."
+ ]
+}

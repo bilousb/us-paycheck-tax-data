@@ -1,0 +1,139 @@
+{
+ "code": "VT",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2026",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0335
+     },
+     {
+      "over": 50750,
+      "base": 1700,
+      "rate": 0.066
+     },
+     {
+      "over": 122850,
+      "base": 6459,
+      "rate": 0.076
+     },
+     {
+      "over": 256300,
+      "base": 16601,
+      "rate": 0.0875
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0335
+     },
+     {
+      "over": 84700,
+      "base": 2837,
+      "rate": 0.066
+     },
+     {
+      "over": 204750,
+      "base": 10761,
+      "rate": 0.076
+     },
+     {
+      "over": 312050,
+      "base": 18916,
+      "rate": 0.0875
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0335
+     },
+     {
+      "over": 68000,
+      "base": 2278,
+      "rate": 0.066
+     },
+     {
+      "over": 175500,
+      "base": 9373,
+      "rate": 0.076
+     },
+     {
+      "over": 284150,
+      "base": 17630,
+      "rate": 0.0875
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 7850,
+    "married": 15700,
+    "hoh": 11800
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 5400,
+    "married": 10800,
+    "hoh": 5400,
+    "perDependent": 5400
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "VT Dept. of Taxes, 2026 Form IN-114 Instructions (Rev. 10/25), '2026 Preliminary Vermont Tax Rates'",
+     "url": "https://tax.vermont.gov/sites/tax/files/documents/IN-114-Instr-2026.pdf"
+    },
+    {
+     "title": "VT Dept. of Taxes, GB-1210-2026 Income Tax Withholding Instructions, Tables, and Charts",
+     "url": "https://tax.vermont.gov/sites/tax/files/documents/GB-1210-2026.pdf"
+    },
+    {
+     "title": "VT Dept. of Taxes, 2026 Fall Symposium slides",
+     "url": "https://tax.vermont.gov/sites/tax/files/documents/2026%20Fall%20Symposium%20-%20All%20Slides%20w%20alt%20text.pdf"
+    },
+    {
+     "title": "32 V.S.A. § 5822",
+     "url": "https://legislature.vermont.gov/statutes/section/32/151/05822"
+    }
+   ]
+  }
+ },
+ "payroll": {
+  "2026": [
+   {
+    "name": "Child Care Contribution",
+    "employeeRate": 0.0011,
+    "wageBase": null,
+    "annualMax": null,
+    "kind": "max",
+    "source": "https://tax.vermont.gov/business/child-care-contribution"
+   }
+  ],
+  "2027": [
+   {
+    "name": "Child Care Contribution",
+    "employeeRate": 0.0011,
+    "wageBase": null,
+    "annualMax": null,
+    "kind": "max",
+    "source": "https://tax.vermont.gov/business/child-care-contribution"
+   }
+  ]
+ },
+ "payrollFallbackYear": "2027",
+ "localNote": "No local income or wage taxes in Vermont.",
+ "notes": [
+  "With income over $150,000 the tax is at least 3% of income."
+ ]
+}

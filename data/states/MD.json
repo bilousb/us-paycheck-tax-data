@@ -1,0 +1,224 @@
+{
+ "code": "MD",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2026",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 1000,
+      "base": 20,
+      "rate": 0.03
+     },
+     {
+      "over": 2000,
+      "base": 50,
+      "rate": 0.04
+     },
+     {
+      "over": 3000,
+      "base": 90,
+      "rate": 0.0475
+     },
+     {
+      "over": 100000,
+      "base": 4697.5,
+      "rate": 0.05
+     },
+     {
+      "over": 125000,
+      "base": 5947.5,
+      "rate": 0.0525
+     },
+     {
+      "over": 150000,
+      "base": 7260,
+      "rate": 0.055
+     },
+     {
+      "over": 250000,
+      "base": 12760,
+      "rate": 0.0575
+     },
+     {
+      "over": 500000,
+      "base": 27135,
+      "rate": 0.0625
+     },
+     {
+      "over": 1000000,
+      "base": 58385,
+      "rate": 0.065
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 1000,
+      "base": 20,
+      "rate": 0.03
+     },
+     {
+      "over": 2000,
+      "base": 50,
+      "rate": 0.04
+     },
+     {
+      "over": 3000,
+      "base": 90,
+      "rate": 0.0475
+     },
+     {
+      "over": 150000,
+      "base": 7072.5,
+      "rate": 0.05
+     },
+     {
+      "over": 175000,
+      "base": 8322.5,
+      "rate": 0.0525
+     },
+     {
+      "over": 225000,
+      "base": 10947.5,
+      "rate": 0.055
+     },
+     {
+      "over": 300000,
+      "base": 15072.5,
+      "rate": 0.0575
+     },
+     {
+      "over": 600000,
+      "base": 32322.5,
+      "rate": 0.0625
+     },
+     {
+      "over": 1200000,
+      "base": 69822.5,
+      "rate": 0.065
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 1000,
+      "base": 20,
+      "rate": 0.03
+     },
+     {
+      "over": 2000,
+      "base": 50,
+      "rate": 0.04
+     },
+     {
+      "over": 3000,
+      "base": 90,
+      "rate": 0.0475
+     },
+     {
+      "over": 150000,
+      "base": 7072.5,
+      "rate": 0.05
+     },
+     {
+      "over": 175000,
+      "base": 8322.5,
+      "rate": 0.0525
+     },
+     {
+      "over": 225000,
+      "base": 10947.5,
+      "rate": 0.055
+     },
+     {
+      "over": 300000,
+      "base": 15072.5,
+      "rate": 0.0575
+     },
+     {
+      "over": 600000,
+      "base": 32322.5,
+      "rate": 0.0625
+     },
+     {
+      "over": 1200000,
+      "base": 69822.5,
+      "rate": 0.065
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 3400,
+    "married": 6800,
+    "hoh": 6800
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 3200,
+    "married": 6400,
+    "hoh": 3200,
+    "perDependent": 3200
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Comptroller of Maryland - 2026 Payment Voucher Worksheet for Estimated Tax (PVW)",
+     "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/forms/worksheets/2026-pv-worksheet.pdf"
+    },
+    {
+     "title": "Comptroller of Maryland - 2026 Maryland Employer Withholding Guide (percentage method pages, e.g. PM320)",
+     "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/withholding/2026/pm320.pdf"
+    },
+    {
+     "title": "Comptroller of Maryland - 2026 Form MW507",
+     "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/forms/2026/mw507.pdf"
+    },
+    {
+     "title": "Comptroller of Maryland Tax Alert - Changes from the 2025 Legislative Session (rev. Dec 22, 2025)",
+     "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/alerts/tax-alert-changes-to-standard-and-itemized-deductions-and-to-state-and-local-income-tax-rates-from-the-2025-legislative-session.pdf"
+    },
+    {
+     "title": "Comptroller of Maryland - 2026 Employer Withholding Guide",
+     "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/withholding/2026/withholding-guide.pdf"
+    }
+   ]
+  }
+ },
+ "payroll": {
+  "2027": [
+   {
+    "name": "FAMLI",
+    "employeeRate": 0.0045,
+    "wageBase": 192300,
+    "annualMax": null,
+    "kind": "max",
+    "source": "https://content.govdelivery.com/accounts/MDDLLR/bulletins/41160d6"
+   }
+  ]
+ },
+ "payrollFallbackYear": "2027",
+ "localNote": "Every Maryland county and Baltimore City levies a local income tax of 2.25% to 3.30% of taxable income (3.20% in most large counties).",
+ "notes": [
+  "County income tax (2.25% to 3.30%) applies everywhere in Maryland and is not included unless you enter your county rate.",
+  "The personal exemption is reduced for income over $100,000 ($150,000 joint)."
+ ]
+}

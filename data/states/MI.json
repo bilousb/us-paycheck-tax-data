@@ -1,0 +1,121 @@
+{
+ "code": "MI",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2027",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0425
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0425
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0425
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 5900,
+    "married": 11800,
+    "hoh": 5900,
+    "perDependent": 5900
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Michigan Treasury - Withholding Tax Information by Calendar Year",
+     "url": "https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information"
+    },
+    {
+     "title": "Michigan Treasury news release, Apr 15, 2026: State Individual Income Tax Rate for 2026 Tax Year Determined",
+     "url": "https://www.michigan.gov/treasury/news/2026/04/15/state-individual-income-tax-rate-for-2026-tax-year-determined"
+    },
+    {
+     "title": "Michigan Treasury - Which cities impose an income tax?",
+     "url": "https://www.michigan.gov/taxes/citytax/what-cities-impose-an-income-tax"
+    }
+   ]
+  },
+  "2027": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0425
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0425
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0425
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 6100,
+    "married": 12200,
+    "hoh": 6100,
+    "perDependent": 6100
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Michigan Treasury - Withholding Tax Information by Calendar Year",
+     "url": "https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information"
+    },
+    {
+     "title": "Michigan Treasury - City Taxes",
+     "url": "https://www.michigan.gov/taxes/citytax"
+    }
+   ]
+  }
+ },
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "24 Michigan cities levy a city income tax on residents and on nonresidents working there (e.g., Detroit, Grand Rapids, Lansing, Flint, Saginaw, Pontiac, Battle Creek, Jackson, Muskegon, Port Huron, Hamtramck, Highland Park, East Lansing, Walker and others). Typical rates are 1% resident / 0.5% nonresident under the Uniform City Income Tax Ordinance, with higher rates in a few cities (Detroit about 2.4% resident / 1.2% nonresident; Grand Rapids, Saginaw, Highland Park higher than 1%) - city rates not verified on an official page here.",
+ "notes": [
+  "Some Michigan cities levy a city income tax, which is not included unless you enter the rate."
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "code": "CO",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2027",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.044
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.044
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.044
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": true,
+   "personalExemption": {
+    "type": "none",
+    "single": 0,
+    "married": 0,
+    "hoh": 0,
+    "perDependent": 0
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "CDOR Individual Income Tax Guide (January 2026)",
+     "url": "https://tax.colorado.gov/sites/tax/files/documents/Individual_Income_Tax_Guide_January_2026.pdf"
+    },
+    {
+     "title": "Amendment 87 Text of Measure (Colorado Legislative Council)",
+     "url": "https://leg.colorado.gov/ballots/graduated-income-tax-2/files/text-of-measure"
+    },
+    {
+     "title": "Legislative Council Staff, September 2026 Economic & Revenue Forecast",
+     "url": "https://content.leg.colorado.gov/sites/default/files/2026-09/sept2026-forecast-with-cover-for-remediation-and-posting-accessible.pdf"
+    }
+   ]
+  },
+  "2027": {
+   "status": "enacted",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.037
+     },
+     {
+      "over": 25000,
+      "base": 925,
+      "rate": 0.042
+     },
+     {
+      "over": 100000,
+      "base": 4075,
+      "rate": 0.044
+     },
+     {
+      "over": 500000,
+      "base": 21675,
+      "rate": 0.074
+     },
+     {
+      "over": 750000,
+      "base": 40175,
+      "rate": 0.079
+     },
+     {
+      "over": 1000000,
+      "base": 59925,
+      "rate": 0.084
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.037
+     },
+     {
+      "over": 25000,
+      "base": 925,
+      "rate": 0.042
+     },
+     {
+      "over": 100000,
+      "base": 4075,
+      "rate": 0.044
+     },
+     {
+      "over": 500000,
+      "base": 21675,
+      "rate": 0.074
+     },
+     {
+      "over": 750000,
+      "base": 40175,
+      "rate": 0.079
+     },
+     {
+      "over": 1000000,
+      "base": 59925,
+      "rate": 0.084
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.037
+     },
+     {
+      "over": 25000,
+      "base": 925,
+      "rate": 0.042
+     },
+     {
+      "over": 100000,
+      "base": 4075,
+      "rate": 0.044
+     },
+     {
+      "over": 500000,
+      "base": 21675,
+      "rate": 0.074
+     },
+     {
+      "over": 750000,
+      "base": 40175,
+      "rate": 0.079
+     },
+     {
+      "over": 1000000,
+      "base": 59925,
+      "rate": 0.084
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": true,
+   "personalExemption": {
+    "type": "none",
+    "single": 0,
+    "married": 0,
+    "hoh": 0,
+    "perDependent": 0
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Amendment 87 Text of Measure",
+     "url": "https://leg.colorado.gov/ballots/graduated-income-tax-2/files/text-of-measure"
+    },
+    {
+     "title": "Ballot Analysis 2026: Amendment 87 (Colorado General Assembly)",
+     "url": "https://leg.colorado.gov/ballots/graduated-income-tax-2"
+    }
+   ]
+  }
+ },
+ "payroll": {
+  "2026": [
+   {
+    "name": "FAMLI",
+    "employeeRate": 0.0044,
+    "wageBase": 184500,
+    "annualMax": null,
+    "kind": "max",
+    "source": "https://famli.colorado.gov/news-article/update-your-employee-headcount-for-2026-premiums"
+   }
+  ],
+  "2027": [
+   {
+    "name": "FAMLI",
+    "employeeRate": 0.0043,
+    "wageBase": 192300,
+    "annualMax": null,
+    "kind": "max",
+    "source": "https://content.govdelivery.com/accounts/CODLE/bulletins/42ffc1a"
+   }
+  ]
+ },
+ "payrollFallbackYear": "2027",
+ "localNote": "A few Colorado cities, including Denver and Aurora, charge a small flat monthly occupational privilege tax, which is not included.",
+ "notes": [
+  "Colorado taxes federal taxable income, so the federal standard deduction applies.",
+  "For 2027 the flat 4.4% rate is replaced by graduated rates of 3.7% to 8.4% (Amendment 87)."
+ ]
+}

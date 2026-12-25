@@ -1,0 +1,85 @@
+{
+ "code": "AZ",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2026",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.025
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.025
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.025
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 16100,
+    "married": 32200,
+    "hoh": 24150
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "credit",
+    "single": 0,
+    "married": 0,
+    "hoh": 0,
+    "perDependent": 125
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "A.R.S. 43-1011 Taxes and tax rates (version effective after notice under 43-243)",
+     "url": "https://www.azleg.gov/ars/43/01011.01.htm"
+    },
+    {
+     "title": "A.R.S. 43-1041 Optional standard deduction",
+     "url": "https://www.azleg.gov/ars/43/01041.htm"
+    },
+    {
+     "title": "ADOR 2026 Form 140A / 140EZ (FORMS_INDIVIDUAL_2026_140A_f.pdf, FORMS_INDIVIDUAL_2026_140EZ_f.pdf)",
+     "url": "https://azdor.gov/sites/default/files/document/FORMS_INDIVIDUAL_2026_140A_f.pdf"
+    },
+    {
+     "title": "A.R.S. 43-1073.01 Dependent tax credit",
+     "url": "https://www.azleg.gov/ars/43/01073-01.htm"
+    },
+    {
+     "title": "HB 4168 (Laws 2026, Ch. 140) House Bill Summary - signed",
+     "url": "https://www.azleg.gov/legtext/57leg/2R/summary/H.HB4168_061726_SIGNED.DOCX.htm"
+    },
+    {
+     "title": "A.R.S. 43-1073 Family income tax credit",
+     "url": "https://www.azleg.gov/ars/43/01073.htm"
+    },
+    {
+     "title": "ADOR 2026 Form 140ES booklet",
+     "url": "https://azdor.gov/sites/default/files/document/FORMS_INDIVIDUAL_2026_140ESBooklet.pdf"
+    }
+   ]
+  }
+ },
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "No local income or wage taxes in Arizona.",
+ "notes": [
+  "Includes the dependent tax credit ($125 per child under 17, $25 for other dependents)."
+ ]
+}

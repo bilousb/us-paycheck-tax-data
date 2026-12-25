@@ -1,0 +1,888 @@
+{
+ "2026": {
+  "worksheet1A": {
+   "step1g_mfj": 12900,
+   "step1g_other": 8600
+  },
+  "tables": {
+   "standard": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 7500,
+      "base": 0,
+      "rate": 0.1
+     },
+     {
+      "over": 19900,
+      "base": 1240,
+      "rate": 0.12
+     },
+     {
+      "over": 57900,
+      "base": 5800,
+      "rate": 0.22
+     },
+     {
+      "over": 113200,
+      "base": 17966,
+      "rate": 0.24
+     },
+     {
+      "over": 209275,
+      "base": 41024,
+      "rate": 0.32
+     },
+     {
+      "over": 263725,
+      "base": 58448,
+      "rate": 0.35
+     },
+     {
+      "over": 648100,
+      "base": 192979.25,
+      "rate": 0.37
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 19300,
+      "base": 0,
+      "rate": 0.1
+     },
+     {
+      "over": 44100,
+      "base": 2480,
+      "rate": 0.12
+     },
+     {
+      "over": 120100,
+      "base": 11600,
+      "rate": 0.22
+     },
+     {
+      "over": 230700,
+      "base": 35932,
+      "rate": 0.24
+     },
+     {
+      "over": 422850,
+      "base": 82048,
+      "rate": 0.32
+     },
+     {
+      "over": 531750,
+      "base": 116896,
+      "rate": 0.35
+     },
+     {
+      "over": 788000,
+      "base": 206583.5,
+      "rate": 0.37
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 15550,
+      "base": 0,
+      "rate": 0.1
+     },
+     {
+      "over": 33250,
+      "base": 1770,
+      "rate": 0.12
+     },
+     {
+      "over": 83000,
+      "base": 7740,
+      "rate": 0.22
+     },
+     {
+      "over": 121250,
+      "base": 16155,
+      "rate": 0.24
+     },
+     {
+      "over": 217300,
+      "base": 39207,
+      "rate": 0.32
+     },
+     {
+      "over": 271750,
+      "base": 56631,
+      "rate": 0.35
+     },
+     {
+      "over": 656150,
+      "base": 191171,
+      "rate": 0.37
+     }
+    ]
+   },
+   "step2": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 8050,
+      "base": 0,
+      "rate": 0.1
+     },
+     {
+      "over": 14250,
+      "base": 620,
+      "rate": 0.12
+     },
+     {
+      "over": 33250,
+      "base": 2900,
+      "rate": 0.22
+     },
+     {
+      "over": 60900,
+      "base": 8983,
+      "rate": 0.24
+     },
+     {
+      "over": 108938,
+      "base": 20512,
+      "rate": 0.32
+     },
+     {
+      "over": 136163,
+      "base": 29224,
+      "rate": 0.35
+     },
+     {
+      "over": 328350,
+      "base": 96489.63,
+      "rate": 0.37
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 16100,
+      "base": 0,
+      "rate": 0.1
+     },
+     {
+      "over": 28500,
+      "base": 1240,
+      "rate": 0.12
+     },
+     {
+      "over": 66500,
+      "base": 5800,
+      "rate": 0.22
+     },
+     {
+      "over": 121800,
+      "base": 17966,
+      "rate": 0.24
+     },
+     {
+      "over": 217875,
+      "base": 41024,
+      "rate": 0.32
+     },
+     {
+      "over": 272325,
+      "base": 58448,
+      "rate": 0.35
+     },
+     {
+      "over": 400450,
+      "base": 103291.75,
+      "rate": 0.37
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 12075,
+      "base": 0,
+      "rate": 0.1
+     },
+     {
+      "over": 20925,
+      "base": 885,
+      "rate": 0.12
+     },
+     {
+      "over": 45800,
+      "base": 3870,
+      "rate": 0.22
+     },
+     {
+      "over": 64925,
+      "base": 8077.5,
+      "rate": 0.24
+     },
+     {
+      "over": 112950,
+      "base": 19603.5,
+      "rate": 0.32
+     },
+     {
+      "over": 140175,
+      "base": 28315.5,
+      "rate": 0.35
+     },
+     {
+      "over": 332375,
+      "base": 95585.5,
+      "rate": 0.37
+     }
+    ]
+   }
+  },
+  "standardDeduction": {
+   "single": 16100,
+   "married": 32200,
+   "hoh": 24150
+  },
+  "incomeTaxBrackets": {
+   "single": [
+    {
+     "over": 0,
+     "base": 0,
+     "rate": 0.1
+    },
+    {
+     "over": 12400,
+     "base": 1240,
+     "rate": 0.12
+    },
+    {
+     "over": 50400,
+     "base": 5800,
+     "rate": 0.22
+    },
+    {
+     "over": 105700,
+     "base": 17966,
+     "rate": 0.24
+    },
+    {
+     "over": 201775,
+     "base": 41024,
+     "rate": 0.32
+    },
+    {
+     "over": 256225,
+     "base": 58448,
+     "rate": 0.35
+    },
+    {
+     "over": 640600,
+     "base": 192979.25,
+     "rate": 0.37
+    }
+   ],
+   "married": [
+    {
+     "over": 0,
+     "base": 0,
+     "rate": 0.1
+    },
+    {
+     "over": 24800,
+     "base": 2480,
+     "rate": 0.12
+    },
+    {
+     "over": 100800,
+     "base": 11600,
+     "rate": 0.22
+    },
+    {
+     "over": 211400,
+     "base": 35932,
+     "rate": 0.24
+    },
+    {
+     "over": 403550,
+     "base": 82048,
+     "rate": 0.32
+    },
+    {
+     "over": 512450,
+     "base": 116896,
+     "rate": 0.35
+    },
+    {
+     "over": 768700,
+     "base": 206583.5,
+     "rate": 0.37
+    }
+   ],
+   "hoh": [
+    {
+     "over": 0,
+     "base": 0,
+     "rate": 0.1
+    },
+    {
+     "over": 17700,
+     "base": 1770,
+     "rate": 0.12
+    },
+    {
+     "over": 67450,
+     "base": 7740,
+     "rate": 0.22
+    },
+    {
+     "over": 105700,
+     "base": 16155,
+     "rate": 0.24
+    },
+    {
+     "over": 201750,
+     "base": 39207,
+     "rate": 0.32
+    },
+    {
+     "over": 256200,
+     "base": 56631,
+     "rate": 0.35
+    },
+    {
+     "over": 640600,
+     "base": 191171,
+     "rate": 0.37
+    }
+   ]
+  },
+  "socialSecurity": {
+   "rate": 0.062,
+   "wageBase": 184500
+  },
+  "medicare": {
+   "rate": 0.0145,
+   "additionalRate": 0.009,
+   "additionalThreshold": 200000
+  },
+  "k401": {
+   "limit": 24500,
+   "catchUp": 8000
+  },
+  "w4Step3": {
+   "child": 2200,
+   "other": 500,
+   "incomeLimit": 200000,
+   "incomeLimitMarried": 400000
+  },
+  "sources": [
+   {
+    "title": "IRS Publication 15-T (2026)",
+    "url": "https://www.irs.gov/pub/irs-prior/p15t--2026.pdf"
+   },
+   {
+    "title": "Rev. Proc. 2025-32 (2026 inflation adjustments)",
+    "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf"
+   },
+   {
+    "title": "IRS Publication 15 (2026) - SS wage base, Medicare, Additional Medicare threshold",
+    "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf"
+   },
+   {
+    "title": "IRS Notice 2025-67 (2026 retirement plan limits)",
+    "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf"
+   },
+   {
+    "title": "Form W-4 (2026)",
+    "url": "https://www.irs.gov/pub/irs-prior/fw4--2026.pdf"
+   },
+   {
+    "title": "SSA Contribution and Benefit Base",
+    "url": "https://www.ssa.gov/oact/cola/cbb.html"
+   },
+   {
+    "title": "IRS Form W-4 (2026)",
+    "url": "https://www.irs.gov/pub/irs-prior/fw4--2026.pdf"
+   }
+  ],
+  "supplemental": {
+   "rate": 0.22,
+   "overMillionRate": 0.37,
+   "threshold": 1000000,
+   "source": "IRS Publication 15 (Circular E), section 7, Supplemental Wages"
+  }
+ },
+ "2027": {
+  "worksheet1A": {
+   "step1g_mfj": 12900,
+   "step1g_other": 8600
+  },
+  "tables": {
+   "standard": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 8000,
+      "base": 0,
+      "rate": 0.1
+     },
+     {
+      "over": 20800,
+      "base": 1280,
+      "rate": 0.12
+     },
+     {
+      "over": 60025,
+      "base": 5987,
+      "rate": 0.22
+     },
+     {
+      "over": 117125,
+      "base": 18549,
+      "rate": 0.24
+     },
+     {
+      "over": 216325,
+      "base": 42357,
+      "rate": 0.32
+     },
+     {
+      "over": 272550,
+      "base": 60349,
+      "rate": 0.35
+     },
+     {
+      "over": 669375,
+      "base": 199237.75,
+      "rate": 0.37
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 20300,
+      "base": 0,
+      "rate": 0.1
+     },
+     {
+      "over": 45900,
+      "base": 2560,
+      "rate": 0.12
+     },
+     {
+      "over": 124350,
+      "base": 11974,
+      "rate": 0.22
+     },
+     {
+      "over": 238550,
+      "base": 37098,
+      "rate": 0.24
+     },
+     {
+      "over": 436950,
+      "base": 84714,
+      "rate": 0.32
+     },
+     {
+      "over": 549400,
+      "base": 120698,
+      "rate": 0.35
+     },
+     {
+      "over": 813950,
+      "base": 213290.5,
+      "rate": 0.37
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 16325,
+      "base": 0,
+      "rate": 0.1
+     },
+     {
+      "over": 34575,
+      "base": 1825,
+      "rate": 0.12
+     },
+     {
+      "over": 85975,
+      "base": 7993,
+      "rate": 0.22
+     },
+     {
+      "over": 125425,
+      "base": 16672,
+      "rate": 0.24
+     },
+     {
+      "over": 224625,
+      "base": 40480,
+      "rate": 0.32
+     },
+     {
+      "over": 280875,
+      "base": 58480,
+      "rate": 0.35
+     },
+     {
+      "over": 677675,
+      "base": 197360,
+      "rate": 0.37
+     }
+    ]
+   },
+   "step2": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 8300,
+      "base": 0,
+      "rate": 0.1
+     },
+     {
+      "over": 14700,
+      "base": 640,
+      "rate": 0.12
+     },
+     {
+      "over": 34313,
+      "base": 2993.5,
+      "rate": 0.22
+     },
+     {
+      "over": 62863,
+      "base": 9274.5,
+      "rate": 0.24
+     },
+     {
+      "over": 112463,
+      "base": 21178.5,
+      "rate": 0.32
+     },
+     {
+      "over": 140575,
+      "base": 30174.5,
+      "rate": 0.35
+     },
+     {
+      "over": 338988,
+      "base": 99618.88,
+      "rate": 0.37
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 16600,
+      "base": 0,
+      "rate": 0.1
+     },
+     {
+      "over": 29400,
+      "base": 1280,
+      "rate": 0.12
+     },
+     {
+      "over": 68625,
+      "base": 5987,
+      "rate": 0.22
+     },
+     {
+      "over": 125725,
+      "base": 18549,
+      "rate": 0.24
+     },
+     {
+      "over": 224925,
+      "base": 42357,
+      "rate": 0.32
+     },
+     {
+      "over": 281150,
+      "base": 60349,
+      "rate": 0.35
+     },
+     {
+      "over": 413425,
+      "base": 106645.25,
+      "rate": 0.37
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 12463,
+      "base": 0,
+      "rate": 0.1
+     },
+     {
+      "over": 21588,
+      "base": 912.5,
+      "rate": 0.12
+     },
+     {
+      "over": 47288,
+      "base": 3996.5,
+      "rate": 0.22
+     },
+     {
+      "over": 67013,
+      "base": 8336,
+      "rate": 0.24
+     },
+     {
+      "over": 116613,
+      "base": 20240,
+      "rate": 0.32
+     },
+     {
+      "over": 144738,
+      "base": 29240,
+      "rate": 0.35
+     },
+     {
+      "over": 343138,
+      "base": 98680,
+      "rate": 0.37
+     }
+    ]
+   }
+  },
+  "standardDeduction": {
+   "single": 16600,
+   "married": 33200,
+   "hoh": 24925
+  },
+  "incomeTaxBrackets": {
+   "single": [
+    {
+     "over": 0,
+     "base": 0,
+     "rate": 0.1
+    },
+    {
+     "over": 12800,
+     "base": 1280,
+     "rate": 0.12
+    },
+    {
+     "over": 52025,
+     "base": 5987,
+     "rate": 0.22
+    },
+    {
+     "over": 109125,
+     "base": 18549,
+     "rate": 0.24
+    },
+    {
+     "over": 208325,
+     "base": 42357,
+     "rate": 0.32
+    },
+    {
+     "over": 264550,
+     "base": 60349,
+     "rate": 0.35
+    },
+    {
+     "over": 661375,
+     "base": 199237.75,
+     "rate": 0.37
+    }
+   ],
+   "married": [
+    {
+     "over": 0,
+     "base": 0,
+     "rate": 0.1
+    },
+    {
+     "over": 25600,
+     "base": 2560,
+     "rate": 0.12
+    },
+    {
+     "over": 104050,
+     "base": 11974,
+     "rate": 0.22
+    },
+    {
+     "over": 218250,
+     "base": 37098,
+     "rate": 0.24
+    },
+    {
+     "over": 416650,
+     "base": 84714,
+     "rate": 0.32
+    },
+    {
+     "over": 529100,
+     "base": 120698,
+     "rate": 0.35
+    },
+    {
+     "over": 793650,
+     "base": 213290.5,
+     "rate": 0.37
+    }
+   ],
+   "hoh": [
+    {
+     "over": 0,
+     "base": 0,
+     "rate": 0.1
+    },
+    {
+     "over": 18250,
+     "base": 1825,
+     "rate": 0.12
+    },
+    {
+     "over": 69650,
+     "base": 7993,
+     "rate": 0.22
+    },
+    {
+     "over": 109100,
+     "base": 16672,
+     "rate": 0.24
+    },
+    {
+     "over": 208300,
+     "base": 40480,
+     "rate": 0.32
+    },
+    {
+     "over": 264550,
+     "base": 58480,
+     "rate": 0.35
+    },
+    {
+     "over": 661350,
+     "base": 197360,
+     "rate": 0.37
+    }
+   ]
+  },
+  "socialSecurity": {
+   "rate": 0.062,
+   "wageBase": 192300
+  },
+  "medicare": {
+   "rate": 0.0145,
+   "additionalRate": 0.009,
+   "additionalThreshold": 200000
+  },
+  "k401": {
+   "limit": 25500,
+   "catchUp": 8500
+  },
+  "w4Step3": {
+   "child": 2300,
+   "other": 500,
+   "incomeLimit": 200000,
+   "incomeLimitMarried": 400000
+  },
+  "sources": [
+   {
+    "title": "IRS Publication 15-T (2027)",
+    "url": "https://www.irs.gov/pub/irs-pdf/p15t.pdf"
+   },
+   {
+    "title": "Rev. Proc. 2026-35 (2027 inflation adjustments)",
+    "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf"
+   },
+   {
+    "title": "IRS Publication 15 (2027) - SS wage base, Medicare, Additional Medicare threshold",
+    "url": "https://www.irs.gov/pub/irs-pdf/p15.pdf"
+   },
+   {
+    "title": "IRS Notice 2026-66 (2027 retirement plan limits)",
+    "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf"
+   },
+   {
+    "title": "Form W-4 (2027)",
+    "url": "https://www.irs.gov/pub/irs-pdf/fw4.pdf"
+   },
+   {
+    "title": "IRS newsroom IR-2026-133: tax inflation adjustments for tax year 2027",
+    "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts"
+   },
+   {
+    "title": "IRS newsroom IR-2026-136: 401(k) limit increases to $25,500 for 2027",
+    "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500"
+   },
+   {
+    "title": "SSA 2027 COLA Fact Sheet (not fetched directly: 403 to automated clients; figures confirmed in Pub 15 (2027))",
+    "url": "https://www.ssa.gov/news/en/cola/factsheets/2027.html"
+   },
+   {
+    "title": "SSA Contribution and Benefit Base",
+    "url": "https://www.ssa.gov/oact/cola/cbb.html"
+   },
+   {
+    "title": "IRS Form W-4 (2027)",
+    "url": "https://www.irs.gov/pub/irs-prior/fw4--2027.pdf"
+   }
+  ],
+  "supplemental": {
+   "rate": 0.22,
+   "overMillionRate": 0.37,
+   "threshold": 1000000,
+   "source": "IRS Publication 15 (Circular E), section 7, Supplemental Wages"
+  }
+ }
+}

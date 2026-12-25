@@ -1,0 +1,109 @@
+{
+ "code": "IN",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2027",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0295
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0295
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0295
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 1000,
+    "married": 2000,
+    "hoh": 1000,
+    "perDependent": 2500
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Indiana DOR Departmental Notice #1, effective Jan. 1, 2026 (R46/01-26)",
+     "url": "https://www.in.gov/dor/files/dn01.pdf"
+    }
+   ]
+  },
+  "2027": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.029
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.029
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.029
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 1000,
+    "married": 2000,
+    "hoh": 1000,
+    "perDependent": 2500
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Indiana DOR Departmental Notice #1, effective Jan. 1, 2027 (R48/01-27)",
+     "url": "https://www.in.gov/dor/files/dn01.pdf"
+    }
+   ]
+  }
+ },
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "Mandatory county income tax in every county, flat rate on the same base as state tax. 2026 rates range from 0.5% (Porter) to 3.0% (Randolph); e.g., Marion (Indianapolis) 2.02%, Hamilton 1.1%, Lake 1.5%, Allen 1.59%.",
+ "notes": [
+  "County income tax applies in every Indiana county and is not included unless you enter your county rate."
+ ]
+}

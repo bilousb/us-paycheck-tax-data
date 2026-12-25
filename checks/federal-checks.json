@@ -1,0 +1,336 @@
+{
+ "2026": [
+  {
+   "period": "weekly",
+   "wageAtLeast": 245,
+   "wageLessThan": 255,
+   "mfj": 0,
+   "hoh": 0,
+   "single": 0,
+   "mfjStep2": 0,
+   "hohStep2": 2,
+   "singleStep2": 10
+  },
+  {
+   "period": "weekly",
+   "wageAtLeast": 585,
+   "wageLessThan": 595,
+   "mfj": 0,
+   "hoh": 13,
+   "single": 29,
+   "mfjStep2": 29,
+   "hohStep2": 40,
+   "singleStep2": 50
+  },
+  {
+   "period": "weekly",
+   "wageAtLeast": 1035,
+   "wageLessThan": 1045,
+   "mfj": 42,
+   "hoh": 62,
+   "single": 83,
+   "mfjStep2": 83,
+   "hohStep2": 109,
+   "singleStep2": 144
+  },
+  {
+   "period": "weekly",
+   "wageAtLeast": 1475,
+   "wageLessThan": 1485,
+   "mfj": 94,
+   "hoh": 115,
+   "single": 156,
+   "mfjStep2": 156,
+   "hohStep2": 211,
+   "singleStep2": 247
+  },
+  {
+   "period": "weekly",
+   "wageAtLeast": 1915,
+   "wageLessThan": 1925,
+   "mfj": 147,
+   "hoh": 184,
+   "single": 253,
+   "mfjStep2": 253,
+   "hohStep2": 316,
+   "singleStep2": 352
+  },
+  {
+   "period": "biweekly",
+   "wageAtLeast": 400,
+   "wageLessThan": 410,
+   "mfj": 0,
+   "hoh": 0,
+   "single": 0,
+   "mfjStep2": 0,
+   "hohStep2": 0,
+   "singleStep2": 10
+  },
+  {
+   "period": "biweekly",
+   "wageAtLeast": 835,
+   "wageLessThan": 850,
+   "mfj": 0,
+   "hoh": 0,
+   "single": 22,
+   "mfjStep2": 22,
+   "hohStep2": 39,
+   "singleStep2": 59
+  },
+  {
+   "period": "biweekly",
+   "wageAtLeast": 1585,
+   "wageLessThan": 1605,
+   "mfj": 36,
+   "hoh": 67,
+   "single": 108,
+   "mfjStep2": 108,
+   "hohStep2": 129,
+   "singleStep2": 181
+  },
+  {
+   "period": "biweekly",
+   "wageAtLeast": 2525,
+   "wageLessThan": 2555,
+   "mfj": 137,
+   "hoh": 180,
+   "single": 221,
+   "mfjStep2": 221,
+   "hohStep2": 321,
+   "singleStep2": 393
+  },
+  {
+   "period": "biweekly",
+   "wageAtLeast": 3845,
+   "wageLessThan": 3875,
+   "mfj": 296,
+   "hoh": 372,
+   "single": 510,
+   "mfjStep2": 510,
+   "hohStep2": 638,
+   "singleStep2": 710
+  },
+  {
+   "period": "monthly",
+   "wageAtLeast": 855,
+   "wageLessThan": 875,
+   "mfj": 0,
+   "hoh": 0,
+   "single": 0,
+   "mfjStep2": 0,
+   "hohStep2": 0,
+   "singleStep2": 19
+  },
+  {
+   "period": "monthly",
+   "wageAtLeast": 1765,
+   "wageLessThan": 1795,
+   "mfj": 0,
+   "hoh": 0,
+   "single": 44,
+   "mfjStep2": 44,
+   "hohStep2": 78,
+   "singleStep2": 123
+  },
+  {
+   "period": "monthly",
+   "wageAtLeast": 3265,
+   "wageLessThan": 3305,
+   "mfj": 60,
+   "hoh": 127,
+   "single": 213,
+   "mfjStep2": 213,
+   "hohStep2": 259,
+   "singleStep2": 355
+  },
+  {
+   "period": "monthly",
+   "wageAtLeast": 5105,
+   "wageLessThan": 5175,
+   "mfj": 253,
+   "hoh": 346,
+   "single": 435,
+   "mfjStep2": 435,
+   "hohStep2": 614,
+   "singleStep2": 764
+  },
+  {
+   "period": "monthly",
+   "wageAtLeast": 8325,
+   "wageLessThan": 8395,
+   "mfj": 640,
+   "hoh": 805,
+   "single": 1103,
+   "mfjStep2": 1103,
+   "hohStep2": 1381,
+   "singleStep2": 1537
+  }
+ ],
+ "2027": [
+  {
+   "period": "weekly",
+   "wageAtLeast": 250,
+   "wageLessThan": 260,
+   "mfj": 0,
+   "hoh": 0,
+   "single": 0,
+   "mfjStep2": 0,
+   "hohStep2": 2,
+   "singleStep2": 10
+  },
+  {
+   "period": "weekly",
+   "wageAtLeast": 590,
+   "wageLessThan": 600,
+   "mfj": 0,
+   "hoh": 12,
+   "single": 28,
+   "mfjStep2": 28,
+   "hohStep2": 39,
+   "singleStep2": 50
+  },
+  {
+   "period": "weekly",
+   "wageAtLeast": 1040,
+   "wageLessThan": 1050,
+   "mfj": 41,
+   "hoh": 61,
+   "single": 82,
+   "mfjStep2": 82,
+   "hohStep2": 107,
+   "singleStep2": 142
+  },
+  {
+   "period": "weekly",
+   "wageAtLeast": 1480,
+   "wageLessThan": 1490,
+   "mfj": 92,
+   "hoh": 114,
+   "single": 151,
+   "mfjStep2": 151,
+   "hohStep2": 207,
+   "singleStep2": 245
+  },
+  {
+   "period": "weekly",
+   "wageAtLeast": 1920,
+   "wageLessThan": 1930,
+   "mfj": 145,
+   "hoh": 177,
+   "single": 248,
+   "mfjStep2": 248,
+   "hohStep2": 313,
+   "singleStep2": 350
+  },
+  {
+   "period": "biweekly",
+   "wageAtLeast": 410,
+   "wageLessThan": 420,
+   "mfj": 0,
+   "hoh": 0,
+   "single": 0,
+   "mfjStep2": 0,
+   "hohStep2": 0,
+   "singleStep2": 10
+  },
+  {
+   "period": "biweekly",
+   "wageAtLeast": 825,
+   "wageLessThan": 840,
+   "mfj": 0,
+   "hoh": 0,
+   "single": 19,
+   "mfjStep2": 19,
+   "hohStep2": 35,
+   "singleStep2": 57
+  },
+  {
+   "period": "biweekly",
+   "wageAtLeast": 1520,
+   "wageLessThan": 1540,
+   "mfj": 25,
+   "hoh": 57,
+   "single": 97,
+   "mfjStep2": 97,
+   "hohStep2": 119,
+   "singleStep2": 161
+  },
+  {
+   "period": "biweekly",
+   "wageAtLeast": 2380,
+   "wageLessThan": 2400,
+   "mfj": 114,
+   "hoh": 158,
+   "single": 200,
+   "mfjStep2": 200,
+   "hohStep2": 279,
+   "singleStep2": 351
+  },
+  {
+   "period": "biweekly",
+   "wageAtLeast": 3650,
+   "wageLessThan": 3680,
+   "mfj": 267,
+   "hoh": 313,
+   "single": 456,
+   "mfjStep2": 456,
+   "hohStep2": 582,
+   "singleStep2": 656
+  },
+  {
+   "period": "monthly",
+   "wageAtLeast": 875,
+   "wageLessThan": 895,
+   "mfj": 0,
+   "hoh": 0,
+   "single": 0,
+   "mfjStep2": 0,
+   "hohStep2": 0,
+   "singleStep2": 19
+  },
+  {
+   "period": "monthly",
+   "wageAtLeast": 1715,
+   "wageLessThan": 1745,
+   "mfj": 0,
+   "hoh": 0,
+   "single": 35,
+   "mfjStep2": 35,
+   "hohStep2": 69,
+   "singleStep2": 114
+  },
+  {
+   "period": "monthly",
+   "wageAtLeast": 3125,
+   "wageLessThan": 3165,
+   "mfj": 38,
+   "hoh": 107,
+   "single": 190,
+   "mfjStep2": 190,
+   "hohStep2": 238,
+   "singleStep2": 312
+  },
+  {
+   "period": "monthly",
+   "wageAtLeast": 4885,
+   "wageLessThan": 4925,
+   "mfj": 214,
+   "hoh": 309,
+   "single": 401,
+   "mfjStep2": 401,
+   "hohStep2": 545,
+   "singleStep2": 699
+  },
+  {
+   "period": "monthly",
+   "wageAtLeast": 7695,
+   "wageLessThan": 7765,
+   "mfj": 553,
+   "hoh": 648,
+   "single": 941,
+   "mfjStep2": 941,
+   "hohStep2": 1210,
+   "singleStep2": 1371
+  }
+ ]
+}

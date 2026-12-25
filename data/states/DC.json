@@ -1,0 +1,157 @@
+{
+ "code": "DC",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2026",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.04
+     },
+     {
+      "over": 10000,
+      "base": 400,
+      "rate": 0.06
+     },
+     {
+      "over": 40000,
+      "base": 2200,
+      "rate": 0.065
+     },
+     {
+      "over": 60000,
+      "base": 3500,
+      "rate": 0.085
+     },
+     {
+      "over": 250000,
+      "base": 19650,
+      "rate": 0.0925
+     },
+     {
+      "over": 500000,
+      "base": 42775,
+      "rate": 0.0975
+     },
+     {
+      "over": 1000000,
+      "base": 91525,
+      "rate": 0.1075
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.04
+     },
+     {
+      "over": 10000,
+      "base": 400,
+      "rate": 0.06
+     },
+     {
+      "over": 40000,
+      "base": 2200,
+      "rate": 0.065
+     },
+     {
+      "over": 60000,
+      "base": 3500,
+      "rate": 0.085
+     },
+     {
+      "over": 250000,
+      "base": 19650,
+      "rate": 0.0925
+     },
+     {
+      "over": 500000,
+      "base": 42775,
+      "rate": 0.0975
+     },
+     {
+      "over": 1000000,
+      "base": 91525,
+      "rate": 0.1075
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.04
+     },
+     {
+      "over": 10000,
+      "base": 400,
+      "rate": 0.06
+     },
+     {
+      "over": 40000,
+      "base": 2200,
+      "rate": 0.065
+     },
+     {
+      "over": 60000,
+      "base": 3500,
+      "rate": 0.085
+     },
+     {
+      "over": 250000,
+      "base": 19650,
+      "rate": 0.0925
+     },
+     {
+      "over": 500000,
+      "base": 42775,
+      "rate": 0.0975
+     },
+     {
+      "over": 1000000,
+      "base": 91525,
+      "rate": 0.1075
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 15000,
+    "married": 30000,
+    "hoh": 22500
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "none",
+    "single": 0,
+    "married": 0,
+    "hoh": 0,
+    "perDependent": 0
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "DC OTR - DC Individual and Fiduciary Income Tax Rates",
+     "url": "https://otr.cfo.dc.gov/page/dc-individual-and-fiduciary-income-tax-rates"
+    },
+    {
+     "title": "DC OTR - Notice of Oct. 1, 2026, Tax Changes (posted Nov 23, 2026)",
+     "url": "https://otr.cfo.dc.gov/release/notice-oct-1-2026-tax-changes"
+    },
+    {
+     "title": "DC OTR 2025 D-40 Booklet",
+     "url": "https://otr.cfo.dc.gov/sites/default/files/dc/sites/otr/publication/attachments/2025_D40_Book_082026_v1.pdf"
+    }
+   ]
+  }
+ },
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "None. The District is a single jurisdiction.",
+ "notes": []
+}

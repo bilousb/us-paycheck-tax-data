@@ -1,0 +1,147 @@
+{
+ "code": "MT",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2027",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.047
+     },
+     {
+      "over": 47500,
+      "base": 2232.5,
+      "rate": 0.0565
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.047
+     },
+     {
+      "over": 95000,
+      "base": 4465,
+      "rate": 0.0565
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.047
+     },
+     {
+      "over": 71250,
+      "base": 3348.75,
+      "rate": 0.0565
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": true,
+   "personalExemption": {
+    "type": "none",
+    "single": 0,
+    "married": 0,
+    "hoh": 0,
+    "perDependent": 0
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Montana DOR — 2025 Legislative Roundup: HB 337 (Individual income tax rate changes)",
+     "url": "https://revenue.mt.gov/news/recent-news/HB-337"
+    },
+    {
+     "title": "Montana DOR Publication 1 (2026) — Withholding and Estimated Tax",
+     "url": "https://revenuefiles.mt.gov/files/Forms/Publication-1/Publication-1-2026.pdf"
+    }
+   ]
+  },
+  "2027": {
+   "status": "enacted",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.047
+     },
+     {
+      "over": 65000,
+      "base": 3055,
+      "rate": 0.054
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.047
+     },
+     {
+      "over": 130000,
+      "base": 6110,
+      "rate": 0.054
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.047
+     },
+     {
+      "over": 97500,
+      "base": 4582.5,
+      "rate": 0.054
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": true,
+   "personalExemption": {
+    "type": "none",
+    "single": 0,
+    "married": 0,
+    "hoh": 0,
+    "perDependent": 0
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Montana DOR — HB 337 page",
+     "url": "https://revenue.mt.gov/news/recent-news/HB-337"
+    },
+    {
+     "title": "Montana DOR Publication 1 (2026), '2027 Tax Tables' page 16",
+     "url": "https://revenuefiles.mt.gov/files/Forms/Publication-1/Publication-1-2026.pdf"
+    }
+   ]
+  }
+ },
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "No local income or wage taxes in Montana.",
+ "notes": [
+  "Montana taxes federal taxable income, so the federal standard deduction applies."
+ ]
+}

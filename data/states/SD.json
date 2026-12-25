@@ -1,0 +1,11 @@
+{
+ "code": "SD",
+ "hasWageIncomeTax": false,
+ "fallbackYear": null,
+ "years": {},
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "",
+ "notes": [],
+ "noTaxSource": "https://dor.sd.gov/individuals/taxes/"
+}

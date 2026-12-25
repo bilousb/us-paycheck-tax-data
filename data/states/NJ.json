@@ -1,0 +1,386 @@
+{
+ "code": "NJ",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2027",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.014
+     },
+     {
+      "over": 20000,
+      "base": 280,
+      "rate": 0.0175
+     },
+     {
+      "over": 35000,
+      "base": 542.5,
+      "rate": 0.035
+     },
+     {
+      "over": 40000,
+      "base": 717.5,
+      "rate": 0.05525
+     },
+     {
+      "over": 75000,
+      "base": 2651.25,
+      "rate": 0.0637
+     },
+     {
+      "over": 500000,
+      "base": 29723.75,
+      "rate": 0.0897
+     },
+     {
+      "over": 1000000,
+      "base": 74573.75,
+      "rate": 0.1075
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.014
+     },
+     {
+      "over": 20000,
+      "base": 280,
+      "rate": 0.0175
+     },
+     {
+      "over": 50000,
+      "base": 805,
+      "rate": 0.0245
+     },
+     {
+      "over": 70000,
+      "base": 1295.5,
+      "rate": 0.035
+     },
+     {
+      "over": 80000,
+      "base": 1645,
+      "rate": 0.05525
+     },
+     {
+      "over": 150000,
+      "base": 5512.5,
+      "rate": 0.0637
+     },
+     {
+      "over": 500000,
+      "base": 27807.5,
+      "rate": 0.0897
+     },
+     {
+      "over": 1000000,
+      "base": 72657.5,
+      "rate": 0.1075
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.014
+     },
+     {
+      "over": 20000,
+      "base": 280,
+      "rate": 0.0175
+     },
+     {
+      "over": 50000,
+      "base": 805,
+      "rate": 0.0245
+     },
+     {
+      "over": 70000,
+      "base": 1295.5,
+      "rate": 0.035
+     },
+     {
+      "over": 80000,
+      "base": 1645,
+      "rate": 0.05525
+     },
+     {
+      "over": 150000,
+      "base": 5512.5,
+      "rate": 0.0637
+     },
+     {
+      "over": 500000,
+      "base": 27807.5,
+      "rate": 0.0897
+     },
+     {
+      "over": 1000000,
+      "base": 72657.5,
+      "rate": 0.1075
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 1000,
+    "married": 2000,
+    "hoh": 1000,
+    "perDependent": 1500
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "NJ Division of Taxation — 2026 Form NJ-1040 Instructions, Tax Rate Schedules p.63 and Tax Table p.54",
+     "url": "https://www.nj.gov/treasury/taxation/pdf/current/1040i.pdf"
+    },
+    {
+     "title": "NJ Division of Taxation — 2026 Form NJ-1040-ES instructions",
+     "url": "https://www.nj.gov/treasury/taxation/pdf/current/1040esi.pdf"
+    },
+    {
+     "title": "NJ Division of Taxation — Dependent Exemptions",
+     "url": "https://www.nj.gov/treasury/taxation/njit3.shtml"
+    }
+   ]
+  },
+  "2027": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.014
+     },
+     {
+      "over": 20000,
+      "base": 280,
+      "rate": 0.0175
+     },
+     {
+      "over": 35000,
+      "base": 542.5,
+      "rate": 0.035
+     },
+     {
+      "over": 40000,
+      "base": 717.5,
+      "rate": 0.05525
+     },
+     {
+      "over": 75000,
+      "base": 2651.25,
+      "rate": 0.0637
+     },
+     {
+      "over": 500000,
+      "base": 29723.75,
+      "rate": 0.0897
+     },
+     {
+      "over": 1000000,
+      "base": 74573.75,
+      "rate": 0.1075
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.014
+     },
+     {
+      "over": 20000,
+      "base": 280,
+      "rate": 0.0175
+     },
+     {
+      "over": 50000,
+      "base": 805,
+      "rate": 0.0245
+     },
+     {
+      "over": 70000,
+      "base": 1295.5,
+      "rate": 0.035
+     },
+     {
+      "over": 80000,
+      "base": 1645,
+      "rate": 0.05525
+     },
+     {
+      "over": 150000,
+      "base": 5512.5,
+      "rate": 0.0637
+     },
+     {
+      "over": 500000,
+      "base": 27807.5,
+      "rate": 0.0897
+     },
+     {
+      "over": 1000000,
+      "base": 72657.5,
+      "rate": 0.1075
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.014
+     },
+     {
+      "over": 20000,
+      "base": 280,
+      "rate": 0.0175
+     },
+     {
+      "over": 50000,
+      "base": 805,
+      "rate": 0.0245
+     },
+     {
+      "over": 70000,
+      "base": 1295.5,
+      "rate": 0.035
+     },
+     {
+      "over": 80000,
+      "base": 1645,
+      "rate": 0.05525
+     },
+     {
+      "over": 150000,
+      "base": 5512.5,
+      "rate": 0.0637
+     },
+     {
+      "over": 500000,
+      "base": 27807.5,
+      "rate": 0.0897
+     },
+     {
+      "over": 1000000,
+      "base": 72657.5,
+      "rate": 0.1075
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 1000,
+    "married": 2000,
+    "hoh": 1000,
+    "perDependent": 1500
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "NJ Division of Taxation — 2027 Form NJ-1040-ES instructions",
+     "url": "https://www.nj.gov/treasury/taxation/pdf/current/1040esi.pdf"
+    }
+   ]
+  }
+ },
+ "payroll": {
+  "2026": [
+   {
+    "name": "Unemployment Insurance",
+    "employeeRate": 0.003825,
+    "wageBase": 44800,
+    "annualMax": null,
+    "kind": "fixed",
+    "source": "https://www.nj.gov/labor/ea/employer-services/rate-info/index.shtml"
+   },
+   {
+    "name": "Workforce Development (WF/SWF)",
+    "employeeRate": 0.000425,
+    "wageBase": 44800,
+    "annualMax": null,
+    "kind": "fixed",
+    "source": "https://www.nj.gov/labor/ea/employer-services/rate-info/index.shtml"
+   },
+   {
+    "name": "Temporary Disability Insurance (TDI)",
+    "employeeRate": 0.0019,
+    "wageBase": 171100,
+    "annualMax": null,
+    "kind": "fixed",
+    "source": "https://www.nj.gov/labor/ea/employer-services/rate-info/index.shtml"
+   },
+   {
+    "name": "Family Leave Insurance (FLI)",
+    "employeeRate": 0.0023,
+    "wageBase": 171100,
+    "annualMax": null,
+    "kind": "fixed",
+    "source": "https://www.nj.gov/labor/ea/employer-services/rate-info/index.shtml"
+   }
+  ],
+  "2027": [
+   {
+    "name": "Unemployment Insurance",
+    "employeeRate": 0.003825,
+    "wageBase": 46400,
+    "annualMax": null,
+    "kind": "fixed",
+    "source": "https://www.nj.gov/labor/ea/employer-services/rate-info/index.shtml"
+   },
+   {
+    "name": "Workforce Development (WF/SWF)",
+    "employeeRate": 0.000425,
+    "wageBase": 46400,
+    "annualMax": null,
+    "kind": "fixed",
+    "source": "https://www.nj.gov/labor/ea/employer-services/rate-info/index.shtml"
+   },
+   {
+    "name": "Temporary Disability Insurance (TDI)",
+    "employeeRate": 0.0024,
+    "wageBase": 177100,
+    "annualMax": null,
+    "kind": "fixed",
+    "source": "https://www.nj.gov/labor/ea/employer-services/rate-info/index.shtml"
+   },
+   {
+    "name": "Family Leave Insurance (FLI)",
+    "employeeRate": 0.0024,
+    "wageBase": 177100,
+    "annualMax": null,
+    "kind": "fixed",
+    "source": "https://www.nj.gov/labor/ea/employer-services/rate-info/index.shtml"
+   }
+  ]
+ },
+ "payrollFallbackYear": "2027",
+ "localNote": "No local income tax on individuals' wages in New Jersey (Newark's 1% payroll tax is levied on employers, not withheld from employees).",
+ "notes": [
+  "Only 401(k) contributions reduce New Jersey taxable wages."
+ ]
+}

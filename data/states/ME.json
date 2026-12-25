@@ -1,0 +1,132 @@
+{
+ "code": "ME",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2026",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.058
+     },
+     {
+      "over": 27400,
+      "base": 1589,
+      "rate": 0.0675
+     },
+     {
+      "over": 64850,
+      "base": 4117,
+      "rate": 0.0715
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.058
+     },
+     {
+      "over": 54850,
+      "base": 3181,
+      "rate": 0.0675
+     },
+     {
+      "over": 129750,
+      "base": 8237,
+      "rate": 0.0715
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.058
+     },
+     {
+      "over": 41100,
+      "base": 2384,
+      "rate": 0.0675
+     },
+     {
+      "over": 97300,
+      "base": 6178,
+      "rate": 0.0715
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 15700,
+    "married": 31400,
+    "hoh": 23550
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 5300,
+    "married": 10600,
+    "hoh": 5300,
+    "perDependent": 0
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "MRS 2026 Individual Income Tax Rates (revised May 20, 2026)",
+     "url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf"
+    },
+    {
+     "title": "MRS 2026 Withholding Tables for Individual Income Tax (revised August 2026)",
+     "url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/26_wh_tab_instr_August2026.pdf"
+    },
+    {
+     "title": "Maine Tax Alert Vol. 36 Iss. 10 (August 2026)",
+     "url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/ta_august2026_vol36_iss10.pdf"
+    },
+    {
+     "title": "36 M.R.S. 5124-C",
+     "url": "https://legislature.maine.gov/statutes/36/title36sec5124-C.html"
+    },
+    {
+     "title": "36 M.R.S. 5126-A",
+     "url": "https://legislature.maine.gov/statutes/36/title36sec5126-A.html"
+    },
+    {
+     "title": "36 M.R.S. 5219-SS",
+     "url": "https://legislature.maine.gov/statutes/36/title36sec5219-SS.html"
+    }
+   ]
+  }
+ },
+ "payroll": {
+  "2026": [
+   {
+    "name": "Maine Paid Family and Medical Leave",
+    "employeeRate": 0.005,
+    "wageBase": 184500,
+    "annualMax": null,
+    "kind": "max",
+    "source": "https://www.legislature.maine.gov/legis/statutes/26/title26sec850-F.html"
+   }
+  ],
+  "2027": [
+   {
+    "name": "Maine Paid Family and Medical Leave",
+    "employeeRate": 0.005,
+    "wageBase": 192300,
+    "annualMax": null,
+    "kind": "max",
+    "source": "https://www.legislature.maine.gov/legis/statutes/26/title26sec850-F.html"
+   }
+  ]
+ },
+ "payrollFallbackYear": "2027",
+ "localNote": "No local income or wage taxes in Maine.",
+ "notes": [
+  "Includes the standard deduction phase-out, the $300 dependent credit and the 2% surcharge on income over $1,000,000."
+ ]
+}

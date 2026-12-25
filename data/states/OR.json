@@ -1,0 +1,151 @@
+{
+ "code": "OR",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2026",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0475
+     },
+     {
+      "over": 4550,
+      "base": 216,
+      "rate": 0.0675
+     },
+     {
+      "over": 11400,
+      "base": 678,
+      "rate": 0.0875
+     },
+     {
+      "over": 125000,
+      "base": 10618,
+      "rate": 0.099
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0475
+     },
+     {
+      "over": 9100,
+      "base": 432,
+      "rate": 0.0675
+     },
+     {
+      "over": 22800,
+      "base": 1357,
+      "rate": 0.0875
+     },
+     {
+      "over": 250000,
+      "base": 21237,
+      "rate": 0.099
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0475
+     },
+     {
+      "over": 9100,
+      "base": 432,
+      "rate": 0.0675
+     },
+     {
+      "over": 22800,
+      "base": 1357,
+      "rate": 0.0875
+     },
+     {
+      "over": 250000,
+      "base": 21237,
+      "rate": 0.099
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 2910,
+    "married": 5820,
+    "hoh": 4650
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "credit",
+    "single": 263,
+    "married": 526,
+    "hoh": 263,
+    "perDependent": 263
+   },
+   "federalTaxDeductible": {
+    "type": "limited"
+   },
+   "sources": [
+    {
+     "title": "Oregon DOR, 2026 Publication OR-ESTIMATE (150-101-026, Rev. 10-07-25)",
+     "url": "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-estimate_101-026_2026.pdf"
+    },
+    {
+     "title": "Oregon DOR, Withholding Tax Formulas effective January 1, 2026 (150-206-436, Rev. 12-31-25)",
+     "url": "https://www.oregon.gov/dor/forms/FormsPubs/withholding-tax-formulas_206-436_2026.pdf"
+    },
+    {
+     "title": "Oregon DOR, Statewide Transit Tax",
+     "url": "https://www.oregon.gov/dor/programs/businesses/Pages/Statewide-Transit-Tax.aspx"
+    }
+   ]
+  }
+ },
+ "payroll": {
+  "2026": [
+   {
+    "name": "Paid Leave Oregon",
+    "employeeRate": 0.006,
+    "wageBase": 184500,
+    "annualMax": null,
+    "kind": "fixed",
+    "source": "https://www.oregon.gov/employ/NewsAndMedia/Documents/2026-11-16-Press-Release-UI-tax-rates-decreasing-in-2027.pdf"
+   },
+   {
+    "name": "Statewide Transit Tax",
+    "employeeRate": 0.001,
+    "wageBase": null,
+    "annualMax": null,
+    "kind": "fixed",
+    "source": "https://www.oregon.gov/dor/programs/businesses/Pages/Statewide-transit-tax.aspx"
+   }
+  ],
+  "2027": [
+   {
+    "name": "Paid Leave Oregon",
+    "employeeRate": 0.006,
+    "wageBase": 192300,
+    "annualMax": null,
+    "kind": "fixed",
+    "source": "https://www.oregon.gov/employ/NewsAndMedia/Documents/2026-11-16-Press-Release-UI-tax-rates-decreasing-in-2027.pdf"
+   },
+   {
+    "name": "Statewide Transit Tax",
+    "employeeRate": 0.001,
+    "wageBase": null,
+    "annualMax": null,
+    "kind": "fixed",
+    "source": "https://www.oregon.gov/dor/programs/businesses/Pages/Statewide-transit-tax.aspx"
+   }
+  ]
+ },
+ "payrollFallbackYear": "2027",
+ "localNote": "Portland-area taxes apply to higher earners only: the Metro Supportive Housing Services tax (1%) and the Multnomah County Preschool for All tax (1.5% to 3%).",
+ "notes": [
+  "Includes the federal tax subtraction (up to $8,750) and the exemption credit."
+ ]
+}

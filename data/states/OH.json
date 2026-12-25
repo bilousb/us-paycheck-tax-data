@@ -1,0 +1,152 @@
+{
+ "code": "OH",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2027",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 26050,
+      "base": 332,
+      "rate": 0.0275
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 26050,
+      "base": 332,
+      "rate": 0.0275
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 26050,
+      "base": 332,
+      "rate": 0.0275
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 2400,
+    "married": 4800,
+    "hoh": 2400,
+    "perDependent": 2400
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Ohio Department of Taxation, 2026 Ohio IT 1040 / SD 100 Instructions (DRAFT, 'subject to change until January 2027')",
+     "url": "https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/forms/DRAFTS/2026/it1040-booklet-draft.pdf"
+    },
+    {
+     "title": "Ohio Revised Code 5747.02 (as amended by H.B. 96, 136th GA), version effective 9-30-2025",
+     "url": "https://codes.ohio.gov/ohio-revised-code/section-5747.02"
+    },
+    {
+     "title": "Ohio Department of Taxation, Annual Tax Rates page",
+     "url": "https://tax.ohio.gov/individual/resources/annual-tax-rates"
+    },
+    {
+     "title": "Ohio Department of Taxation, 2025 IT 1040 Instructions",
+     "url": "https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/forms/ohio_individual/individual/2025/it1040-booklet.pdf"
+    }
+   ]
+  },
+  "2027": {
+   "status": "enacted",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 26050,
+      "base": 332,
+      "rate": 0.0275
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 26050,
+      "base": 332,
+      "rate": 0.0275
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 26050,
+      "base": 332,
+      "rate": 0.0275
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 2400,
+    "married": 4800,
+    "hoh": 2400,
+    "perDependent": 2400
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Ohio Revised Code 5747.02",
+     "url": "https://codes.ohio.gov/ohio-revised-code/section-5747.02"
+    }
+   ]
+  }
+ },
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "Most Ohio municipalities levy an income tax on wages, roughly 0.5% to 3% (for example Columbus and Cleveland 2.5%). About 200 school districts add a school district income tax.",
+ "notes": [
+  "Income up to $26,050 is taxed at 0%. Includes the personal exemption and the $20 exemption credit; the joint filing credit is not modelled.",
+  "City and school district income taxes are not included unless you enter the rate."
+ ]
+}

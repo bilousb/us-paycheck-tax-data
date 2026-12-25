@@ -1,0 +1,129 @@
+{
+ "code": "AR",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2026",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 5599.99,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 11199.99,
+      "base": 111,
+      "rate": 0.03
+     },
+     {
+      "over": 15999.99,
+      "base": 255,
+      "rate": 0.034
+     },
+     {
+      "over": 26399.99,
+      "base": 608,
+      "rate": 0.037
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 5599.99,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 11199.99,
+      "base": 111,
+      "rate": 0.03
+     },
+     {
+      "over": 15999.99,
+      "base": 255,
+      "rate": 0.034
+     },
+     {
+      "over": 26399.99,
+      "base": 608,
+      "rate": 0.037
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 5599.99,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 11199.99,
+      "base": 111,
+      "rate": 0.03
+     },
+     {
+      "over": 15999.99,
+      "base": 255,
+      "rate": 0.034
+     },
+     {
+      "over": 26399.99,
+      "base": 608,
+      "rate": 0.037
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 2470,
+    "married": 4940,
+    "hoh": 2470
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "credit",
+    "single": 29,
+    "married": 58,
+    "hoh": 58,
+    "perDependent": 29
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "DFA AR1000ES 2026 Estimated Tax worksheet & Tax Rate Schedule (rev. 5/6/2026)",
+     "url": "https://www.dfa.arkansas.gov/wp-content/uploads/2026_Final_AR1000ES_2.pdf"
+    },
+    {
+     "title": "DFA Withholding Tax Formula, Tax Year 2026 (revised for 3.7%)",
+     "url": "https://www.dfa.arkansas.gov/wp-content/uploads/Withholding-Tax-Formula.pdf"
+    },
+    {
+     "title": "DFA 2025 AR1000F/AR1000NR Instructions",
+     "url": "https://www.dfa.arkansas.gov/wp-content/uploads/2025_AR1000F_and_AR1000NR_Instructions.pdf"
+    }
+   ]
+  }
+ },
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "No local income or wage taxes in Arkansas.",
+ "notes": [
+  "Includes the $29 personal tax credits. The low-income tax tables are not modelled, so very low incomes may be slightly overstated."
+ ]
+}

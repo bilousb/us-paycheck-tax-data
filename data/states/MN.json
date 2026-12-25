@@ -1,0 +1,244 @@
+{
+ "code": "MN",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2027",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0535
+     },
+     {
+      "over": 33310,
+      "base": 1782.09,
+      "rate": 0.068
+     },
+     {
+      "over": 109430,
+      "base": 6958.25,
+      "rate": 0.0785
+     },
+     {
+      "over": 203150,
+      "base": 14315.27,
+      "rate": 0.0985
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0535
+     },
+     {
+      "over": 48700,
+      "base": 2605.45,
+      "rate": 0.068
+     },
+     {
+      "over": 193480,
+      "base": 12450.49,
+      "rate": 0.0785
+     },
+     {
+      "over": 337930,
+      "base": 23789.82,
+      "rate": 0.0985
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0535
+     },
+     {
+      "over": 41010,
+      "base": 2194.03,
+      "rate": 0.068
+     },
+     {
+      "over": 164800,
+      "base": 10611.76,
+      "rate": 0.0785
+     },
+     {
+      "over": 270060,
+      "base": 18874.67,
+      "rate": 0.0985
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 15300,
+    "married": 30600,
+    "hoh": 23000
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 0,
+    "married": 0,
+    "hoh": 0,
+    "perDependent": 5300
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "MN DOR – Tax Year 2026 Inflation-Adjusted Amounts in Minnesota Statutes (Dec 1, 2025)",
+     "url": "https://www.revenue.state.mn.us/sites/default/files/2025-12/inflation-adjusted-amounts-2026.pdf"
+    },
+    {
+     "title": "MN DOR press release 2025-12-16: income tax brackets, standard deduction and dependent exemption for tax year 2026",
+     "url": "https://www.revenue.state.mn.us/press-release/2025-12-16/minnesota-income-tax-brackets-standard-deduction-and-dependent-exemption"
+    },
+    {
+     "title": "Minn. Stat. 290.0123 (standard deduction)",
+     "url": "https://www.revisor.mn.gov/statutes/cite/290.0123"
+    },
+    {
+     "title": "Minn. Stat. 290.0121 (exemptions)",
+     "url": "https://www.revisor.mn.gov/statutes/cite/290.0121"
+    }
+   ]
+  },
+  "2027": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0535
+     },
+     {
+      "over": 34390,
+      "base": 1839.87,
+      "rate": 0.068
+     },
+     {
+      "over": 112980,
+      "base": 7183.99,
+      "rate": 0.0785
+     },
+     {
+      "over": 209740,
+      "base": 14779.65,
+      "rate": 0.0985
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0535
+     },
+     {
+      "over": 50280,
+      "base": 2689.98,
+      "rate": 0.068
+     },
+     {
+      "over": 199750,
+      "base": 12853.94,
+      "rate": 0.0785
+     },
+     {
+      "over": 348890,
+      "base": 24561.43,
+      "rate": 0.0985
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0535
+     },
+     {
+      "over": 42340,
+      "base": 2265.19,
+      "rate": 0.068
+     },
+     {
+      "over": 170140,
+      "base": 10955.59,
+      "rate": 0.0785
+     },
+     {
+      "over": 278810,
+      "base": 19486.19,
+      "rate": 0.0985
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 15800,
+    "married": 31600,
+    "hoh": 23750
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 0,
+    "married": 0,
+    "hoh": 0,
+    "perDependent": 5500
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "MN DOR – Tax Year 2027 Inflation-Adjusted Amounts in Minnesota Statutes (Dec 1, 2026)",
+     "url": "https://www.revenue.state.mn.us/sites/default/files/2026-12/inflation-adjusted-amounts-2027.pdf"
+    },
+    {
+     "title": "MN DOR press release 2026-12-15: brackets, standard deduction and dependent exemption for tax year 2027",
+     "url": "https://www.revenue.state.mn.us/press-release/2026-12-15/minnesota-income-tax-brackets-standard-deduction-and-dependent-exemption"
+    },
+    {
+     "title": "Minn. Stat. 290.0123 (standard deduction)",
+     "url": "https://www.revisor.mn.gov/statutes/cite/290.0123"
+    },
+    {
+     "title": "Minn. Stat. 290.0121 (exemptions)",
+     "url": "https://www.revisor.mn.gov/statutes/cite/290.0121"
+    }
+   ]
+  }
+ },
+ "payroll": {
+  "2026": [
+   {
+    "name": "Minnesota Paid Leave",
+    "employeeRate": 0.0044,
+    "wageBase": 184500,
+    "annualMax": null,
+    "kind": "max",
+    "source": "https://content.govdelivery.com/accounts/MNDEED/bulletins/422fdf7"
+   }
+  ],
+  "2027": [
+   {
+    "name": "Minnesota Paid Leave",
+    "employeeRate": 0.0044,
+    "wageBase": 192300,
+    "annualMax": null,
+    "kind": "max",
+    "source": "https://content.govdelivery.com/accounts/MNDEED/bulletins/422fdf7"
+   }
+  ]
+ },
+ "payrollFallbackYear": "2027",
+ "localNote": "No local income or wage taxes in Minnesota.",
+ "notes": [
+  "Includes the dependent exemption. Refundable credits such as the Child and Working Family Credit are not modelled."
+ ]
+}

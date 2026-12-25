@@ -1,0 +1,114 @@
+{
+ "code": "NE",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2026",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0246
+     },
+     {
+      "over": 4130,
+      "base": 101.6,
+      "rate": 0.0351
+     },
+     {
+      "over": 24760,
+      "base": 825.71,
+      "rate": 0.0455
+     },
+     {
+      "over": 39900,
+      "base": 1514.58,
+      "rate": 0.0455
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0246
+     },
+     {
+      "over": 8250,
+      "base": 202.95,
+      "rate": 0.0351
+     },
+     {
+      "over": 49530,
+      "base": 1651.88,
+      "rate": 0.0455
+     },
+     {
+      "over": 79800,
+      "base": 3029.16,
+      "rate": 0.0455
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0246
+     },
+     {
+      "over": 7700,
+      "base": 189.42,
+      "rate": 0.0351
+     },
+     {
+      "over": 39620,
+      "base": 1309.81,
+      "rate": 0.0455
+     },
+     {
+      "over": 59160,
+      "base": 2198.88,
+      "rate": 0.0455
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 8850,
+    "married": 17700,
+    "hoh": 12950
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "credit",
+    "single": 176,
+    "married": 352,
+    "hoh": 176,
+    "perDependent": 176
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Nebraska DOR — 2026 Tax Calculation Schedule for Individual Income Tax (8-460-2026)",
+     "url": "https://revenue.nebraska.gov/sites/default/files/doc/tax-forms/2026/2026_tax_calculation_schedule.pdf"
+    },
+    {
+     "title": "Nebraska DOR — 2026 Form 1040N",
+     "url": "https://revenue.nebraska.gov/sites/default/files/doc/tax-forms/2026/f_1040n.pdf"
+    },
+    {
+     "title": "Neb. Rev. Stat. 77-2715.03",
+     "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=77-2715.03"
+    }
+   ]
+  }
+ },
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "No local income or wage taxes in Nebraska.",
+ "notes": [
+  "Includes the $176 personal exemption credit per person."
+ ]
+}

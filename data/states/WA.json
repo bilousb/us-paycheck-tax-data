@@ -1,0 +1,48 @@
+{
+ "code": "WA",
+ "hasWageIncomeTax": false,
+ "fallbackYear": null,
+ "years": {},
+ "payroll": {
+  "2026": [
+   {
+    "name": "Paid Family & Medical Leave (PFML)",
+    "employeeRate": 0.00807159,
+    "wageBase": 184500,
+    "annualMax": null,
+    "kind": "max",
+    "source": "https://paidleave.wa.gov/estimate-your-paid-leave-payments/"
+   },
+   {
+    "name": "WA Cares Fund (long-term care)",
+    "employeeRate": 0.0058,
+    "wageBase": null,
+    "annualMax": null,
+    "kind": "fixed",
+    "source": "https://paidleave.wa.gov/estimate-your-paid-leave-payments/"
+   }
+  ],
+  "2027": [
+   {
+    "name": "Paid Family & Medical Leave (PFML)",
+    "employeeRate": 0.008484,
+    "wageBase": 192300,
+    "annualMax": null,
+    "kind": "max",
+    "source": "https://paidleave.wa.gov/updates/"
+   },
+   {
+    "name": "WA Cares Fund (long-term care)",
+    "employeeRate": 0.0058,
+    "wageBase": null,
+    "annualMax": null,
+    "kind": "fixed",
+    "source": "https://wacaresfund.wa.gov/how-it-works"
+   }
+  ]
+ },
+ "payrollFallbackYear": "2027",
+ "localNote": "",
+ "notes": [],
+ "noTaxSource": "https://dor.wa.gov/taxes-rates/income-tax"
+}

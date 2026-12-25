@@ -1,0 +1,259 @@
+{
+ "code": "HI",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2026",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.014
+     },
+     {
+      "over": 9600,
+      "base": 134,
+      "rate": 0.032
+     },
+     {
+      "over": 14400,
+      "base": 288,
+      "rate": 0.055
+     },
+     {
+      "over": 19200,
+      "base": 552,
+      "rate": 0.064
+     },
+     {
+      "over": 24000,
+      "base": 859,
+      "rate": 0.068
+     },
+     {
+      "over": 36000,
+      "base": 1675,
+      "rate": 0.072
+     },
+     {
+      "over": 48000,
+      "base": 2539,
+      "rate": 0.076
+     },
+     {
+      "over": 125000,
+      "base": 8391,
+      "rate": 0.079
+     },
+     {
+      "over": 175000,
+      "base": 12341,
+      "rate": 0.0825
+     },
+     {
+      "over": 225000,
+      "base": 16466,
+      "rate": 0.09
+     },
+     {
+      "over": 275000,
+      "base": 20966,
+      "rate": 0.1
+     },
+     {
+      "over": 325000,
+      "base": 25966,
+      "rate": 0.11
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.014
+     },
+     {
+      "over": 19200,
+      "base": 269,
+      "rate": 0.032
+     },
+     {
+      "over": 28800,
+      "base": 576,
+      "rate": 0.055
+     },
+     {
+      "over": 38400,
+      "base": 1104,
+      "rate": 0.064
+     },
+     {
+      "over": 48000,
+      "base": 1718,
+      "rate": 0.068
+     },
+     {
+      "over": 72000,
+      "base": 3350,
+      "rate": 0.072
+     },
+     {
+      "over": 96000,
+      "base": 5078,
+      "rate": 0.076
+     },
+     {
+      "over": 250000,
+      "base": 16782,
+      "rate": 0.079
+     },
+     {
+      "over": 350000,
+      "base": 24682,
+      "rate": 0.0825
+     },
+     {
+      "over": 450000,
+      "base": 32932,
+      "rate": 0.09
+     },
+     {
+      "over": 550000,
+      "base": 41932,
+      "rate": 0.1
+     },
+     {
+      "over": 650000,
+      "base": 51932,
+      "rate": 0.11
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.014
+     },
+     {
+      "over": 14400,
+      "base": 202,
+      "rate": 0.032
+     },
+     {
+      "over": 21600,
+      "base": 432,
+      "rate": 0.055
+     },
+     {
+      "over": 28800,
+      "base": 828,
+      "rate": 0.064
+     },
+     {
+      "over": 36000,
+      "base": 1289,
+      "rate": 0.068
+     },
+     {
+      "over": 54000,
+      "base": 2513,
+      "rate": 0.072
+     },
+     {
+      "over": 72000,
+      "base": 3809,
+      "rate": 0.076
+     },
+     {
+      "over": 187500,
+      "base": 12587,
+      "rate": 0.079
+     },
+     {
+      "over": 262500,
+      "base": 18512,
+      "rate": 0.0825
+     },
+     {
+      "over": 337500,
+      "base": 24699,
+      "rate": 0.09
+     },
+     {
+      "over": 412500,
+      "base": 31449,
+      "rate": 0.1
+     },
+     {
+      "over": 487500,
+      "base": 38949,
+      "rate": 0.11
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 8000,
+    "married": 16000,
+    "hoh": 12000
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 1144,
+    "married": 2288,
+    "hoh": 1144,
+    "perDependent": 1144
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Hawaii DOTAX Announcement 2024-03 (Act 46 summary)",
+     "url": "https://files.hawaii.gov/tax/news/announce/ann24-03.pdf"
+    },
+    {
+     "title": "Hawaii 2025 Form N-11 Instructions, Tax Rate Schedules (page 48)",
+     "url": "https://files.hawaii.gov/tax/forms/2025/n11ins.pdf"
+    },
+    {
+     "title": "Hawaii DOTAX Announcement 2025-07 & Booklet A (tax year 2026)",
+     "url": "https://files.hawaii.gov/tax/news/pubs/25BkltA.pdf"
+    },
+    {
+     "title": "Hawaii DOTAX Announcement 2026-06 (2026 session law changes)",
+     "url": "https://files.hawaii.gov/tax/news/announce/ann26-06.pdf"
+    }
+   ]
+  }
+ },
+ "payroll": {
+  "2026": [
+   {
+    "name": "Temporary Disability Insurance (TDI)",
+    "employeeRate": 0.005,
+    "wageBase": 78010.92,
+    "annualMax": null,
+    "kind": "max",
+    "source": "https://labor.hawaii.gov/dcd/files/2025/12/2026-Maximum-Weekly-Wage-Base.pdf"
+   }
+  ],
+  "2027": [
+   {
+    "name": "Temporary Disability Insurance (TDI)",
+    "employeeRate": 0.005,
+    "wageBase": 81337.36,
+    "annualMax": null,
+    "kind": "max",
+    "source": "https://labor.hawaii.gov/dcd/files/2026/12/2027-Maximum-Weekly-Wage-Base-Weekly-Benefit-Amount.pdf"
+   }
+  ]
+ },
+ "payrollFallbackYear": "2027",
+ "localNote": "No county or city income taxes in Hawaii.",
+ "notes": [
+  "Hawaii’s 2027 brackets were not fully published when this page was updated, so 2026 figures are shown."
+ ]
+}

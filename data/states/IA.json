@@ -1,0 +1,129 @@
+{
+ "code": "IA",
+ "hasWageIncomeTax": true,
+ "fallbackYear": "2027",
+ "years": {
+  "2026": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.038
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.038
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.038
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": true,
+   "personalExemption": {
+    "type": "credit",
+    "single": 40,
+    "married": 80,
+    "hoh": 80,
+    "perDependent": 40
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Iowa DOR press release: IDR announces 2026 individual income tax and interest rates (Oct 21, 2025)",
+     "url": "https://revenue.iowa.gov/press-release/2025-10-21/idr-announces-2026-individual-income-tax-and-interest-rates"
+    },
+    {
+     "title": "Iowa Withholding Formula effective Jan 1, 2026",
+     "url": "https://revenue.iowa.gov/media/53/download?inline"
+    },
+    {
+     "title": "Impact of One Big Beautiful Bill Act on employee withholding (Iowa DOR)",
+     "url": "https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax/impact-one-big-beautiful-bill-act-employee-withholding"
+    },
+    {
+     "title": "IA 1040 Expanded Instructions - Iowa taxable income (2025)",
+     "url": "https://revenue.iowa.gov/taxes/tax-guidance/individual-income-tax/1040-expanded-instructions/iowa-taxable-income"
+    },
+    {
+     "title": "IA 1040 Expanded Instructions - Exemption credits (2025)",
+     "url": "https://revenue.iowa.gov/taxes/tax-guidance/individual-income-tax/1040-expanded-instructions/exemption-credits"
+    },
+    {
+     "title": "Iowa counties, school district numbers, surtax rates for 2025",
+     "url": "https://revenue.iowa.gov/media/4382/download"
+    }
+   ]
+  },
+  "2027": {
+   "status": "enacted",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.038
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.038
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.038
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": true,
+   "personalExemption": {
+    "type": "credit",
+    "single": 40,
+    "married": 80,
+    "hoh": 80,
+    "perDependent": 40
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Iowa DOR 2026 rate press release (SF 2442 sets flat 3.8% for 2025 and later)",
+     "url": "https://revenue.iowa.gov/press-release/2025-10-21/idr-announces-2026-individual-income-tax-and-interest-rates"
+    }
+   ]
+  }
+ },
+ "payroll": {},
+ "payrollFallbackYear": null,
+ "localNote": "No city or county wage tax, but most school districts levy a surtax calculated as a percentage of your Iowa income tax.",
+ "notes": [
+  "Iowa taxes federal taxable income, so the federal standard deduction applies. School district surtaxes are not included."
+ ]
+}
