@@ -33,9 +33,9 @@ Each bracket row is `{ "over": 17000, "base": 720, "rate": 0.0575 }`: for income
 
 The `status` of a state year is one of:
 
-- `official` — taken from the state's published withholding tables or instructions for that year;
-- `enacted` — set by a law already passed, but the state's 2027 tables were not yet published;
-- `provisional` — the state had not published the figure; the note in the file says what was used instead.
+- `official`: taken from the state's published withholding tables or instructions for that year;
+- `enacted`: set by a law already passed, but the state's 2027 tables were not yet published;
+- `provisional`: the state had not published the figure; the note in the file says what was used instead.
 
 ## Limits
 

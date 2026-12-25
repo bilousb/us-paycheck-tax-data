@@ -1,5 +1,5 @@
 # Take-home pay on a $75,000 salary by state, 2027. Single filer, standard deduction, no pre-tax deductions, no local taxes.
-# Source: Paycheck50, https://paycheck50.com/take-home-pay-by-state/ — free to use with a link to the source.
+# Source: Paycheck50, https://paycheck50.com/take-home-pay-by-state/ (free to use with a link to the source).
 rank,state,code,gross_salary,federal_income_tax,social_security_and_medicare,state_income_tax_and_contributions,take_home_per_year,take_home_per_month,take_home_share,state_rates_year,take_home_at_50000,take_home_at_100000,take_home_at_150000
 1,"Florida",FL,75000,7390,5738,0,61873,5156,0.8250,,42423,79461,114150
 2,"Nevada",NV,75000,7390,5738,0,61873,5156,0.8250,,42423,79461,114150
