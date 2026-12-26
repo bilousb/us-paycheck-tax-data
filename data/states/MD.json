@@ -216,9 +216,158 @@
   ]
  },
  "payrollFallbackYear": "2027",
- "localNote": "Every Maryland county and Baltimore City levies a local income tax of 2.25% to 3.30% of taxable income (3.20% in most large counties).",
+ "localNote": "Every Maryland county and Baltimore City charges a local income tax of 2.25% to 3.30% of taxable income. Choose your county above to include it.",
  "notes": [
-  "County income tax (2.25% to 3.30%) applies everywhere in Maryland and is not included unless you enter your county rate.",
+  "County income tax (2.25% to 3.30%) applies everywhere in Maryland. Choose your county in the calculator to include it.",
   "The personal exemption is reduced for income over $100,000 ($150,000 joint)."
- ]
+ ],
+ "localityTable": {
+  "year": "2026",
+  "taxName": "income tax",
+  "base": "stateTaxable",
+  "appliesTo": "Maryland taxable net income",
+  "sources": [
+   {
+    "title": "Comptroller of Maryland: Maryland Income Tax Rates and Brackets, local income tax rates for tax year 2026",
+    "url": "https://www.marylandtaxes.gov/individual/income/tax-info/tax-rates.php"
+   }
+  ],
+  "rates": {
+   "Allegany County": 0.032,
+   "Anne Arundel County": {
+    "brackets": {
+     "single": [
+      {
+       "over": 0,
+       "base": 0,
+       "rate": 0.027
+      },
+      {
+       "over": 50000,
+       "base": 1350,
+       "rate": 0.0294
+      },
+      {
+       "over": 400000,
+       "base": 11640,
+       "rate": 0.032
+      }
+     ],
+     "married": [
+      {
+       "over": 0,
+       "base": 0,
+       "rate": 0.027
+      },
+      {
+       "over": 75000,
+       "base": 2025,
+       "rate": 0.0294
+      },
+      {
+       "over": 480000,
+       "base": 13932,
+       "rate": 0.032
+      }
+     ],
+     "hoh": [
+      {
+       "over": 0,
+       "base": 0,
+       "rate": 0.027
+      },
+      {
+       "over": 75000,
+       "base": 2025,
+       "rate": 0.0294
+      },
+      {
+       "over": 480000,
+       "base": 13932,
+       "rate": 0.032
+      }
+     ]
+    }
+   },
+   "Baltimore City": 0.032,
+   "Baltimore County": 0.032,
+   "Calvert County": 0.032,
+   "Caroline County": 0.032,
+   "Carroll County": 0.0303,
+   "Cecil County": 0.0274,
+   "Charles County": 0.0303,
+   "Dorchester County": 0.033,
+   "Frederick County": {
+    "tiers": {
+     "single": [
+      {
+       "upTo": 25000,
+       "rate": 0.0225
+      },
+      {
+       "upTo": 50000,
+       "rate": 0.0275
+      },
+      {
+       "upTo": 150000,
+       "rate": 0.0296
+      },
+      {
+       "upTo": null,
+       "rate": 0.032
+      }
+     ],
+     "married": [
+      {
+       "upTo": 25000,
+       "rate": 0.0225
+      },
+      {
+       "upTo": 100000,
+       "rate": 0.0275
+      },
+      {
+       "upTo": 250000,
+       "rate": 0.0296
+      },
+      {
+       "upTo": null,
+       "rate": 0.032
+      }
+     ],
+     "hoh": [
+      {
+       "upTo": 25000,
+       "rate": 0.0225
+      },
+      {
+       "upTo": 100000,
+       "rate": 0.0275
+      },
+      {
+       "upTo": 250000,
+       "rate": 0.0296
+      },
+      {
+       "upTo": null,
+       "rate": 0.032
+      }
+     ]
+    }
+   },
+   "Garrett County": 0.0265,
+   "Harford County": 0.0306,
+   "Howard County": 0.032,
+   "Kent County": 0.033,
+   "Montgomery County": 0.032,
+   "Prince George's County": 0.032,
+   "Queen Anne's County": 0.032,
+   "Somerset County": 0.032,
+   "St. Mary's County": 0.032,
+   "Talbot County": 0.024,
+   "Washington County": 0.0295,
+   "Wicomico County": 0.032,
+   "Worcester County": 0.0225
+  }
+ }
 }
