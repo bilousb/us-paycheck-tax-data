@@ -122,9 +122,37 @@
  },
  "payroll": {},
  "payrollFallbackYear": null,
- "localNote": "Most Kentucky cities and counties levy an occupational license tax on wages earned there, commonly 0.5% to 2.5%.",
+ "localNote": "Most Kentucky cities and counties charge an occupational license tax on wages earned there, commonly 0.5% to 2.5%. Louisville Metro is in the calculator: 2.2% for residents (1.45% for nonresidents). Choose it above, or enter your own rate under More options.",
  "notes": [
   "The Family Size Tax Credit for low incomes is not modelled.",
   "Married couples are calculated with one standard deduction."
- ]
+ ],
+ "localities": {
+  "LOU": {
+   "name": "Louisville (Jefferson County)",
+   "taxLabel": "Louisville occupational tax",
+   "fallbackYear": "2026",
+   "years": {
+    "2026": {
+     "rate": 0.022,
+     "base": "gross",
+     "appliesTo": "Gross wages earned in Louisville Metro",
+     "sources": [
+      {
+       "title": "Louisville Metro Revenue Commission: Form W-1 instructions, occupational tax rates",
+       "url": "https://louisvilleky.gov/sites/default/files/2022-12/W-1_instructions_20221201.pdf"
+      },
+      {
+       "title": "Louisville Metro Revenue Commission: occupational tax rates",
+       "url": "https://louisvilleky.gov/government/revenue-commission/occupational-tax-rates"
+      }
+     ],
+     "nonResidentRate": 0.0145,
+     "notIncluded": [
+      "Nonresident rate of 1.45% for people who work in Louisville Metro and live outside it"
+     ]
+    }
+   }
+  }
+ }
 }

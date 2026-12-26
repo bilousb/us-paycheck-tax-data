@@ -175,8 +175,46 @@
  },
  "payroll": {},
  "payrollFallbackYear": null,
- "localNote": "Kansas City and St. Louis City levy a 1% earnings tax on residents' wages and on nonresidents working in the city; no other local income taxes.",
+ "localNote": "Kansas City and St. Louis charge a 1% earnings tax on residents' wages and on nonresidents working in the city. Choose your city above to include it. Missouri has no other local income taxes.",
  "notes": [
   "Missouri uses the federal standard deduction and allows a partial deduction for federal income tax, which is included."
- ]
+ ],
+ "localities": {
+  "KC": {
+   "name": "Kansas City",
+   "taxLabel": "Kansas City earnings tax",
+   "fallbackYear": "2026",
+   "years": {
+    "2026": {
+     "rate": 0.01,
+     "base": "gross",
+     "appliesTo": "Salaries, wages, commissions, tips and other compensation",
+     "sources": [
+      {
+       "title": "City of Kansas City, Missouri: Earnings Tax",
+       "url": "https://www.kcmo.gov/city-hall/departments/finance/earnings-tax"
+      }
+     ]
+    }
+   }
+  },
+  "STL": {
+   "name": "St. Louis",
+   "taxLabel": "St. Louis earnings tax",
+   "fallbackYear": "2026",
+   "years": {
+    "2026": {
+     "rate": 0.01,
+     "base": "gross",
+     "appliesTo": "Earnings of city residents and of nonresidents who work in the city",
+     "sources": [
+      {
+       "title": "City of St. Louis Collector of Revenue: Earnings Tax Department",
+       "url": "https://www.stlouis-mo.gov/government/departments/collector/earnings-tax/"
+      }
+     ]
+    }
+   }
+  }
+ }
 }
