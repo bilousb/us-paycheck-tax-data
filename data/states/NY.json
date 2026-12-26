@@ -393,7 +393,101 @@
  "payrollFallbackYear": "2027",
  "localNote": "New York City residents pay NYC personal income tax (2026 rates 3.078%–3.876% of NY taxable income: single 3.078% to $12,000, 3.762% to $25,000, 3.819% to $50,000, 3.876% above; MFJ thresholds $21,600/$45,000/$90,000; HOH $14,400/$30,000/$60,000). Yonkers residents pay a surcharge of 16.75% of net NYS tax; Yonkers nonresident earnings tax (0.5% of wages) for nonresidents working there. No other local wage taxes.",
  "notes": [
-  "Includes the tax benefit recapture for incomes over $107,650. New York City and Yonkers taxes are not included.",
+  "Includes the tax benefit recapture for incomes over $107,650. New York City and Yonkers taxes are not included in the state figures; the New York City calculator adds the city tax.",
   "The 2027 rates are those enacted in Tax Law §601."
- ]
+ ],
+ "localities": {
+  "NYC": {
+   "name": "New York City",
+   "fallbackYear": "2026",
+   "years": {
+    "2026": {
+     "brackets": {
+      "single": [
+       {
+        "over": 0,
+        "base": 0,
+        "rate": 0.03078
+       },
+       {
+        "over": 12000,
+        "base": 369,
+        "rate": 0.03762
+       },
+       {
+        "over": 25000,
+        "base": 858,
+        "rate": 0.03819
+       },
+       {
+        "over": 50000,
+        "base": 1813,
+        "rate": 0.03876
+       }
+      ],
+      "married": [
+       {
+        "over": 0,
+        "base": 0,
+        "rate": 0.03078
+       },
+       {
+        "over": 21600,
+        "base": 665,
+        "rate": 0.03762
+       },
+       {
+        "over": 45000,
+        "base": 1545,
+        "rate": 0.03819
+       },
+       {
+        "over": 90000,
+        "base": 3264,
+        "rate": 0.03876
+       }
+      ],
+      "hoh": [
+       {
+        "over": 0,
+        "base": 0,
+        "rate": 0.03078
+       },
+       {
+        "over": 14400,
+        "base": 443,
+        "rate": 0.03762
+       },
+       {
+        "over": 30000,
+        "base": 1030,
+        "rate": 0.03819
+       },
+       {
+        "over": 60000,
+        "base": 2176,
+        "rate": 0.03876
+       }
+      ]
+     },
+     "appliesTo": "New York State taxable income (Form IT-201 line 47 equals line 38 for a full-year city resident)",
+     "notIncluded": [
+      "New York City school tax credit (fixed amount and rate reduction amount)",
+      "New York City household credit",
+      "New York City earned income credit"
+     ],
+     "sources": [
+      {
+       "title": "NYS DTF: 2026 Instructions for Form IT-201, New York City tax rate schedule",
+       "url": "https://www.tax.ny.gov/forms/current-forms/it/it201i.htm"
+      },
+      {
+       "title": "NYS DTF: Form NYS-50-T-NYC, New York City Withholding Tax Tables and Methods",
+       "url": "https://www.tax.ny.gov/pdf/publications/withholding/nys50_t_nyc.pdf"
+      }
+     ]
+    }
+   }
+  }
+ }
 }
