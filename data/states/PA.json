@@ -131,9 +131,39 @@
   ]
  },
  "payrollFallbackYear": "2027",
- "localNote": "Nearly every Pennsylvania municipality and school district levies a local Earned Income Tax on wages, typically 0.5% to 2% combined, plus a Local Services Tax of up to $52 a year. The Philadelphia wage tax is 3.735% for residents.",
+ "localNote": "Nearly every Pennsylvania municipality and school district levies a local Earned Income Tax on wages, typically 0.5% to 2% combined, plus a Local Services Tax of up to $52 a year. The Philadelphia Wage Tax is 3.735% for residents; the Philadelphia calculator includes it.",
  "notes": [
   "401(k) contributions do not reduce Pennsylvania taxable wages.",
   "Local earned income tax applies in most of Pennsylvania and is not included unless you enter the rate."
- ]
+ ],
+ "localities": {
+  "PHL": {
+   "name": "Philadelphia",
+   "taxLabel": "Philadelphia Wage Tax",
+   "fallbackYear": "2027",
+   "years": {
+    "2027": {
+     "rate": 0.03735,
+     "nonResidentRate": 0.03425,
+     "effective": "2026-07-01",
+     "reducedRate": 0.015,
+     "appliesTo": "Gross compensation before any deductions (Philadelphia Income Tax Regulations)",
+     "notIncluded": [
+      "Income-based Wage Tax refund (1.5% rate for filers with Pennsylvania Schedule SP tax forgiveness)",
+      "Any rate change that takes effect on July 1, 2027"
+     ],
+     "sources": [
+      {
+       "title": "City of Philadelphia: Wage Tax, rates effective July 1, 2026",
+       "url": "https://www.phila.gov/services/payments-assistance-taxes/taxes/business-taxes/business-taxes-by-type/wage-tax-employers/"
+      },
+      {
+       "title": "City of Philadelphia: Income Tax Regulations",
+       "url": "https://www.phila.gov/documents/income-tax-regulations/"
+      }
+     ]
+    }
+   }
+  }
+ }
 }
