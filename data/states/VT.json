@@ -107,6 +107,103 @@
      "url": "https://legislature.vermont.gov/statutes/section/32/151/05822"
     }
    ]
+  },
+  "2027": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0335
+     },
+     {
+      "over": 52400,
+      "base": 1755.4,
+      "rate": 0.066
+     },
+     {
+      "over": 126900,
+      "base": 6672.4,
+      "rate": 0.076
+     },
+     {
+      "over": 264700,
+      "base": 17145.2,
+      "rate": 0.0875
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0335
+     },
+     {
+      "over": 87450,
+      "base": 2929.58,
+      "rate": 0.066
+     },
+     {
+      "over": 211450,
+      "base": 11113.58,
+      "rate": 0.076
+     },
+     {
+      "over": 322250,
+      "base": 19534.38,
+      "rate": 0.0875
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0335
+     },
+     {
+      "over": 68000,
+      "base": 2278,
+      "rate": 0.066
+     },
+     {
+      "over": 175500,
+      "base": 9373,
+      "rate": 0.076
+     },
+     {
+      "over": 284150,
+      "base": 17630,
+      "rate": 0.0875
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 8100,
+    "married": 16250,
+    "hoh": 11800
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 5600,
+    "married": 11200,
+    "hoh": 5600,
+    "perDependent": 5600
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "VT Dept. of Taxes, GB-1210-2027 Income Tax Withholding Instructions, Tables, and Charts (December 2026)",
+     "url": "https://tax.vermont.gov/sites/tax/files/documents/GB-1210-2027.pdf"
+    },
+    {
+     "title": "32 V.S.A. § 5822",
+     "url": "https://legislature.vermont.gov/statutes/section/32/151/05822"
+    }
+   ]
   }
  },
  "payroll": {
@@ -134,6 +231,7 @@
  "payrollFallbackYear": "2027",
  "localNote": "No local income or wage taxes in Vermont.",
  "notes": [
-  "With income over $150,000 the tax is at least 3% of income."
+  "With income over $150,000 the tax is at least 3% of income.",
+  "The 2027 figures for single and joint filers come from Vermont’s 2027 withholding tables. Vermont had not published its 2027 head of household schedule when this page was updated, so the 2026 brackets and standard deduction are used for that status."
  ]
 }

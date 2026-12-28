@@ -171,6 +171,167 @@
      "url": "https://dor.mo.gov/forms/MO-1040%20Print%20Only_2025.pdf"
     }
    ]
+  },
+  "2027": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 1392,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 2784,
+      "base": 28,
+      "rate": 0.025
+     },
+     {
+      "over": 4176,
+      "base": 63,
+      "rate": 0.03
+     },
+     {
+      "over": 5568,
+      "base": 105,
+      "rate": 0.035
+     },
+     {
+      "over": 6960,
+      "base": 154,
+      "rate": 0.04
+     },
+     {
+      "over": 8352,
+      "base": 210,
+      "rate": 0.045
+     },
+     {
+      "over": 9744,
+      "base": 273,
+      "rate": 0.047
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 1392,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 2784,
+      "base": 28,
+      "rate": 0.025
+     },
+     {
+      "over": 4176,
+      "base": 63,
+      "rate": 0.03
+     },
+     {
+      "over": 5568,
+      "base": 105,
+      "rate": 0.035
+     },
+     {
+      "over": 6960,
+      "base": 154,
+      "rate": 0.04
+     },
+     {
+      "over": 8352,
+      "base": 210,
+      "rate": 0.045
+     },
+     {
+      "over": 9744,
+      "base": 273,
+      "rate": 0.047
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 1392,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 2784,
+      "base": 28,
+      "rate": 0.025
+     },
+     {
+      "over": 4176,
+      "base": 63,
+      "rate": 0.03
+     },
+     {
+      "over": 5568,
+      "base": 105,
+      "rate": 0.035
+     },
+     {
+      "over": 6960,
+      "base": 154,
+      "rate": 0.04
+     },
+     {
+      "over": 8352,
+      "base": 210,
+      "rate": 0.045
+     },
+     {
+      "over": 9744,
+      "base": 273,
+      "rate": 0.047
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": true,
+   "personalExemption": {
+    "type": "none",
+    "single": 0,
+    "married": 0,
+    "hoh": 0,
+    "perDependent": 0
+   },
+   "federalTaxDeductible": {
+    "type": "limited"
+   },
+   "sources": [
+    {
+     "title": "Missouri DOR: 2027 Missouri Withholding Tax Formula",
+     "url": "https://dor.mo.gov/forms/Withholding%20Formula_2027.pdf"
+    },
+    {
+     "title": "RSMo 143.171 (federal income tax deduction)",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=143.171"
+    },
+    {
+     "title": "Missouri DOR - Form MO-1040 2025 (federal tax percentage table)",
+     "url": "https://dor.mo.gov/forms/MO-1040%20Print%20Only_2025.pdf"
+    }
+   ]
   }
  },
  "payroll": {},

@@ -100,6 +100,100 @@
      "url": "https://legislature.maine.gov/statutes/36/title36sec5219-SS.html"
     }
    ]
+  },
+  "2027": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.058
+     },
+     {
+      "over": 28250,
+      "base": 1639,
+      "rate": 0.0675
+     },
+     {
+      "over": 66850,
+      "base": 4245,
+      "rate": 0.0715
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.058
+     },
+     {
+      "over": 56500,
+      "base": 3277,
+      "rate": 0.0675
+     },
+     {
+      "over": 133750,
+      "base": 8491,
+      "rate": 0.0715
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.058
+     },
+     {
+      "over": 42350,
+      "base": 2456,
+      "rate": 0.0675
+     },
+     {
+      "over": 100300,
+      "base": 6368,
+      "rate": 0.0715
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 16600,
+    "married": 33200,
+    "hoh": 24925
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 5450,
+    "married": 10900,
+    "hoh": 5450,
+    "perDependent": 0
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Maine Revenue Services: 2027 Individual Income Tax Rates (November 5, 2026)",
+     "url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/ind_tax_rate_sched_2027.pdf"
+    },
+    {
+     "title": "Maine Revenue Services: 2027 Withholding Tables for Individual Income Tax (deduction phase-out)",
+     "url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/27_wh_tab_instr.pdf"
+    },
+    {
+     "title": "36 M.R.S. 5124-C",
+     "url": "https://legislature.maine.gov/statutes/36/title36sec5124-C.html"
+    },
+    {
+     "title": "36 M.R.S. 5126-A",
+     "url": "https://legislature.maine.gov/statutes/36/title36sec5126-A.html"
+    },
+    {
+     "title": "36 M.R.S. 5219-SS",
+     "url": "https://legislature.maine.gov/statutes/36/title36sec5219-SS.html"
+    }
+   ]
   }
  },
  "payroll": {
@@ -127,6 +221,6 @@
  "payrollFallbackYear": "2027",
  "localNote": "No local income or wage taxes in Maine.",
  "notes": [
-  "Includes the standard deduction phase-out, the $300 dependent credit and the 2% surcharge on income over $1,000,000."
+  "Includes the standard deduction phase-out, the $300 dependent credit and the 2% surcharge on income over $1,030,400 in 2027 ($1,000,000 in 2026)."
  ]
 }

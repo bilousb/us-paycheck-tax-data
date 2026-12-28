@@ -194,6 +194,14 @@
     "tax": 6903.5,
     "source": "Computed from schedule (joint return uses same schedule), before $220 credits"
    }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 4263.5,
+    "source": "30 Del. C. §1102(a)(14): 2,943.50 + 6.6% x 20,000"
+   }
   ]
  },
  "DC": {
@@ -548,6 +556,26 @@
     "tax": 7578.63,
     "source": "Computed: 3,181 + 6.75% x 65,150."
    }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 66850,
+    "tax": 4245,
+    "source": "2027 Individual Income Tax Rates: $4,245 at $66,850"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 133750,
+    "tax": 8491,
+    "source": "2027 Individual Income Tax Rates: $8,491 at $133,750"
+   },
+   {
+    "status": "hoh",
+    "taxableIncome": 100300,
+    "tax": 6368,
+    "source": "2027 Individual Income Tax Rates: $6,368 at $100,300"
+   }
   ]
  },
  "MD": {
@@ -773,6 +801,14 @@
     "taxableIncome": 120000,
     "tax": 5459.51,
     "source": "computed: 263 + 4.7% x (120,000 - 9,436)"
+   }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 18400,
+    "tax": 679.83,
+    "source": "2027 Missouri Withholding Tax Formula, worked example: $679.83 on $18,400"
    }
   ]
  },
@@ -1199,6 +1235,20 @@
     "taxableIncome": 120000,
     "tax": 5166.8,
     "source": "Computed from 2026 Schedule Y-1: 2,837 + 6.60% x 35,300 (AGI assumed <= $150,000 so 3% minimum tax not triggered)"
+   }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 126900,
+    "tax": 6672.4,
+    "source": "GB-1210-2027 annual table: $6,672.40 at the start of the 7.6% bracket"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 322250,
+    "tax": 19534.38,
+    "source": "GB-1210-2027 annual table: $19,534.38 at the start of the 8.75% bracket"
    }
   ]
  },
