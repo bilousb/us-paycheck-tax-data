@@ -138,6 +138,138 @@
      "url": "https://www.nmlegis.gov/Sessions/24%20Regular/bills/house/HB0252.HTML"
     }
    ]
+  },
+  "2027": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.015
+     },
+     {
+      "over": 5500,
+      "base": 82.5,
+      "rate": 0.032
+     },
+     {
+      "over": 16500,
+      "base": 434.5,
+      "rate": 0.043
+     },
+     {
+      "over": 33500,
+      "base": 1165.5,
+      "rate": 0.047
+     },
+     {
+      "over": 66500,
+      "base": 2716.5,
+      "rate": 0.049
+     },
+     {
+      "over": 100000,
+      "base": 4356,
+      "rate": 0.049
+     },
+     {
+      "over": 210000,
+      "base": 9746,
+      "rate": 0.059
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.015
+     },
+     {
+      "over": 8000,
+      "base": 120,
+      "rate": 0.032
+     },
+     {
+      "over": 25000,
+      "base": 664,
+      "rate": 0.043
+     },
+     {
+      "over": 50000,
+      "base": 1739,
+      "rate": 0.047
+     },
+     {
+      "over": 100000,
+      "base": 4087,
+      "rate": 0.049
+     },
+     {
+      "over": 315000,
+      "base": 14622,
+      "rate": 0.059
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.015
+     },
+     {
+      "over": 8000,
+      "base": 120,
+      "rate": 0.032
+     },
+     {
+      "over": 25000,
+      "base": 664,
+      "rate": 0.043
+     },
+     {
+      "over": 50000,
+      "base": 1739,
+      "rate": 0.047
+     },
+     {
+      "over": 100000,
+      "base": 4087,
+      "rate": 0.049
+     },
+     {
+      "over": 315000,
+      "base": 14622,
+      "rate": 0.059
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": true,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 0,
+    "married": 0,
+    "hoh": 0,
+    "perDependent": 0
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "NM TRD: FYI-104 New Mexico Withholding Tax, effective January 1, 2027 (Rev. 12/2026), Table 7",
+     "url": "https://www.tax.newmexico.gov/all-nm-taxes/current-historic-tax-rates-overview/withholding-tax-rates/"
+    },
+    {
+     "title": "NMSA 1978 § 7-2-7 as amended by Laws 2024, ch. 67 (HB 252), applicable to taxable years beginning on or after Jan 1, 2025",
+     "url": "https://www.nmlegis.gov/Sessions/24%20Regular/bills/house/HB0252.HTML"
+    }
+   ]
   }
  },
  "payroll": {},

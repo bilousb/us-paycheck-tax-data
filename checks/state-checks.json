@@ -916,6 +916,26 @@
     "tax": 5067,
     "source": "Official over-$100k schedule: $4,087 + 4.9% × 20,000."
    }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 66500,
+    "tax": 2716.5,
+    "source": "FYI-104 2027, Table 7: $2,716.50 at the start of the 4.9% bracket"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 210000,
+    "tax": 9748,
+    "source": "FYI-104 2027, Table 7: $9,748.00 at the start of the 5.9% bracket"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 315000,
+    "tax": 14624,
+    "source": "FYI-104 2027, Table 7: $14,624.00 at the start of the 5.9% bracket"
+   }
   ]
  },
  "NY": {
