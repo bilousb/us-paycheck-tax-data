@@ -227,6 +227,227 @@
      "url": "https://files.hawaii.gov/tax/news/announce/ann26-06.pdf"
     }
    ]
+  },
+  "2027": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.014
+     },
+     {
+      "over": 14400,
+      "base": 202,
+      "rate": 0.025
+     },
+     {
+      "over": 19200,
+      "base": 322,
+      "rate": 0.05
+     },
+     {
+      "over": 24000,
+      "base": 562,
+      "rate": 0.064
+     },
+     {
+      "over": 36000,
+      "base": 1330,
+      "rate": 0.068
+     },
+     {
+      "over": 48000,
+      "base": 2146,
+      "rate": 0.072
+     },
+     {
+      "over": 125000,
+      "base": 7690,
+      "rate": 0.076
+     },
+     {
+      "over": 175000,
+      "base": 11490,
+      "rate": 0.0825
+     },
+     {
+      "over": 225000,
+      "base": 15615,
+      "rate": 0.09
+     },
+     {
+      "over": 275000,
+      "base": 20115,
+      "rate": 0.1
+     },
+     {
+      "over": 325000,
+      "base": 25115,
+      "rate": 0.11
+     },
+     {
+      "over": 500000,
+      "base": 44365,
+      "rate": 0.13
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.014
+     },
+     {
+      "over": 28800,
+      "base": 403,
+      "rate": 0.025
+     },
+     {
+      "over": 38400,
+      "base": 643,
+      "rate": 0.05
+     },
+     {
+      "over": 48000,
+      "base": 1123,
+      "rate": 0.064
+     },
+     {
+      "over": 72000,
+      "base": 2659,
+      "rate": 0.068
+     },
+     {
+      "over": 96000,
+      "base": 4291,
+      "rate": 0.072
+     },
+     {
+      "over": 250000,
+      "base": 15379,
+      "rate": 0.076
+     },
+     {
+      "over": 350000,
+      "base": 22979,
+      "rate": 0.0825
+     },
+     {
+      "over": 450000,
+      "base": 31229,
+      "rate": 0.09
+     },
+     {
+      "over": 550000,
+      "base": 40229,
+      "rate": 0.1
+     },
+     {
+      "over": 650000,
+      "base": 50229,
+      "rate": 0.11
+     },
+     {
+      "over": 1000000,
+      "base": 88729,
+      "rate": 0.13
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.014
+     },
+     {
+      "over": 21600,
+      "base": 302,
+      "rate": 0.025
+     },
+     {
+      "over": 28800,
+      "base": 482,
+      "rate": 0.05
+     },
+     {
+      "over": 36000,
+      "base": 842,
+      "rate": 0.064
+     },
+     {
+      "over": 54000,
+      "base": 1994,
+      "rate": 0.068
+     },
+     {
+      "over": 72000,
+      "base": 3218,
+      "rate": 0.072
+     },
+     {
+      "over": 187500,
+      "base": 11534,
+      "rate": 0.076
+     },
+     {
+      "over": 262500,
+      "base": 17234,
+      "rate": 0.0825
+     },
+     {
+      "over": 337500,
+      "base": 23422,
+      "rate": 0.09
+     },
+     {
+      "over": 412500,
+      "base": 30172,
+      "rate": 0.1
+     },
+     {
+      "over": 487500,
+      "base": 37672,
+      "rate": 0.11
+     },
+     {
+      "over": 750000,
+      "base": 66547,
+      "rate": 0.13
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 8000,
+    "married": 16000,
+    "hoh": 12000
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 1144,
+    "married": 2288,
+    "hoh": 1144,
+    "perDependent": 1144
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Hawaii DOTAX Booklet A (Rev. 2026), Appendix: withholding rates for January 1, 2027 and after",
+     "url": "https://files.hawaii.gov/tax/news/pubs/26BkltA.pdf"
+    },
+    {
+     "title": "Hawaii DOTAX Announcement 2026-06 (Act 24 of 2026: 2.5%, 5% and 13% rates)",
+     "url": "https://files.hawaii.gov/tax/news/announce/ann26-06.pdf"
+    },
+    {
+     "title": "Hawaii DOTAX Announcement 2024-03 (Act 46: 2027 brackets and standard deduction)",
+     "url": "https://files.hawaii.gov/tax/news/announce/ann24-03.pdf"
+    }
+   ]
   }
  },
  "payroll": {
@@ -254,6 +475,7 @@
  "payrollFallbackYear": "2027",
  "localNote": "No county or city income taxes in Hawaii.",
  "notes": [
-  "Hawaii’s 2027 brackets were not fully published when this page was updated, so 2026 figures are shown."
+  "The 2027 rates include the changes made by Act 24 of 2026 (2.5% and 5% lower brackets, 13% top rate).",
+  "Hawaii withholds from heads of household at the single rates. The calculator uses the head of household income tax brackets, which are 1.5 times the single ones."
  ]
 }

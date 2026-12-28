@@ -118,12 +118,120 @@
      "url": "https://tax.wv.gov/Documents/PIT/2024/it140.2024.pdf"
     }
    ]
+  },
+  "2027": {
+   "status": "enacted",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0211
+     },
+     {
+      "over": 10000,
+      "base": 211,
+      "rate": 0.0281
+     },
+     {
+      "over": 25000,
+      "base": 632.5,
+      "rate": 0.0316
+     },
+     {
+      "over": 40000,
+      "base": 1106.5,
+      "rate": 0.0422
+     },
+     {
+      "over": 60000,
+      "base": 1950.5,
+      "rate": 0.0458
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0211
+     },
+     {
+      "over": 10000,
+      "base": 211,
+      "rate": 0.0281
+     },
+     {
+      "over": 25000,
+      "base": 632.5,
+      "rate": 0.0316
+     },
+     {
+      "over": 40000,
+      "base": 1106.5,
+      "rate": 0.0422
+     },
+     {
+      "over": 60000,
+      "base": 1950.5,
+      "rate": 0.0458
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0211
+     },
+     {
+      "over": 10000,
+      "base": 211,
+      "rate": 0.0281
+     },
+     {
+      "over": 25000,
+      "base": 632.5,
+      "rate": 0.0316
+     },
+     {
+      "over": 40000,
+      "base": 1106.5,
+      "rate": 0.0422
+     },
+     {
+      "over": 60000,
+      "base": 1950.5,
+      "rate": 0.0458
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 0,
+    "married": 0,
+    "hoh": 0
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 2000,
+    "married": 4000,
+    "hoh": 2000,
+    "perDependent": 2000
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Enrolled Committee Substitute for SB 392 (2026), W. Va. Code §11-21-4j and §11-21-4h",
+     "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2026_SESSIONS/RS/bills/sb392%20sub1%20enr.pdf"
+    }
+   ]
   }
  },
  "payroll": {},
  "payrollFallbackYear": null,
  "localNote": "No local income taxes; a few cities (e.g., Charleston, Huntington) levy small flat weekly 'city service/user fees' on people working in the city, not percentage income taxes.",
  "notes": [
-  "Uses the reduced 2026 rates (2.11% to 4.58%)."
+  "Uses the reduced rates (2.11% to 4.58%) that apply from January 1, 2026. Under SB 392 the next possible cut starts in 2028."
  ]
 }

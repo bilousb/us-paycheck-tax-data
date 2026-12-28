@@ -201,6 +201,189 @@
      "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/withholding/2026/withholding-guide.pdf"
     }
    ]
+  },
+  "2027": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 1000,
+      "base": 20,
+      "rate": 0.03
+     },
+     {
+      "over": 2000,
+      "base": 50,
+      "rate": 0.04
+     },
+     {
+      "over": 3000,
+      "base": 90,
+      "rate": 0.0475
+     },
+     {
+      "over": 100000,
+      "base": 4697.5,
+      "rate": 0.05
+     },
+     {
+      "over": 125000,
+      "base": 5947.5,
+      "rate": 0.0525
+     },
+     {
+      "over": 150000,
+      "base": 7260,
+      "rate": 0.055
+     },
+     {
+      "over": 250000,
+      "base": 12760,
+      "rate": 0.0575
+     },
+     {
+      "over": 500000,
+      "base": 27135,
+      "rate": 0.0625
+     },
+     {
+      "over": 1000000,
+      "base": 58385,
+      "rate": 0.065
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 1000,
+      "base": 20,
+      "rate": 0.03
+     },
+     {
+      "over": 2000,
+      "base": 50,
+      "rate": 0.04
+     },
+     {
+      "over": 3000,
+      "base": 90,
+      "rate": 0.0475
+     },
+     {
+      "over": 150000,
+      "base": 7072.5,
+      "rate": 0.05
+     },
+     {
+      "over": 175000,
+      "base": 8322.5,
+      "rate": 0.0525
+     },
+     {
+      "over": 225000,
+      "base": 10947.5,
+      "rate": 0.055
+     },
+     {
+      "over": 300000,
+      "base": 15072.5,
+      "rate": 0.0575
+     },
+     {
+      "over": 600000,
+      "base": 32322.5,
+      "rate": 0.0625
+     },
+     {
+      "over": 1200000,
+      "base": 69822.5,
+      "rate": 0.065
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 1000,
+      "base": 20,
+      "rate": 0.03
+     },
+     {
+      "over": 2000,
+      "base": 50,
+      "rate": 0.04
+     },
+     {
+      "over": 3000,
+      "base": 90,
+      "rate": 0.0475
+     },
+     {
+      "over": 150000,
+      "base": 7072.5,
+      "rate": 0.05
+     },
+     {
+      "over": 175000,
+      "base": 8322.5,
+      "rate": 0.0525
+     },
+     {
+      "over": 225000,
+      "base": 10947.5,
+      "rate": 0.055
+     },
+     {
+      "over": 300000,
+      "base": 15072.5,
+      "rate": 0.0575
+     },
+     {
+      "over": 600000,
+      "base": 32322.5,
+      "rate": 0.0625
+     },
+     {
+      "over": 1200000,
+      "base": 69822.5,
+      "rate": 0.065
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 3400,
+    "married": 6850,
+    "hoh": 6850
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 3200,
+    "married": 6400,
+    "hoh": 3200,
+    "perDependent": 3200
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Comptroller of Maryland - 2027 Payment Voucher Worksheet for Estimated Tax (PVW)",
+     "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/forms/worksheets/2027-pv-worksheet.pdf"
+    }
+   ]
   }
  },
  "payroll": {
@@ -222,14 +405,14 @@
   "The personal exemption is reduced for income over $100,000 ($150,000 joint)."
  ],
  "localityTable": {
-  "year": "2026",
+  "year": "2027",
   "taxName": "income tax",
   "base": "stateTaxable",
   "appliesTo": "Maryland taxable net income",
   "sources": [
    {
-    "title": "Comptroller of Maryland: Maryland Income Tax Rates and Brackets, local income tax rates for tax year 2026",
-    "url": "https://www.marylandtaxes.gov/individual/income/tax-info/tax-rates.php"
+    "title": "Comptroller of Maryland - 2027 Payment Voucher Worksheet for Estimated Tax (PVW)",
+    "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/forms/worksheets/2027-pv-worksheet.pdf"
    }
   ],
   "rates": {
@@ -294,7 +477,7 @@
    "Calvert County": 0.032,
    "Caroline County": 0.032,
    "Carroll County": 0.0303,
-   "Cecil County": 0.0274,
+   "Cecil County": 0.0272,
    "Charles County": 0.0303,
    "Dorchester County": 0.033,
    "Frederick County": {
@@ -359,7 +542,61 @@
    "Harford County": 0.0306,
    "Howard County": 0.032,
    "Kent County": 0.033,
-   "Montgomery County": 0.032,
+   "Montgomery County": {
+    "brackets": {
+     "single": [
+      {
+       "over": 0,
+       "base": 0,
+       "rate": 0.027
+      },
+      {
+       "over": 50000,
+       "base": 1350,
+       "rate": 0.03
+      },
+      {
+       "over": 150000,
+       "base": 4350,
+       "rate": 0.033
+      }
+     ],
+     "married": [
+      {
+       "over": 0,
+       "base": 0,
+       "rate": 0.027
+      },
+      {
+       "over": 50000,
+       "base": 1350,
+       "rate": 0.03
+      },
+      {
+       "over": 150000,
+       "base": 4350,
+       "rate": 0.033
+      }
+     ],
+     "hoh": [
+      {
+       "over": 0,
+       "base": 0,
+       "rate": 0.027
+      },
+      {
+       "over": 50000,
+       "base": 1350,
+       "rate": 0.03
+      },
+      {
+       "over": 150000,
+       "base": 4350,
+       "rate": 0.033
+      }
+     ]
+    }
+   },
    "Prince George's County": 0.032,
    "Queen Anne's County": 0.032,
    "Somerset County": 0.032,

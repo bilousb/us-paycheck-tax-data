@@ -260,6 +260,20 @@
     "tax": 6902,
     "source": "Computed from schedule II ($5,078 + 7.6% over $96,000)"
    }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 18218,
+    "tax": 297.45,
+    "source": "Booklet A 2027 worked example, annual tax on $18,218"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 6019,
+    "source": "Computed from Booklet A 2027 annual table"
+   }
   ]
  },
  "IL": {
@@ -556,6 +570,20 @@
     "tax": 5647.5,
     "source": "computed from 2026 Schedule II: 90 + 4.75% x (120,000 - 3,000)"
    }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 3747.5,
+    "source": "2027 PVW Schedule I: 90 + 4.75% x 77,000"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 160000,
+    "tax": 7572.5,
+    "source": "2027 PVW Schedule II: 7,072.50 + 5% x 10,000"
+   }
   ]
  },
  "MA": {
@@ -810,6 +838,20 @@
     "tax": 4858.26,
     "source": "Computed: 3,029.16 + 4.55% × 40,200 (before exemption credits)."
    }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 3024.43,
+    "source": "Computed from the 2027 Estimated Income Tax Rate Schedule"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 4453.011,
+    "source": "Computed from the 2027 Estimated Income Tax Rate Schedule"
+   }
   ]
  },
  "NJ": {
@@ -1035,6 +1077,20 @@
     "taxableIncome": 68000,
     "tax": 5312,
     "source": "Worked example in 2026 Publication OR-ESTIMATE (Chart J)"
+   }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 21000,
+    "tax": 1508,
+    "source": "Withholding Tax Formulas 2027, Example 1: $1,780 including the $272 constant"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 9842.75,
+    "source": "Computed: 1,399 + 8.75% x 96,500"
    }
   ]
  },
