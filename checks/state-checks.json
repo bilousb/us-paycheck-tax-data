@@ -61,6 +61,20 @@
     "tax": 3000,
     "source": "Computed: 2.5% x 120,000"
    }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 58400,
+    "tax": 1460,
+    "source": "Computed: 2.5% x 58,400 ($75,000 less the 2027 standard deduction of $16,600)"
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 3000,
+    "source": "Computed: 2.5% x 120,000"
+   }
   ]
  },
  "AR": {

@@ -1,7 +1,7 @@
 code,state,has_wage_income_tax,rates_year,rates_status,brackets_single,top_rate_single,first_source,calculator
 AL,"Alabama",yes,2027,enacted,3,0.05,"https://www.revenue.alabama.gov/wp-content/uploads/2026/01/25f40bk.pdf",https://paycheck50.com/paycheck-calculator/alabama/
 AK,"Alaska",no,,,,,"https://www.commerce.alaska.gov/web/dcra/officeofthestateassessor/alaskataxfacts.aspx",https://paycheck50.com/paycheck-calculator/alaska/
-AZ,"Arizona",yes,2026,official,1,0.025,"https://www.azleg.gov/ars/43/01011.01.htm",https://paycheck50.com/paycheck-calculator/arizona/
+AZ,"Arizona",yes,2027,enacted,1,0.025,"https://www.azleg.gov/ars/43/01011.01.htm",https://paycheck50.com/paycheck-calculator/arizona/
 AR,"Arkansas",yes,2026,official,5,0.037,"https://www.dfa.arkansas.gov/wp-content/uploads/2026_Final_AR1000ES_2.pdf",https://paycheck50.com/paycheck-calculator/arkansas/
 CA,"California",yes,2026,official,9,0.123,"https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",https://paycheck50.com/paycheck-calculator/california/
 CO,"Colorado",yes,2027,enacted,6,0.084,"https://leg.colorado.gov/ballots/graduated-income-tax-2/files/text-of-measure",https://paycheck50.com/paycheck-calculator/colorado/

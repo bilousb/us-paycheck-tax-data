@@ -1,7 +1,7 @@
 {
  "code": "AZ",
  "hasWageIncomeTax": true,
- "fallbackYear": "2026",
+ "fallbackYear": "2027",
  "years": {
   "2026": {
    "status": "official",
@@ -74,12 +74,73 @@
      "url": "https://azdor.gov/sites/default/files/document/FORMS_INDIVIDUAL_2026_140ESBooklet.pdf"
     }
    ]
+  },
+  "2027": {
+   "status": "enacted",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.025
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.025
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.025
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 16600,
+    "married": 33200,
+    "hoh": 24925
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "credit",
+    "single": 0,
+    "married": 0,
+    "hoh": 0,
+    "perDependent": 125
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "A.R.S. 43-1011 Taxes and tax rates (version effective after notice under 43-243)",
+     "url": "https://www.azleg.gov/ars/43/01011.01.htm"
+    },
+    {
+     "title": "A.R.S. 43-1041(H): standard deduction indexed in the same manner as the federal one",
+     "url": "https://www.azleg.gov/ars/43/01041.htm"
+    },
+    {
+     "title": "IRS: tax inflation adjustments for tax year 2027 (standard deduction $16,600 / $33,200 / $24,925)",
+     "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts"
+    },
+    {
+     "title": "A.R.S. 43-1073.01 Dependent tax credit",
+     "url": "https://www.azleg.gov/ars/43/01073-01.htm"
+    }
+   ]
   }
  },
  "payroll": {},
  "payrollFallbackYear": null,
  "localNote": "No local income or wage taxes in Arizona.",
  "notes": [
-  "Includes the dependent tax credit ($125 per child under 17, $25 for other dependents)."
+  "Includes the dependent tax credit ($125 per child under 17, $25 for other dependents).",
+  "Arizona had not printed its 2027 standard deduction when this page was updated. State law adjusts it in the same manner as the federal one, so the 2027 federal amounts are used."
  ]
 }
