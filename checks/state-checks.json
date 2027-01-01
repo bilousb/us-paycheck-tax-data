@@ -280,6 +280,20 @@
     "tax": 5988,
     "source": "Computed: 4.99% flat"
    }
+  ],
+  "2027": [
+   {
+    "status": "married",
+    "taxableIncome": 13000,
+    "tax": 648.7,
+    "source": "2027 Employer's Tax Guide example: semi-monthly $2,000, one dependent: 541.67 x 4.99% = $27.03 per pay period; annual (48,000 - 30,000 - 5,000) x 4.99%"
+   },
+   {
+    "status": "single",
+    "taxableIncome": 60000,
+    "tax": 2994,
+    "source": "Computed: 4.99% x 60,000 (2027 Employer's Tax Guide)"
+   }
   ]
  },
  "HI": {

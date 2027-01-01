@@ -1,7 +1,7 @@
 {
  "code": "GA",
  "hasWageIncomeTax": true,
- "fallbackYear": "2026",
+ "fallbackYear": "2027",
  "years": {
   "2026": {
    "status": "official",
@@ -54,12 +54,64 @@
      "url": "https://www.legis.ga.gov/api/legislation/document/20252026/249080"
     }
    ]
+  },
+  "2027": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0499
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0499
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0.0499
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 15000,
+    "married": 30000,
+    "hoh": 15000
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "deduction",
+    "single": 0,
+    "married": 0,
+    "hoh": 0,
+    "perDependent": 5000
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "Georgia DOR 2027 Employer's Tax Guide, percentage method (Tables E and F)",
+     "url": "https://dor.georgia.gov/document/document/2027-employers-tax-guide/download"
+    },
+    {
+     "title": "HB 463 (2026) as passed House and Senate",
+     "url": "https://www.legis.ga.gov/api/legislation/document/20252026/249080"
+    }
+   ]
   }
  },
  "payroll": {},
  "payrollFallbackYear": null,
  "localNote": "No local income or wage taxes in Georgia.",
  "notes": [
-  "The 4.99% rate applies to all of 2026."
+  "The Georgia Department of Revenue uses 4.99% for 2027 withholding, subject to any statutory adjustment."
  ]
 }

@@ -10,7 +10,7 @@ anyone can check the numbers, reuse them, or report a mistake.
 - Every figure comes from an official source (IRS, state revenue departments, state statutes), and each
   file lists the source documents it was taken from.
 - 42 jurisdictions tax wages; 9 do not.
-- 33 of the 42 already have 2027 rates (published or enacted). For the other 9, the 2027
+- 34 of the 42 already have 2027 rates (published or enacted). For the other 8, the 2027
   income tax figures were not published or not yet confirmed when this was last updated, so their latest file year is 2026;
   see `rates_year` in `data/states-summary.csv`.
 
