@@ -1,7 +1,7 @@
 {
  "code": "AR",
  "hasWageIncomeTax": true,
- "fallbackYear": "2026",
+ "fallbackYear": "2027",
  "years": {
   "2026": {
    "status": "official",
@@ -116,6 +116,114 @@
     {
      "title": "DFA 2025 AR1000F/AR1000NR Instructions",
      "url": "https://www.dfa.arkansas.gov/wp-content/uploads/2025_AR1000F_and_AR1000NR_Instructions.pdf"
+    }
+   ]
+  },
+  "2027": {
+   "status": "official",
+   "brackets": {
+    "single": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 5799.99,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 11499.99,
+      "base": 111,
+      "rate": 0.03
+     },
+     {
+      "over": 16499.99,
+      "base": 260,
+      "rate": 0.034
+     },
+     {
+      "over": 27199.99,
+      "base": 623,
+      "rate": 0.037
+     }
+    ],
+    "married": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 5799.99,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 11499.99,
+      "base": 111,
+      "rate": 0.03
+     },
+     {
+      "over": 16499.99,
+      "base": 260,
+      "rate": 0.034
+     },
+     {
+      "over": 27199.99,
+      "base": 623,
+      "rate": 0.037
+     }
+    ],
+    "hoh": [
+     {
+      "over": 0,
+      "base": 0,
+      "rate": 0
+     },
+     {
+      "over": 5799.99,
+      "base": 0,
+      "rate": 0.02
+     },
+     {
+      "over": 11499.99,
+      "base": 111,
+      "rate": 0.03
+     },
+     {
+      "over": 16499.99,
+      "base": 260,
+      "rate": 0.034
+     },
+     {
+      "over": 27199.99,
+      "base": 623,
+      "rate": 0.037
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 2540,
+    "married": 5080,
+    "hoh": 2540
+   },
+   "usesFederalStandardDeduction": false,
+   "personalExemption": {
+    "type": "credit",
+    "single": 29,
+    "married": 58,
+    "hoh": 58,
+    "perDependent": 29
+   },
+   "federalTaxDeductible": {
+    "type": "none"
+   },
+   "sources": [
+    {
+     "title": "DFA AR1000ES 2027 Estimated Tax worksheet & Tax Rate Schedule (rev. 10/19/2026)",
+     "url": "https://www.dfa.arkansas.gov/wp-content/uploads/2027_Final_AR1000ES.pdf"
     }
    ]
   }

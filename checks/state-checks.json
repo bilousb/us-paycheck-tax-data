@@ -97,6 +97,26 @@
     "tax": 4358,
     "source": "AR1000ES 2026 schedule: $3,618 + 3.7% x (120,000-99,999.99) = 4,358.00. Before $58 credit."
    }
+  ],
+  "2027": [
+   {
+    "status": "single",
+    "taxableIncome": 30000,
+    "tax": 726,
+    "source": "AR1000ES 2027 schedule row $30,000.00-$39,999.99: $726 + 3.7% of excess over $29,999.99. Before $29 credit."
+   },
+   {
+    "status": "single",
+    "taxableIncome": 80000,
+    "tax": 2576,
+    "source": "AR1000ES 2027 schedule row $70,000-$80,000.99: $2,206 + 3.7% x (80,000-69,999.99) = 2,576.00. Before credit."
+   },
+   {
+    "status": "married",
+    "taxableIncome": 120000,
+    "tax": 4360.16,
+    "source": "AR1000ES 2027 schedule: $3,635 + 3.7% x (120,000-100,400.99) = 4,360.16. Before $58 credit."
+   }
   ]
  },
  "CA": {
